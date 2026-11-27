@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 1,987 道题，分为 10 个专题。
+共 2,029 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -71,6 +71,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-19293 不同业务是否使用同一套智能总结模板？](../questions/Q-19293.md) · [在线阅读](https://mianstack.com/question/q-19293)
 - [Q-19845 如何让大模型生成符合平仄、格律要求的诗词？](../questions/Q-19845.md) · [在线阅读](https://mianstack.com/question/q-19845)
 - [Q-2112 提示词自动调优的核心思想是什么？](../questions/Q-2112.md) · [在线阅读](https://mianstack.com/question/q-2112)
+- [Q-21223 项目的输出 Schema 怎样组织字段，并支持展示和证据溯源？](../questions/Q-21223.md) · [在线阅读](https://mianstack.com/question/q-21223)
 - [Q-2340 Few-shot 是什么？](../questions/Q-2340.md) · [在线阅读](https://mianstack.com/question/q-2340)
 - [Q-2359 项目 System Prompt 如何调优？](../questions/Q-2359.md) · [在线阅读](https://mianstack.com/question/q-2359)
 - [Q-2693 动态 Prompt 与静态 Prompt 有什么区别，如何在项目中选择？](../questions/Q-2693.md) · [在线阅读](https://mianstack.com/question/q-2693)
@@ -237,6 +238,9 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-19971 用户上传 PDF、解析需要十几秒后再调用大模型，怎样设计完整系统？](../questions/Q-19971.md) · [在线阅读](https://mianstack.com/question/q-19971)
 - [Q-19976 业务总结是预先生成，还是在业务过程中持续更新？](../questions/Q-19976.md) · [在线阅读](https://mianstack.com/question/q-19976)
 - [Q-19977 智能总结生成后最终保存在哪里，怎样供业务读取？](../questions/Q-19977.md) · [在线阅读](https://mianstack.com/question/q-19977)
+- [Q-20714 项目如何把上传文件流式落盘，经 PDF.js 解析切分后交给大模型？](../questions/Q-20714.md) · [在线阅读](https://mianstack.com/question/q-20714)
+- [Q-21213 模型识别图片缺陷后，怎样在原图上标记缺陷位置？](../questions/Q-21213.md) · [在线阅读](https://mianstack.com/question/q-21213)
+- [Q-21217 平台侧与用户侧的质量门禁和校验应放在哪里？](../questions/Q-21217.md) · [在线阅读](https://mianstack.com/question/q-21217)
 - [Q-2518 模型的流式输出如何实现？](../questions/Q-2518.md) · [在线阅读](https://mianstack.com/question/q-2518)
 - [Q-3135 对接多家模型厂商时，如何设计统一调用网关屏蔽接口差异？](../questions/Q-3135.md) · [在线阅读](https://mianstack.com/question/q-3135)
 - [Q-3329 如何设计一个大模型网关系统？](../questions/Q-3329.md) · [在线阅读](https://mianstack.com/question/q-3329)
@@ -540,11 +544,25 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2035 如何为 Agent 项目设计测试？](../questions/Q-2035.md) · [在线阅读](https://mianstack.com/question/q-2035) · **已有答案**
 - [Q-2054 能否用 AI 做自动化安全测试，实际落地会遇到什么问题？](../questions/Q-2054.md) · [在线阅读](https://mianstack.com/question/q-2054)
 - [Q-20558 项目中是否使用过 LLM-as-a-Judge？](../questions/Q-20558.md) · [在线阅读](https://mianstack.com/question/q-20558)
+- [Q-20717 自动研究任务中怎样记录和管理实验？](../questions/Q-20717.md) · [在线阅读](https://mianstack.com/question/q-20717)
 - [Q-2087 如何同时保证 Agent 结果多样性与评估结果的稳定准确？](../questions/Q-2087.md) · [在线阅读](https://mianstack.com/question/q-2087)
+- [Q-20900 是否做过 GUI、Computer Use 或手机集群方向的评测？](../questions/Q-20900.md) · [在线阅读](https://mianstack.com/question/q-20900)
 - [Q-2108 同一任务使用两套 Harness 结果差异大时如何定位责任模块，若都不好又如何改进？](../questions/Q-2108.md) · [在线阅读](https://mianstack.com/question/q-2108)
+- [Q-21082 评价 Code Review 的效率时，怎样避免只看耗时而忽略审查质量？](../questions/Q-21082.md) · [在线阅读](https://mianstack.com/question/q-21082)
 - [Q-2113 项目评价结果使用什么模型？](../questions/Q-2113.md) · [在线阅读](https://mianstack.com/question/q-2113)
+- [Q-21142 怎样把用户或第三方中途改变资源状态的冲突做成可重复运行的 Agent 测试？](../questions/Q-21142.md) · [在线阅读](https://mianstack.com/question/q-21142)
+- [Q-21143 任务成功率的微平均和宏平均有什么区别，为什么模型排名可能反转？](../questions/Q-21143.md) · [在线阅读](https://mianstack.com/question/q-21143)
 - [Q-2118 项目声称的 17% 提升如何测得，统计覆盖多少历史值班记录？](../questions/Q-2118.md) · [在线阅读](https://mianstack.com/question/q-2118)
 - [Q-2120 用户直接在系统中向模型提问时，有哪些评测方式？](../questions/Q-2120.md) · [在线阅读](https://mianstack.com/question/q-2120)
+- [Q-21224 工作流平台怎样建立节点评测和质量反馈闭环？](../questions/Q-21224.md) · [在线阅读](https://mianstack.com/question/q-21224)
+- [Q-21282 你为 Agent Harness 做过哪些消融实验，怎样解释各部分的效果？](../questions/Q-21282.md) · [在线阅读](https://mianstack.com/question/q-21282)
+- [Q-21417 大模型评测的 Rubric 维度如何划分？](../questions/Q-21417.md) · [在线阅读](https://mianstack.com/question/q-21417)
+- [Q-21418 多场景大模型评测中，怎样解耦不同规则并聚合指标？](../questions/Q-21418.md) · [在线阅读](https://mianstack.com/question/q-21418)
+- [Q-21419 大模型评测与传统测试开发有哪些区别？](../questions/Q-21419.md) · [在线阅读](https://mianstack.com/question/q-21419)
+- [Q-21434 如何判定 Agent 执行的动作有效？](../questions/Q-21434.md) · [在线阅读](https://mianstack.com/question/q-21434)
+- [Q-21442 视频组合请求中，Recall@K、首个正确结果排名和证据齐全率各衡量什么？](../questions/Q-21442.md) · [在线阅读](https://mianstack.com/question/q-21442)
+- [Q-21452 模型任务的输入可追溯与输出可复现有什么区别，需要保存哪些材料？](../questions/Q-21452.md) · [在线阅读](https://mianstack.com/question/q-21452)
+- [Q-21453 同一批任务上模型成功率从 80% 升到 84%，怎样判断提升是否可靠？](../questions/Q-21453.md) · [在线阅读](https://mianstack.com/question/q-21453)
 - [Q-2165 开发过程中是否进行大量 Agent 自测？](../questions/Q-2165.md) · [在线阅读](https://mianstack.com/question/q-2165)
 - [Q-2172 如何确认 RAG 产出是否存在幻觉？](../questions/Q-2172.md) · [在线阅读](https://mianstack.com/question/q-2172)
 - [Q-2203 Agent 每次迭代后如何证明新版本优于旧版本？](../questions/Q-2203.md) · [在线阅读](https://mianstack.com/question/q-2203)
@@ -780,6 +798,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-18666 Agent 从外部获取销量等业务数据时，怎样判断数据是否准确可信？](../questions/Q-18666.md) · [在线阅读](https://mianstack.com/question/q-18666)
 - [Q-18700 如何向不懂 AI 的客户解释大模型幻觉？](../questions/Q-18700.md) · [在线阅读](https://mianstack.com/question/q-18700)
 - [Q-19200 怎样保证模型生成的业务总结符合用户需要，如何调优？](../questions/Q-19200.md) · [在线阅读](https://mianstack.com/question/q-19200)
+- [Q-21441 约束解码怎样限制模型选择已返回的片段 ID，能否消除引用幻觉？](../questions/Q-21441.md) · [在线阅读](https://mianstack.com/question/q-21441)
 - [Q-2404 项目中上下文丢失、循环导致 Token 爆炸时如何处理？](../questions/Q-2404.md) · [在线阅读](https://mianstack.com/question/q-2404)
 - [Q-2504 Agent 失败通常有哪些原因？](../questions/Q-2504.md) · [在线阅读](https://mianstack.com/question/q-2504)
 - [Q-2990 项目能否稳定生成超过 15 秒的视频？](../questions/Q-2990.md) · [在线阅读](https://mianstack.com/question/q-2990)
@@ -892,6 +911,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2071 任务启动时拉起一个沙箱需要多久？](../questions/Q-2071.md) · [在线阅读](https://mianstack.com/question/q-2071)
 - [Q-2072 需求上下文确定后，通过什么机制向沙箱发送任务指令？](../questions/Q-2072.md) · [在线阅读](https://mianstack.com/question/q-2072)
 - [Q-2076 个人项目并行任务或零散需求是否还需要沙箱隔离？](../questions/Q-2076.md) · [在线阅读](https://mianstack.com/question/q-2076)
+- [Q-21292 Dify 怎样记录全部交互，提供哪些审计能力？](../questions/Q-21292.md) · [在线阅读](https://mianstack.com/question/q-21292)
 - [Q-2149 沙箱实例并发数量设计需要考虑哪些因素？](../questions/Q-2149.md) · [在线阅读](https://mianstack.com/question/q-2149)
 - [Q-2218 平台每周处理多少需求，成功率是否包含人工介入？](../questions/Q-2218.md) · [在线阅读](https://mianstack.com/question/q-2218)
 - [Q-2226 云端 Agent 沙箱应常驻还是用完销毁，如何优化启动和上下文通信性能？](../questions/Q-2226.md) · [在线阅读](https://mianstack.com/question/q-2226)
@@ -1043,8 +1063,10 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-19179 生成业务总结所需的关键信息无法获取时，系统怎样处理？](../questions/Q-19179.md) · [在线阅读](https://mianstack.com/question/q-19179)
 - [Q-1976 系统如何利用日志排查和定位故障？](../questions/Q-1976.md) · [在线阅读](https://mianstack.com/question/q-1976)
 - [Q-1989 项目是否接入 LangSmith 等 Agent 执行轨迹追踪工具？](../questions/Q-1989.md) · [在线阅读](https://mianstack.com/question/q-1989)
+- [Q-20803 怎样验证模型降级策略确实生效，并评估降级后的回答质量损失？](../questions/Q-20803.md) · [在线阅读](https://mianstack.com/question/q-20803)
 - [Q-2092 Agent 如何结合工具失败重试与证据列表校验防止幻觉？](../questions/Q-2092.md) · [在线阅读](https://mianstack.com/question/q-2092)
 - [Q-2130 Agent 不能自行验证结果时，如何解决？](../questions/Q-2130.md) · [在线阅读](https://mianstack.com/question/q-2130)
+- [Q-21449 如何用 Langfuse 排查 Agent 的 Bad Case？](../questions/Q-21449.md) · [在线阅读](https://mianstack.com/question/q-21449)
 - [Q-2146 Redis 如何用于 Agent 会话状态、语义缓存和分布式锁，各如何设置过期策略？](../questions/Q-2146.md) · [在线阅读](https://mianstack.com/question/q-2146)
 - [Q-2147 Agent 系统为什么使用消息队列，而不直接用数据库传递任务状态？](../questions/Q-2147.md) · [在线阅读](https://mianstack.com/question/q-2147) · **已有答案**
 - [Q-2173 评测后仍存在 1% 至 2% 的错误，怎样给模型最终产出增加在线检测？](../questions/Q-2173.md) · [在线阅读](https://mianstack.com/question/q-2173)
@@ -1184,6 +1206,12 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-1983 完成一次问题查找和故障归因通常消耗多少 Token？](../questions/Q-1983.md) · [在线阅读](https://mianstack.com/question/q-1983)
 - [Q-19840 调用大模型时，为什么采用多线程并发？](../questions/Q-19840.md) · [在线阅读](https://mianstack.com/question/q-19840)
 - [Q-1986 项目的模型调用或部署成本是多少？](../questions/Q-1986.md) · [在线阅读](https://mianstack.com/question/q-1986)
+- [Q-21120 项目使用的 OCR、ASR 服务是否消耗 Token，应怎样核对成本？](../questions/Q-21120.md) · [在线阅读](https://mianstack.com/question/q-21120)
+- [Q-21175 视频处理为什么不直接用多模态大模型，缓存能否改变方案取舍？](../questions/Q-21175.md) · [在线阅读](https://mianstack.com/question/q-21175)
+- [Q-21242 GPU 的 SM 占用率受哪些因素限制？](../questions/Q-21242.md) · [在线阅读](https://mianstack.com/question/q-21242)
+- [Q-21245 实现 GEMM 时，为什么自行开发而不直接使用 cuBLAS？](../questions/Q-21245.md) · [在线阅读](https://mianstack.com/question/q-21245)
+- [Q-21246 算子优化中是否使用过预取，实际效果怎样验证？](../questions/Q-21246.md) · [在线阅读](https://mianstack.com/question/q-21246)
+- [Q-21247 怎样优化 Softmax 算子的执行效率？](../questions/Q-21247.md) · [在线阅读](https://mianstack.com/question/q-21247)
 - [Q-2228 全量开放 Agent 时如何承担推理和成本压力，是否探索低成本模型？](../questions/Q-2228.md) · [在线阅读](https://mianstack.com/question/q-2228)
 - [Q-2312 怎样在保证 Agent 效果的同时加速推理？](../questions/Q-2312.md) · [在线阅读](https://mianstack.com/question/q-2312)
 - [Q-2371 为什么需要限制 Agent 并发数？](../questions/Q-2371.md) · [在线阅读](https://mianstack.com/question/q-2371)
@@ -1312,6 +1340,14 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-20224 本地部署大模型时，怎样选择模型和运行方案，并确定内存容量？](../questions/Q-20224.md) · [在线阅读](https://mianstack.com/question/q-20224)
 - [Q-2064 有限时间内如何拆分版本并交付可用 MVP？](../questions/Q-2064.md) · [在线阅读](https://mianstack.com/question/q-2064)
 - [Q-2101 Agent Runtime 是供他人访问的本地进程还是云端进程？](../questions/Q-2101.md) · [在线阅读](https://mianstack.com/question/q-2101)
+- [Q-21016 边缘硬件刷机及 SDK 版本应怎样选择，有哪些兼容性问题？](../questions/Q-21016.md) · [在线阅读](https://mianstack.com/question/q-21016)
+- [Q-21172 边缘端模型部署可以从哪些方面优化，怎样验证设备上的实际收益？](../questions/Q-21172.md) · [在线阅读](https://mianstack.com/question/q-21172)
+- [Q-21243 计算图优化依赖哪些模型结构与依赖条件，怎样判断其可推广范围？](../questions/Q-21243.md) · [在线阅读](https://mianstack.com/question/q-21243)
+- [Q-21244 把 NVIDIA GPU 代码迁移到其他加速卡时，有哪些转换工具，怎样评价转换质量？](../questions/Q-21244.md) · [在线阅读](https://mianstack.com/question/q-21244)
+- [Q-21249 算子开发使用过哪些硬件平台和工具链？](../questions/Q-21249.md) · [在线阅读](https://mianstack.com/question/q-21249)
+- [Q-21250 是否支持过 ResNet 等传统模型的推理？](../questions/Q-21250.md) · [在线阅读](https://mianstack.com/question/q-21250)
+- [Q-21457 模型服务怎样借助配置中心切换模型版本并同时放量？](../questions/Q-21457.md) · [在线阅读](https://mianstack.com/question/q-21457)
+- [Q-21459 模型服务中的过滤逻辑为什么要前置，如何判断哪些过滤可以提前执行？](../questions/Q-21459.md) · [在线阅读](https://mianstack.com/question/q-21459)
 - [Q-2237 Agent 扩展为分布式架构时，如何覆盖大量设备和本地、云端执行？](../questions/Q-2237.md) · [在线阅读](https://mianstack.com/question/q-2237) · **已有答案**
 - [Q-2306 算法如何工程化部署？](../questions/Q-2306.md) · [在线阅读](https://mianstack.com/question/q-2306)
 - [Q-2307 NFS 与 VPC 有什么区别？](../questions/Q-2307.md) · [在线阅读](https://mianstack.com/question/q-2307)
@@ -1639,6 +1675,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2077 AI 怎样参与完整研发流程，沉淀了哪些方案？](../questions/Q-2077.md) · [在线阅读](https://mianstack.com/question/q-2077) · **已有答案**
 - [Q-2100 介绍 AI 研发提效与效能体系。](../questions/Q-2100.md) · [在线阅读](https://mianstack.com/question/q-2100) · **已有答案**
 - [Q-2105 给你一个 Agent 和体验不好的客户端或页面，如何完成体验改进？](../questions/Q-2105.md) · [在线阅读](https://mianstack.com/question/q-2105)
+- [Q-21215 你通过什么渠道使用 AI 编程工具和模型？](../questions/Q-21215.md) · [在线阅读](https://mianstack.com/question/q-21215)
+- [Q-21240 Spec.md 应保留哪些重要内容，哪些信息可以省略？](../questions/Q-21240.md) · [在线阅读](https://mianstack.com/question/q-21240)
 - [Q-2180 如何理解 Vibe Coding 与 Spec Coding？](../questions/Q-2180.md) · [在线阅读](https://mianstack.com/question/q-2180) · **已有答案**
 - [Q-2217 举一个复杂需求，说明 Agent 如何形成任务闭环。](../questions/Q-2217.md) · [在线阅读](https://mianstack.com/question/q-2217)
 - [Q-2244 总结你的 AI Coding 使用经验与工作方法。](../questions/Q-2244.md) · [在线阅读](https://mianstack.com/question/q-2244) · **已有答案**
@@ -2009,7 +2047,11 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2015 Agent 平台侧展示方案是如何确定的？](../questions/Q-2015.md) · [在线阅读](https://mianstack.com/question/q-2015)
 - [Q-2043 项目功能通用模型或扣子也能实现，你的 Agent 有什么优势？](../questions/Q-2043.md) · [在线阅读](https://mianstack.com/question/q-2043)
 - [Q-20520 AI 可以应用于银行的哪些业务领域？](../questions/Q-20520.md) · [在线阅读](https://mianstack.com/question/q-20520)
+- [Q-21024 怎样把选课系统改造成 AI 应用，目标和实现如何设计？](../questions/Q-21024.md) · [在线阅读](https://mianstack.com/question/q-21024)
+- [Q-21133 AI 生成的视频为什么能吸引用户，怎样判断其兴趣来源？](../questions/Q-21133.md) · [在线阅读](https://mianstack.com/question/q-21133)
 - [Q-2119 值班问答中模型回答是否需要先经过人工处理？](../questions/Q-2119.md) · [在线阅读](https://mianstack.com/question/q-2119)
+- [Q-21402 如何看待基于工作流的智能体平台停止服务，应用应怎样应对？](../questions/Q-21402.md) · [在线阅读](https://mianstack.com/question/q-21402)
+- [Q-21404 作为 FDE，如何着手解决门店库存积压问题？](../questions/Q-21404.md) · [在线阅读](https://mianstack.com/question/q-21404)
 - [Q-2162 一个新系统如何让其他人开始使用？](../questions/Q-2162.md) · [在线阅读](https://mianstack.com/question/q-2162)
 - [Q-2409 Agent 平台有哪些竞品？](../questions/Q-2409.md) · [在线阅读](https://mianstack.com/question/q-2409)
 - [Q-3175 智能点餐 Agent 是否比直接点餐体验更好？](../questions/Q-3175.md) · [在线阅读](https://mianstack.com/question/q-3175)

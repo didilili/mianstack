@@ -552,7 +552,17 @@ test("keeps every generated index self-identifying and navigable", () => {
       .map((filename) => `indexes/${filename}`)
   ];
 
-  assert.equal(generatedPaths.length, 12);
+  const categories = JSON.parse(
+    fs.readFileSync(path.join(repositoryRoot, "categories.json"), "utf8")
+  );
+  const expectedPaths = [
+    "INDEX.md",
+    "indexes/priority.md",
+    "indexes/interviews.md",
+    "indexes/collections.md",
+    ...categories.map(({ id }) => `indexes/${id.replaceAll("_", "-")}.md`)
+  ];
+  assert.deepEqual(generatedPaths.sort(), expectedPaths.sort());
   for (const relativePath of generatedPaths) {
     const text = fs.readFileSync(path.join(repositoryRoot, relativePath), "utf8");
     assert.match(text, /> 本文件由 `npm run build:indexes` 生成，请勿手工修改。/, relativePath);

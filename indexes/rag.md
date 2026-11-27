@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 752 道题，分为 13 个专题。
+共 760 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -336,6 +336,7 @@
 - [Q-18815 向量空间占用过大时，怎样减少存储和内存开销？](../questions/Q-18815.md) · [在线阅读](https://mianstack.com/question/q-18815)
 - [Q-18888 常见向量检索库或数据库有哪些，哪些环节可以利用 GPU 加速？](../questions/Q-18888.md) · [在线阅读](https://mianstack.com/question/q-18888)
 - [Q-2083 Qdrant 与 PGVector 有何区别，项目为什么这样选型？](../questions/Q-2083.md) · [在线阅读](https://mianstack.com/question/q-2083)
+- [Q-21435 倒排索引怎样支持短语搜索，仅命中多个词能否证明它们连续出现？](../questions/Q-21435.md) · [在线阅读](https://mianstack.com/question/q-21435)
 - [Q-2177 Milvus 与手写余弦相似度检索有什么区别？](../questions/Q-2177.md) · [在线阅读](https://mianstack.com/question/q-2177)
 - [Q-2178 Milvus 内部的存储与检索机制如何实现？](../questions/Q-2178.md) · [在线阅读](https://mianstack.com/question/q-2178)
 - [Q-2317 IVF_FLAT 是什么索引？](../questions/Q-2317.md) · [在线阅读](https://mianstack.com/question/q-2317)
@@ -447,6 +448,7 @@
 - [Q-18768 向量相似但业务含义相反的文本怎样正确检索？](../questions/Q-18768.md) · [在线阅读](https://mianstack.com/question/q-18768)
 - [Q-19073 RAG 中怎样关联章节并补全召回片段的上下文？](../questions/Q-19073.md) · [在线阅读](https://mianstack.com/question/q-19073)
 - [Q-2115 为什么认为全文检索效率低？](../questions/Q-2115.md) · [在线阅读](https://mianstack.com/question/q-2115)
+- [Q-21216 多路检索结果怎样融合，如何验证融合后的效果？](../questions/Q-21216.md) · [在线阅读](https://mianstack.com/question/q-21216)
 - [Q-2125 直接使用向量检索召回会带来什么问题？](../questions/Q-2125.md) · [在线阅读](https://mianstack.com/question/q-2125)
 - [Q-2166 模型上下文很大时，为何使用 RAG，而不直接把原始文档放入上下文？](../questions/Q-2166.md) · [在线阅读](https://mianstack.com/question/q-2166)
 - [Q-2167 不考虑 Token 消耗时，RAG 与让 Agent 用 grep 自行搜索文档或大代码仓库各有什么优劣？](../questions/Q-2167.md) · [在线阅读](https://mianstack.com/question/q-2167) · **已有答案**
@@ -715,6 +717,10 @@
 - [Q-18797 文本、图片和视频向量同库存储时，怎样防止互相干扰？](../questions/Q-18797.md) · [在线阅读](https://mianstack.com/question/q-18797)
 - [Q-18798 大文件或长视频向量化前应怎样切分并分块存储？](../questions/Q-18798.md) · [在线阅读](https://mianstack.com/question/q-18798)
 - [Q-18799 将图片转成文字描述后做文本检索，有哪些局限和信息丢失风险？](../questions/Q-18799.md) · [在线阅读](https://mianstack.com/question/q-18799)
+- [Q-21436 视频 Agent 接入跨模态 Embedding 后，是否仍应保留字幕检索？](../questions/Q-21436.md) · [在线阅读](https://mianstack.com/question/q-21436)
+- [Q-21437 视频检索中，切窗长度与步长分别影响什么，重叠窗口能解决哪些漏检？](../questions/Q-21437.md) · [在线阅读](https://mianstack.com/question/q-21437)
+- [Q-21439 视频候选怎样做时间非极大值抑制，阈值过低会有什么影响？](../questions/Q-21439.md) · [在线阅读](https://mianstack.com/question/q-21439)
+- [Q-21440 来自不同片段的动作与口播，怎样确认属于同一次视频事件？](../questions/Q-21440.md) · [在线阅读](https://mianstack.com/question/q-21440)
 - [Q-2884 图文检索和语义库如何构建？](../questions/Q-2884.md) · [在线阅读](https://mianstack.com/question/q-2884) · **已有答案**
 - [Q-3106 视频剪辑为什么不采用全量 ASR？](../questions/Q-3106.md) · [在线阅读](https://mianstack.com/question/q-3106)
 - [Q-3107 语音驱动剪辑中，长音频分段识别如何避免时序错乱和断句错误？](../questions/Q-3107.md) · [在线阅读](https://mianstack.com/question/q-3107)
@@ -776,6 +782,8 @@
 - [Q-1992 系统采用的探索式查询方法是否类似蒙特卡洛树搜索？](../questions/Q-1992.md) · [在线阅读](https://mianstack.com/question/q-1992)
 - [Q-1994 用户输入关键词后，如何查找对应的图谱实体？](../questions/Q-1994.md) · [在线阅读](https://mianstack.com/question/q-1994)
 - [Q-1995 命中多个实体或三元组时，如何排序，是否召回全部内容？](../questions/Q-1995.md) · [在线阅读](https://mianstack.com/question/q-1995)
+- [Q-21231 你是否实践过知识图谱，相关经验来自学习资料还是项目？](../questions/Q-21231.md) · [在线阅读](https://mianstack.com/question/q-21231)
+- [Q-21421 Ontology 与传统数据模型、数据库 Schema 或直接暴露 API 有什么区别？](../questions/Q-21421.md) · [在线阅读](https://mianstack.com/question/q-21421)
 - [Q-2694 GraphRAG 与纯向量检索有什么区别，适合解决哪些问题？](../questions/Q-2694.md) · [在线阅读](https://mianstack.com/question/q-2694)
 - [Q-3731 GraphRAG 有哪些常见检索方式？](../questions/Q-3731.md) · [在线阅读](https://mianstack.com/question/q-3731)
 - [Q-3732 GraphRAG 有哪些改进算法，它们分别解决什么问题？](../questions/Q-3732.md) · [在线阅读](https://mianstack.com/question/q-3732)

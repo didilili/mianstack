@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 1,129 道题，分为 9 个专题。
+共 1,136 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -100,6 +100,10 @@
 - [Q-19112 搜索意图识别的标注、采样及正负比例怎样设计，如何匹配线上分布？](../questions/Q-19112.md) · [在线阅读](https://mianstack.com/question/q-19112)
 - [Q-19842 MiniMind 项目的训练数据来自哪里，预训练数据如何组织，为什么这样设计？](../questions/Q-19842.md) · [在线阅读](https://mianstack.com/question/q-19842)
 - [Q-2019 统一管线构造和用户数据回流在方法论上有什么差异？](../questions/Q-2019.md) · [在线阅读](https://mianstack.com/question/q-2019)
+- [Q-21225 怎样训练面向小学生的英语问答模型，使回答只在允许的年级知识范围内适度拔高？](../questions/Q-21225.md) · [在线阅读](https://mianstack.com/question/q-21225)
+- [Q-21426 项目训练数据对采用什么采样策略，怎样验证样本覆盖？](../questions/Q-21426.md) · [在线阅读](https://mianstack.com/question/q-21426)
+- [Q-21433 修复 Bad Case 的新增训练数据应混入原数据，还是单独训练？](../questions/Q-21433.md) · [在线阅读](https://mianstack.com/question/q-21433)
+- [Q-21489 模型训练项目中怎样界定难样本？](../questions/Q-21489.md) · [在线阅读](https://mianstack.com/question/q-21489)
 - [Q-2681 训练数据的配比应如何确定？](../questions/Q-2681.md) · [在线阅读](https://mianstack.com/question/q-2681)
 - [Q-2687 RL 训练数据如何构建，能否直接复用 SFT 数据？](../questions/Q-2687.md) · [在线阅读](https://mianstack.com/question/q-2687)
 - [Q-2698 项目训练集有多少数据，数据规模如何确定？](../questions/Q-2698.md) · [在线阅读](https://mianstack.com/question/q-2698)
@@ -711,6 +715,9 @@
 - [Q-1827 实习中的轨迹蒸馏具体如何实现？](../questions/Q-1827.md) · [在线阅读](https://mianstack.com/question/q-1827)
 - [Q-18730 使用人工输出训练大模型，能否理解为对人工能力的知识蒸馏？](../questions/Q-18730.md) · [在线阅读](https://mianstack.com/question/q-18730)
 - [Q-18846 On-Policy Distillation 的损失函数由哪些部分构成，设计思路是什么？](../questions/Q-18846.md) · [在线阅读](https://mianstack.com/question/q-18846)
+- [Q-21428 OPSD 中的特权信息指什么，怎样参与训练？](../questions/Q-21428.md) · [在线阅读](https://mianstack.com/question/q-21428)
+- [Q-21431 训练 Teacher 模型时，如何比较 OPSD 与 SFT 加 RL 等基线？](../questions/Q-21431.md) · [在线阅读](https://mianstack.com/question/q-21431)
+- [Q-21432 OPSD 为什么可能产生幻觉，怎样定位原因？](../questions/Q-21432.md) · [在线阅读](https://mianstack.com/question/q-21432)
 - [Q-2970 蒸馏时如何避免学生学到教师错误的推理链？](../questions/Q-2970.md) · [在线阅读](https://mianstack.com/question/q-2970)
 - [Q-3270 什么是知识蒸馏？](../questions/Q-3270.md) · [在线阅读](https://mianstack.com/question/q-3270)
 - [Q-4166 模型蒸馏数据如何构造和清洗？](../questions/Q-4166.md) · [在线阅读](https://mianstack.com/question/q-4166)

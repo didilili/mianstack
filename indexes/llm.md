@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 1,551 道题，分为 8 个专题。
+共 1,557 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -349,6 +349,7 @@
 - [Q-18043 更大的上下文窗口有哪些收益和成本，是否一定提升效果？](../questions/Q-18043.md) · [在线阅读](https://mianstack.com/question/q-18043)
 - [Q-18588 部分模型接口不暴露 Temperature 时，怎样理解采样控制与模型训练之间的关系？](../questions/Q-18588.md) · [在线阅读](https://mianstack.com/question/q-18588)
 - [Q-20557 实现 Beam Search。](../questions/Q-20557.md) · [在线阅读](https://mianstack.com/question/q-20557)
+- [Q-21211 你如何理解大模型输出不稳定的原因？](../questions/Q-21211.md) · [在线阅读](https://mianstack.com/question/q-21211)
 - [Q-2279 为什么 Temperature 为 0 时模型输出仍可能有差异？](../questions/Q-2279.md) · [在线阅读](https://mianstack.com/question/q-2279)
 - [Q-2757 Temperature、Top-k 和 Top-p 怎样影响模型采样？](../questions/Q-2757.md) · [在线阅读](https://mianstack.com/question/q-2757) · **已有答案**
 - [Q-2917 投机解码的原理是什么？](../questions/Q-2917.md) · [在线阅读](https://mianstack.com/question/q-2917)
@@ -473,6 +474,7 @@
 - [Q-19055 你在项目中怎样使用 vLLM，做过哪些落地或优化实践？](../questions/Q-19055.md) · [在线阅读](https://mianstack.com/question/q-19055)
 - [Q-19111 大模型推理中怎样裁剪词表，规则与效果如何验证？](../questions/Q-19111.md) · [在线阅读](https://mianstack.com/question/q-19111)
 - [Q-19973 项目所用芯片的算力是多少，是否集成 NPU？](../questions/Q-19973.md) · [在线阅读](https://mianstack.com/question/q-19973)
+- [Q-21484 推理优化方案更换模型或硬件后是否仍然有效，怎样验证？](../questions/Q-21484.md) · [在线阅读](https://mianstack.com/question/q-21484)
 - [Q-2153 大模型如何逐步生成 Token？](../questions/Q-2153.md) · [在线阅读](https://mianstack.com/question/q-2153)
 - [Q-2176 模型的 Prompt Cache 如何工作？](../questions/Q-2176.md) · [在线阅读](https://mianstack.com/question/q-2176)
 - [Q-2465 Lost in the Middle 现象是什么原理？](../questions/Q-2465.md) · [在线阅读](https://mianstack.com/question/q-2465)
@@ -650,6 +652,7 @@
 - [Q-19175 你接触过哪些多模态大模型调优工作，具体怎样实施？](../questions/Q-19175.md) · [在线阅读](https://mianstack.com/question/q-19175)
 - [Q-19848 你了解哪些国内外视频生成模型，它们的能力和限制有什么区别？](../questions/Q-19848.md) · [在线阅读](https://mianstack.com/question/q-19848)
 - [Q-2143 多模态 Agent 中视觉编码器的信息如何与语言模型连接和融合？](../questions/Q-2143.md) · [在线阅读](https://mianstack.com/question/q-2143)
+- [Q-21438 时间 IoU 怎样衡量视频片段定位，预测区间包住答案是否就会高分？](../questions/Q-21438.md) · [在线阅读](https://mianstack.com/question/q-21438)
 - [Q-2356 如何实现关键帧场景检测？](../questions/Q-2356.md) · [在线阅读](https://mianstack.com/question/q-2356)
 - [Q-2793 是否阅读过 Qwen2.5-VL 技术报告，理解哪些内容？](../questions/Q-2793.md) · [在线阅读](https://mianstack.com/question/q-2793)
 - [Q-2894 如何将深度相机二维图像转换成三维坐标？](../questions/Q-2894.md) · [在线阅读](https://mianstack.com/question/q-2894)
@@ -1144,6 +1147,8 @@
 - [Q-19196 只允许修改损失函数时，怎样重新设计目标以提升整体召回效果？](../questions/Q-19196.md) · [在线阅读](https://mianstack.com/question/q-19196)
 - [Q-19198 离线推理回流的用户数据怎样处理并用于迭代优化？](../questions/Q-19198.md) · [在线阅读](https://mianstack.com/question/q-19198)
 - [Q-20261 最终目标是 GMV 而非检索有效率时，应该怎样重新设计搜索项目？](../questions/Q-20261.md) · [在线阅读](https://mianstack.com/question/q-20261)
+- [Q-20705 怎样定义、统计并降低推荐推送中的无效曝光？](../questions/Q-20705.md) · [在线阅读](https://mianstack.com/question/q-20705)
+- [Q-21237 K-Median 聚类的核心算法是什么？](../questions/Q-21237.md) · [在线阅读](https://mianstack.com/question/q-21237)
 - [Q-2679 K-Means 等聚类方法如何工作，能否保证全局最优？](../questions/Q-2679.md) · [在线阅读](https://mianstack.com/question/q-2679)
 - [Q-2722 如何识别广告作弊用户和流量主，选择难以伪造的特征？](../questions/Q-2722.md) · [在线阅读](https://mianstack.com/question/q-2722)
 - [Q-2723 如何用位置、WiFi 和关联信息建立广告作弊团伙模型？](../questions/Q-2723.md) · [在线阅读](https://mianstack.com/question/q-2723)
@@ -1558,6 +1563,7 @@
 - [Q-1900 对 Transformer、微调和小模型等算法知识了解多少？](../questions/Q-1900.md) · [在线阅读](https://mianstack.com/question/q-1900)
 - [Q-1916 项目为什么采用多模型融合方案？](../questions/Q-1916.md) · [在线阅读](https://mianstack.com/question/q-1916)
 - [Q-1973 能否在关键推理步骤用更强模型，为什么实验不直接选择最强基座模型？](../questions/Q-1973.md) · [在线阅读](https://mianstack.com/question/q-1973)
+- [Q-21025 GPT 的智能表现主要来自哪些因素？](../questions/Q-21025.md) · [在线阅读](https://mianstack.com/question/q-21025)
 - [Q-2154 大模型本身是否具备记忆能力？](../questions/Q-2154.md) · [在线阅读](https://mianstack.com/question/q-2154)
 - [Q-2375 最喜欢使用哪个大模型？](../questions/Q-2375.md) · [在线阅读](https://mianstack.com/question/q-2375)
 - [Q-2696 项目为什么选择当前基座模型或架构？](../questions/Q-2696.md) · [在线阅读](https://mianstack.com/question/q-2696) · **已有答案**
