@@ -6,7 +6,7 @@
 
 语言、框架、前后端、操作系统、网络、存储、并发与分布式系统。
 
-共 4,808 道题，分为 20 个专题。
+共 4,830 道题，分为 20 个专题。
 
 ## 页内导航
 
@@ -350,6 +350,10 @@
 - [Q-20910 G1 垃圾回收耗时很长时，如何定位原因并优化？](../questions/Q-20910.md) · [在线阅读](https://mianstack.com/question/q-20910)
 - [Q-21051 Java 为什么能够跨平台运行，JVM 提供了什么支持？](../questions/Q-21051.md) · [在线阅读](https://mianstack.com/question/q-21051)
 - [Q-21280 JVM 与 Java 程序在操作系统进程中是什么关系，怎样启动和执行？](../questions/Q-21280.md) · [在线阅读](https://mianstack.com/question/q-21280)
+- [Q-21550 Java Integer 的 127 和 128 在缓存与对象创建上有什么区别？](../questions/Q-21550.md) · [在线阅读](https://mianstack.com/question/q-21550)
+- [Q-22200 Java 动态代理通常用于哪些场景？](../questions/Q-22200.md) · [在线阅读](https://mianstack.com/question/q-22200)
+- [Q-22300 ArrayList 的 fail-fast 机制如何工作，能否据此判断并发访问安全？](../questions/Q-22300.md) · [在线阅读](https://mianstack.com/question/q-22300)
+- [Q-22301 Java 中 notify 与 notifyAll 有什么区别，如何选择唤醒方式？](../questions/Q-22301.md) · [在线阅读](https://mianstack.com/question/q-22301)
 - [Q-2361 JVM 垃圾回收过程和核心机制是什么？](../questions/Q-2361.md) · [在线阅读](https://mianstack.com/question/q-2361) · **已有答案**
 - [Q-2428 BeanFactory 与 ApplicationContext 有什么区别？](../questions/Q-2428.md) · [在线阅读](https://mianstack.com/question/q-2428)
 - [Q-2429 ApplicationContext 与 BeanFactory 的接口继承关系是什么，还继承哪些接口？](../questions/Q-2429.md) · [在线阅读](https://mianstack.com/question/q-2429)
@@ -1141,6 +1145,8 @@
 - [Q-21401 Vue 组件有哪些通信方式，如何按组件关系选择？](../questions/Q-21401.md) · [在线阅读](https://mianstack.com/question/q-21401)
 - [Q-21405 Pixi.js 的渲染原理是什么？](../questions/Q-21405.md) · [在线阅读](https://mianstack.com/question/q-21405)
 - [Q-21406 二维交互项目为什么选择 Pixi.js，而不是 Three.js？](../questions/Q-21406.md) · [在线阅读](https://mianstack.com/question/q-21406)
+- [Q-22400 前端防抖的原理是什么？](../questions/Q-22400.md) · [在线阅读](https://mianstack.com/question/q-22400)
+- [Q-22401 浏览器标签页之间有哪些通信方式？](../questions/Q-22401.md) · [在线阅读](https://mianstack.com/question/q-22401)
 - [Q-2326 前端开发者编写后端时应注意哪些问题？](../questions/Q-2326.md) · [在线阅读](https://mianstack.com/question/q-2326)
 - [Q-2373 是否熟悉 React？请说明对其核心机制的理解。](../questions/Q-2373.md) · [在线阅读](https://mianstack.com/question/q-2373)
 - [Q-2456 如何完成前后端跨领域开发？](../questions/Q-2456.md) · [在线阅读](https://mianstack.com/question/q-2456)
@@ -1668,6 +1674,7 @@
 - [Q-21480 操作系统中的颠簸是什么，为什么会发生？](../questions/Q-21480.md) · [在线阅读](https://mianstack.com/question/q-21480)
 - [Q-21481 分页与分段的存储管理有什么区别？](../questions/Q-21481.md) · [在线阅读](https://mianstack.com/question/q-21481)
 - [Q-2155 查看机器 CPU 和进程状态常用哪些命令？](../questions/Q-2155.md) · [在线阅读](https://mianstack.com/question/q-2155)
+- [Q-22201 单个线程跑满时，CPU 使用率如何计算？](../questions/Q-22201.md) · [在线阅读](https://mianstack.com/question/q-22201)
 - [Q-2380 键盘输入字符到应用读取之间发生了什么？](../questions/Q-2380.md) · [在线阅读](https://mianstack.com/question/q-2380)
 - [Q-2381 调用 malloc 后，操作系统会立即分配物理内存吗？](../questions/Q-2381.md) · [在线阅读](https://mianstack.com/question/q-2381)
 - [Q-2382 缺页中断与普通中断有什么区别？](../questions/Q-2382.md) · [在线阅读](https://mianstack.com/question/q-2382)
@@ -1909,6 +1916,7 @@
 - [Q-21471 Lock-Free Ring Buffer 怎样工作，主要并发难点有哪些？](../questions/Q-21471.md) · [在线阅读](https://mianstack.com/question/q-21471)
 - [Q-21475 互斥锁与条件变量分别保护和协调什么状态？](../questions/Q-21475.md) · [在线阅读](https://mianstack.com/question/q-21475)
 - [Q-21476 多级处理流水线改为一个队列配多个消费者，有哪些优缺点？](../questions/Q-21476.md) · [在线阅读](https://mianstack.com/question/q-21476)
+- [Q-21581 分布式多实例环境中，ThreadLocal 能否跨实例传递用户信息？](../questions/Q-21581.md) · [在线阅读](https://mianstack.com/question/q-21581)
 - [Q-2179 3 万协程和 3 万线程在同一颗 8 核 16 线程 CPU 上运行，调度有何区别？](../questions/Q-2179.md) · [在线阅读](https://mianstack.com/question/q-2179)
 - [Q-2242 举例说明 MySQL 乐观锁和悲观锁的使用场景。](../questions/Q-2242.md) · [在线阅读](https://mianstack.com/question/q-2242) · **已有答案**
 - [Q-2288 并发与异步编程有何区别，分别适用什么场景？](../questions/Q-2288.md) · [在线阅读](https://mianstack.com/question/q-2288)
@@ -2504,9 +2512,13 @@
 - [Q-21295 SQLite 与 MySQL 的架构和使用场景有什么区别？](../questions/Q-21295.md) · [在线阅读](https://mianstack.com/question/q-21295)
 - [Q-21411 从 SQLite 迁移到 PostgreSQL 时，需要处理哪些差异，如何完成迁移？](../questions/Q-21411.md) · [在线阅读](https://mianstack.com/question/q-21411)
 - [Q-21414 延迟释放业务名额时，如何设计表的关联与业务唯一标识？](../questions/Q-21414.md) · [在线阅读](https://mianstack.com/question/q-21414)
+- [Q-22000 Oracle 与 MySQL 对 NULL、空字符串和空格的语义有什么区别？](../questions/Q-22000.md) · [在线阅读](https://mianstack.com/question/q-22000)
 - [Q-2211 设计点赞功能时，需要哪些数据表和字段？](../questions/Q-2211.md) · [在线阅读](https://mianstack.com/question/q-2211)
 - [Q-2215 点赞关系表如何选择分表字段，为什么按直播 ID 分表？](../questions/Q-2215.md) · [在线阅读](https://mianstack.com/question/q-2215)
 - [Q-2216 按 live_id 分表后，如何查询某个用户点赞过的直播？](../questions/Q-2216.md) · [在线阅读](https://mianstack.com/question/q-2216)
+- [Q-22202 表中 A、B 各有单列索引时，SELECT A,B 能否同时使用两个索引？](../questions/Q-22202.md) · [在线阅读](https://mianstack.com/question/q-22202)
+- [Q-22203 一个班每位学生有六科成绩，如何用 SQL 查出最高总分及对应学生？](../questions/Q-22203.md) · [在线阅读](https://mianstack.com/question/q-22203)
+- [Q-22302 Elasticsearch 的 text、keyword 与 dense_vector 各适合什么查询，如何组合字段？](../questions/Q-22302.md) · [在线阅读](https://mianstack.com/question/q-22302)
 - [Q-2243 什么情况下加表锁，什么情况下加行锁？](../questions/Q-2243.md) · [在线阅读](https://mianstack.com/question/q-2243)
 - [Q-2336 索引的最左匹配规则是什么？](../questions/Q-2336.md) · [在线阅读](https://mianstack.com/question/q-2336)
 - [Q-2389 如何设计存储 K 线数据的表？](../questions/Q-2389.md) · [在线阅读](https://mianstack.com/question/q-2389)
@@ -3474,6 +3486,8 @@
 - [Q-21465 Iceberg 支持 Merge-on-Read 与 Copy-on-Write 吗，各有什么取舍？](../questions/Q-21465.md) · [在线阅读](https://mianstack.com/question/q-21465)
 - [Q-21466 Iceberg 的 Merge-on-Read 怎样处理读取和合并？](../questions/Q-21466.md) · [在线阅读](https://mianstack.com/question/q-21466)
 - [Q-21467 业务数据埋点怎样设计，应关注哪些核心观测指标？](../questions/Q-21467.md) · [在线阅读](https://mianstack.com/question/q-21467)
+- [Q-21855 Elasticsearch 如何组合多个查询条件？](../questions/Q-21855.md) · [在线阅读](https://mianstack.com/question/q-21855)
+- [Q-21859 你做过哪些在线服务或实时数据工具开发？](../questions/Q-21859.md) · [在线阅读](https://mianstack.com/question/q-21859)
 - [Q-2303 4GB 内存的电脑如何读取 10GB 日志，Python 迭代器如何用于此场景？](../questions/Q-2303.md) · [在线阅读](https://mianstack.com/question/q-2303)
 - [Q-2573 是否接触过大数据开发，做过哪些项目？](../questions/Q-2573.md) · [在线阅读](https://mianstack.com/question/q-2573)
 - [Q-2630 如何识别文本字数？](../questions/Q-2630.md) · [在线阅读](https://mianstack.com/question/q-2630)
@@ -3706,6 +3720,7 @@
 - [Q-2123 项目鉴权如何实现，怎样利用 AOP 或拦截器？](../questions/Q-2123.md) · [在线阅读](https://mianstack.com/question/q-2123)
 - [Q-21409 应用中的端到端加密如何实现？](../questions/Q-21409.md) · [在线阅读](https://mianstack.com/question/q-21409)
 - [Q-21410 端到端加密的密钥应该保存在哪里，怎样管理生命周期？](../questions/Q-21410.md) · [在线阅读](https://mianstack.com/question/q-21410)
+- [Q-22303 分享日志和诊断记录时，如何设计脱敏、复检与访问授权？](../questions/Q-22303.md) · [在线阅读](https://mianstack.com/question/q-22303)
 - [Q-2558 如何防止 XSS 攻击？](../questions/Q-2558.md) · [在线阅读](https://mianstack.com/question/q-2558)
 - [Q-2581 项目 Redis 鉴权的完整流程是什么？](../questions/Q-2581.md) · [在线阅读](https://mianstack.com/question/q-2581)
 - [Q-2615 如何安全地显示纯文本？](../questions/Q-2615.md) · [在线阅读](https://mianstack.com/question/q-2615)
@@ -4796,10 +4811,17 @@
 - [Q-21238 嵌入式系统有哪些输入输出模块，多路输入应怎样安排优先级？](../questions/Q-21238.md) · [在线阅读](https://mianstack.com/question/q-21238)
 - [Q-21283 如果自行实现 HTTP 框架，怎样把请求路径分发到对应的业务处理代码？](../questions/Q-21283.md) · [在线阅读](https://mianstack.com/question/q-21283)
 - [Q-21415 如何保存任务执行记录，避免进程故障后记录丢失？](../questions/Q-21415.md) · [在线阅读](https://mianstack.com/question/q-21415)
+- [Q-21503 项目的 API 请求调度是怎样实现的？](../questions/Q-21503.md) · [在线阅读](https://mianstack.com/question/q-21503)
+- [Q-21504 你怎样降低项目调用上游 API 的限流比例？](../questions/Q-21504.md) · [在线阅读](https://mianstack.com/question/q-21504)
 - [Q-2160 如何估算服务重构后的效果？](../questions/Q-2160.md) · [在线阅读](https://mianstack.com/question/q-2160)
+- [Q-21853 文件上传过程中可能出现哪些不一致，怎样处理？](../questions/Q-21853.md) · [在线阅读](https://mianstack.com/question/q-21853)
+- [Q-21854 用户文件记录与物理文件分离有什么好处？](../questions/Q-21854.md) · [在线阅读](https://mianstack.com/question/q-21854)
 - [Q-2189 设置参数时为什么选择中位数，而不选平均数或其他指标？](../questions/Q-2189.md) · [在线阅读](https://mianstack.com/question/q-2189)
+- [Q-22107 项目中的多级评论功能怎样实现？](../questions/Q-22107.md) · [在线阅读](https://mianstack.com/question/q-22107)
 - [Q-2213 热门直播万人同时点赞竞争同一行锁，如何解决？](../questions/Q-2213.md) · [在线阅读](https://mianstack.com/question/q-2213)
 - [Q-2214 上万个直播间即使批量更新仍产生大量数据库写请求，如何处理？](../questions/Q-2214.md) · [在线阅读](https://mianstack.com/question/q-2214)
+- [Q-22304 如何从零设计并交付全栈功能，兼顾接口契约、数据模型和版本兼容？](../questions/Q-22304.md) · [在线阅读](https://mianstack.com/question/q-22304)
+- [Q-22402 大文件分片的基本思路是什么？](../questions/Q-22402.md) · [在线阅读](https://mianstack.com/question/q-22402)
 - [Q-2348 如何解决热点账户问题？](../questions/Q-2348.md) · [在线阅读](https://mianstack.com/question/q-2348)
 - [Q-2413 项目的数据如何存储？](../questions/Q-2413.md) · [在线阅读](https://mianstack.com/question/q-2413)
 - [Q-2452 什么是微服务？](../questions/Q-2452.md) · [在线阅读](https://mianstack.com/question/q-2452)

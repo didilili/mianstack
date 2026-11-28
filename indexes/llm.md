@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 1,557 道题，分为 8 个专题。
+共 1,562 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -476,6 +476,8 @@
 - [Q-19973 项目所用芯片的算力是多少，是否集成 NPU？](../questions/Q-19973.md) · [在线阅读](https://mianstack.com/question/q-19973)
 - [Q-21484 推理优化方案更换模型或硬件后是否仍然有效，怎样验证？](../questions/Q-21484.md) · [在线阅读](https://mianstack.com/question/q-21484)
 - [Q-2153 大模型如何逐步生成 Token？](../questions/Q-2153.md) · [在线阅读](https://mianstack.com/question/q-2153)
+- [Q-21654 KV Cache 与 Prefix Cache 有什么区别和联系？](../questions/Q-21654.md) · [在线阅读](https://mianstack.com/question/q-21654)
+- [Q-21655 DeepInfer 采用了哪些推理工程优化，各自解决什么问题？](../questions/Q-21655.md) · [在线阅读](https://mianstack.com/question/q-21655)
 - [Q-2176 模型的 Prompt Cache 如何工作？](../questions/Q-2176.md) · [在线阅读](https://mianstack.com/question/q-2176)
 - [Q-2465 Lost in the Middle 现象是什么原理？](../questions/Q-2465.md) · [在线阅读](https://mianstack.com/question/q-2465)
 - [Q-2718 KV Cache 缓存什么，怎样影响推理速度和显存？](../questions/Q-2718.md) · [在线阅读](https://mianstack.com/question/q-2718) · **已有答案**
@@ -653,6 +655,8 @@
 - [Q-19848 你了解哪些国内外视频生成模型，它们的能力和限制有什么区别？](../questions/Q-19848.md) · [在线阅读](https://mianstack.com/question/q-19848)
 - [Q-2143 多模态 Agent 中视觉编码器的信息如何与语言模型连接和融合？](../questions/Q-2143.md) · [在线阅读](https://mianstack.com/question/q-2143)
 - [Q-21438 时间 IoU 怎样衡量视频片段定位，预测区间包住答案是否就会高分？](../questions/Q-21438.md) · [在线阅读](https://mianstack.com/question/q-21438)
+- [Q-21752 如何从对数似然推导 VAE 的 ELBO？](../questions/Q-21752.md) · [在线阅读](https://mianstack.com/question/q-21752)
+- [Q-22003 在面试对话中，如何结合语言与人脸表情设计情绪识别方案？](../questions/Q-22003.md) · [在线阅读](https://mianstack.com/question/q-22003)
 - [Q-2356 如何实现关键帧场景检测？](../questions/Q-2356.md) · [在线阅读](https://mianstack.com/question/q-2356)
 - [Q-2793 是否阅读过 Qwen2.5-VL 技术报告，理解哪些内容？](../questions/Q-2793.md) · [在线阅读](https://mianstack.com/question/q-2793)
 - [Q-2894 如何将深度相机二维图像转换成三维坐标？](../questions/Q-2894.md) · [在线阅读](https://mianstack.com/question/q-2894)
@@ -1149,6 +1153,7 @@
 - [Q-20261 最终目标是 GMV 而非检索有效率时，应该怎样重新设计搜索项目？](../questions/Q-20261.md) · [在线阅读](https://mianstack.com/question/q-20261)
 - [Q-20705 怎样定义、统计并降低推荐推送中的无效曝光？](../questions/Q-20705.md) · [在线阅读](https://mianstack.com/question/q-20705)
 - [Q-21237 K-Median 聚类的核心算法是什么？](../questions/Q-21237.md) · [在线阅读](https://mianstack.com/question/q-21237)
+- [Q-21750 什么是表征学习，怎样判断项目是否属于表征学习任务？](../questions/Q-21750.md) · [在线阅读](https://mianstack.com/question/q-21750)
 - [Q-2679 K-Means 等聚类方法如何工作，能否保证全局最优？](../questions/Q-2679.md) · [在线阅读](https://mianstack.com/question/q-2679)
 - [Q-2722 如何识别广告作弊用户和流量主，选择难以伪造的特征？](../questions/Q-2722.md) · [在线阅读](https://mianstack.com/question/q-2722)
 - [Q-2723 如何用位置、WiFi 和关联信息建立广告作弊团伙模型？](../questions/Q-2723.md) · [在线阅读](https://mianstack.com/question/q-2723)

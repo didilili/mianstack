@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 1,706 道题，分为 12 个专题。
+共 1,718 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -300,6 +300,7 @@
 - [Q-21444 不用自由规划 Agent，怎样设计保险咨询、理赔和退保机器人？](../questions/Q-21444.md) · [在线阅读](https://mianstack.com/question/q-21444)
 - [Q-2148 本地部署 Agent 排查异常进程时，需要考虑哪些问题？](../questions/Q-2148.md) · [在线阅读](https://mianstack.com/question/q-2148)
 - [Q-2150 如果为现有 Agent 扩展新能力，你会设计哪些功能？](../questions/Q-2150.md) · [在线阅读](https://mianstack.com/question/q-2150)
+- [Q-21582 多 Agent 平台由谁拆分用户任务，负责拆分的 Agent 如何指定？](../questions/Q-21582.md) · [在线阅读](https://mianstack.com/question/q-21582)
 - [Q-2257 全链路追踪为何使用 Agent，而不用平台能力？](../questions/Q-2257.md) · [在线阅读](https://mianstack.com/question/q-2257)
 - [Q-2269 成熟企业级 Agent 系统应具备哪些核心能力？](../questions/Q-2269.md) · [在线阅读](https://mianstack.com/question/q-2269)
 - [Q-2329 画布看板能否实现项目中的这套操作？](../questions/Q-2329.md) · [在线阅读](https://mianstack.com/question/q-2329)
@@ -491,12 +492,15 @@
 - [Q-21298 日程 Agent 怎样根据用户查询空闲时段的意图，决定第一步工具调用？](../questions/Q-21298.md) · [在线阅读](https://mianstack.com/question/q-21298)
 - [Q-21300 约束没有可行解且重复查询没有新信息时，Agent 应怎样停止并给出有用答复？](../questions/Q-21300.md) · [在线阅读](https://mianstack.com/question/q-21300)
 - [Q-2131 项目使用什么 Agent Runtime？](../questions/Q-2131.md) · [在线阅读](https://mianstack.com/question/q-2131)
+- [Q-21505 Agent 项目中的 watchdog 依据哪些信号判断任务跑偏？](../questions/Q-21505.md) · [在线阅读](https://mianstack.com/question/q-21505)
 - [Q-2151 Agent 遇到无法解决的场景时应怎样处理？](../questions/Q-2151.md) · [在线阅读](https://mianstack.com/question/q-2151)
 - [Q-2186 TodoStore 的作用是什么？](../questions/Q-2186.md) · [在线阅读](https://mianstack.com/question/q-2186)
 - [Q-2187 Agent 忘记更新 TodoStore 时如何处理？](../questions/Q-2187.md) · [在线阅读](https://mianstack.com/question/q-2187)
 - [Q-2188 TodoStore 提醒间隔如何确定，为什么设置 5 轮，是否统计过工具调用轮数？](../questions/Q-2188.md) · [在线阅读](https://mianstack.com/question/q-2188)
 - [Q-2193 为什么由后端而非 Agent 判断未领取 Intent 和新 Fact？](../questions/Q-2193.md) · [在线阅读](https://mianstack.com/question/q-2193)
 - [Q-2194 项目里的 Intent 是否等同传统用户意图识别？](../questions/Q-2194.md) · [在线阅读](https://mianstack.com/question/q-2194)
+- [Q-22001 大模型的级联意图识别怎样设计与实现？](../questions/Q-22001.md) · [在线阅读](https://mianstack.com/question/q-22001)
+- [Q-22002 级联意图识别中的缓存容量怎样确定，如何验证取值依据？](../questions/Q-22002.md) · [在线阅读](https://mianstack.com/question/q-22002)
 - [Q-2227 金融 Agent 执行股价提醒等定时任务时，哪些场景应带入历史上下文？](../questions/Q-2227.md) · [在线阅读](https://mianstack.com/question/q-2227)
 - [Q-2253 Plan Mode 如何设计，怎样拆解任务与组织执行？](../questions/Q-2253.md) · [在线阅读](https://mianstack.com/question/q-2253) · **已有答案**
 - [Q-2294 子 Agent 选择失败时如何处理？](../questions/Q-2294.md) · [在线阅读](https://mianstack.com/question/q-2294)
@@ -635,6 +639,8 @@
 - [Q-2136 压缩后的信息怎样传回对话？](../questions/Q-2136.md) · [在线阅读](https://mianstack.com/question/q-2136)
 - [Q-21425 压缩模型的窗口也小于工具输出时，怎样压缩超长工具结果？](../questions/Q-21425.md) · [在线阅读](https://mianstack.com/question/q-21425)
 - [Q-21448 怎样确定对话历史窗口的轮数阈值？](../questions/Q-21448.md) · [在线阅读](https://mianstack.com/question/q-21448)
+- [Q-21501 项目中 Spine 的 scope 标签如何表示和组织？](../questions/Q-21501.md) · [在线阅读](https://mianstack.com/question/q-21501)
+- [Q-21502 单个 scope 已经过大时，Spine 如何控制上下文占用？](../questions/Q-21502.md) · [在线阅读](https://mianstack.com/question/q-21502)
 - [Q-2175 项目中哪些内容应送入上下文、裁剪或写入 System Prompt？](../questions/Q-2175.md) · [在线阅读](https://mianstack.com/question/q-2175) · **已有答案**
 - [Q-2181 自动化红队 Agent 的核心架构是什么，如何安排记忆、上下文与压缩？](../questions/Q-2181.md) · [在线阅读](https://mianstack.com/question/q-2181)
 - [Q-2198 全量摘要压缩时，最近保留的 8 条消息是否也参与摘要？](../questions/Q-2198.md) · [在线阅读](https://mianstack.com/question/q-2198)
@@ -764,6 +770,7 @@
 - [Q-2007 Agent Memory 是什么？](../questions/Q-2007.md) · [在线阅读](https://mianstack.com/question/q-2007) · **已有答案**
 - [Q-20905 你对 Pi 的记忆管理系统做了哪些重构，具体怎样实现？](../questions/Q-20905.md) · [在线阅读](https://mianstack.com/question/q-20905)
 - [Q-20906 Pi Coding Agent 原始的记忆管理系统如何设计？](../questions/Q-20906.md) · [在线阅读](https://mianstack.com/question/q-20906)
+- [Q-21500 项目中的 Spine 记忆机制如何实现，与传统滑动窗口有什么区别？](../questions/Q-21500.md) · [在线阅读](https://mianstack.com/question/q-21500)
 - [Q-2255 用户偏好如何处理和存储，为什么异步处理？](../questions/Q-2255.md) · [在线阅读](https://mianstack.com/question/q-2255)
 - [Q-2275 为什么用 Markdown 管理记忆，相比 RAG 有哪些考量？](../questions/Q-2275.md) · [在线阅读](https://mianstack.com/question/q-2275)
 - [Q-2276 记忆更新时如何保证语义匹配准确，匹配错误如何处理？](../questions/Q-2276.md) · [在线阅读](https://mianstack.com/question/q-2276)
@@ -940,6 +947,7 @@
 - [Q-21228 Agent 工具调用怎样衔接参数、权限校验、沙箱执行和结果回灌？](../questions/Q-21228.md) · [在线阅读](https://mianstack.com/question/q-21228)
 - [Q-21297 意图分类、槽位抽取与工具选择有什么关系，前两项正确时为什么仍可能选错工具？](../questions/Q-21297.md) · [在线阅读](https://mianstack.com/question/q-21297)
 - [Q-2141 工具返回结果的消息结构如何设计，为什么单独使用 Tool Message？](../questions/Q-2141.md) · [在线阅读](https://mianstack.com/question/q-2141)
+- [Q-21650 Agent 的工具校验在什么时机执行，如何实现实时校验？](../questions/Q-21650.md) · [在线阅读](https://mianstack.com/question/q-21650)
 - [Q-2196 Agent 输出有哪些格式要求，后端如何校验？](../questions/Q-2196.md) · [在线阅读](https://mianstack.com/question/q-2196)
 - [Q-2197 Agent 输出格式校验失败时，是否应重新执行整个任务？](../questions/Q-2197.md) · [在线阅读](https://mianstack.com/question/q-2197)
 - [Q-2224 你对 DSH 有哪些了解？](../questions/Q-2224.md) · [在线阅读](https://mianstack.com/question/q-2224)
@@ -1624,6 +1632,10 @@
 - [Q-2036 如何看待 DeepSeek Harness？](../questions/Q-2036.md) · [在线阅读](https://mianstack.com/question/q-2036) · **已有答案**
 - [Q-2040 从 Harness Engineering 视角如何理解 Skill、MCP 和 Agent？](../questions/Q-2040.md) · [在线阅读](https://mianstack.com/question/q-2040)
 - [Q-21488 Agent Runtime 按业务字段精简工具返回时，如何划分通用机制与业务适配？](../questions/Q-21488.md) · [在线阅读](https://mianstack.com/question/q-21488)
+- [Q-21580 DeepSeek Harness 与 Codex 的使用体验有什么区别，Codex 的优势是什么？](../questions/Q-21580.md) · [在线阅读](https://mianstack.com/question/q-21580)
+- [Q-21850 Eino 框架包含哪些核心组件，如何协作完成一次调用？](../questions/Q-21850.md) · [在线阅读](https://mianstack.com/question/q-21850)
+- [Q-21851 Eino 中 Chain 与 Graph 有什么区别，怎样选择？](../questions/Q-21851.md) · [在线阅读](https://mianstack.com/question/q-21851)
+- [Q-21852 Eino 的钩子与回调在什么时机执行，可以扩展哪些行为？](../questions/Q-21852.md) · [在线阅读](https://mianstack.com/question/q-21852)
 - [Q-2232 为什么选择 OpenManus，而不用 LangGraph 实现 Agent 编排？](../questions/Q-2232.md) · [在线阅读](https://mianstack.com/question/q-2232)
 - [Q-2252 调研过哪些 AI 框架，哪些更适合长链路场景？](../questions/Q-2252.md) · [在线阅读](https://mianstack.com/question/q-2252)
 - [Q-2302 项目的 Harness 如何设计？](../questions/Q-2302.md) · [在线阅读](https://mianstack.com/question/q-2302) · **已有答案**

@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 2,029 道题，分为 10 个专题。
+共 2,032 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -241,6 +241,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-20714 项目如何把上传文件流式落盘，经 PDF.js 解析切分后交给大模型？](../questions/Q-20714.md) · [在线阅读](https://mianstack.com/question/q-20714)
 - [Q-21213 模型识别图片缺陷后，怎样在原图上标记缺陷位置？](../questions/Q-21213.md) · [在线阅读](https://mianstack.com/question/q-21213)
 - [Q-21217 平台侧与用户侧的质量门禁和校验应放在哪里？](../questions/Q-21217.md) · [在线阅读](https://mianstack.com/question/q-21217)
+- [Q-21753 如何为数据召回自动化模块设计提示词与配套流程？](../questions/Q-21753.md) · [在线阅读](https://mianstack.com/question/q-21753)
+- [Q-22104 项目中的 AG-UI 事件流主要承担什么职责？](../questions/Q-22104.md) · [在线阅读](https://mianstack.com/question/q-22104)
 - [Q-2518 模型的流式输出如何实现？](../questions/Q-2518.md) · [在线阅读](https://mianstack.com/question/q-2518)
 - [Q-3135 对接多家模型厂商时，如何设计统一调用网关屏蔽接口差异？](../questions/Q-3135.md) · [在线阅读](https://mianstack.com/question/q-3135)
 - [Q-3329 如何设计一个大模型网关系统？](../questions/Q-3329.md) · [在线阅读](https://mianstack.com/question/q-3329)
@@ -1348,6 +1350,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21250 是否支持过 ResNet 等传统模型的推理？](../questions/Q-21250.md) · [在线阅读](https://mianstack.com/question/q-21250)
 - [Q-21457 模型服务怎样借助配置中心切换模型版本并同时放量？](../questions/Q-21457.md) · [在线阅读](https://mianstack.com/question/q-21457)
 - [Q-21459 模型服务中的过滤逻辑为什么要前置，如何判断哪些过滤可以提前执行？](../questions/Q-21459.md) · [在线阅读](https://mianstack.com/question/q-21459)
+- [Q-21583 模型轻量化部署有哪些常用方法，如何选择？](../questions/Q-21583.md) · [在线阅读](https://mianstack.com/question/q-21583)
 - [Q-2237 Agent 扩展为分布式架构时，如何覆盖大量设备和本地、云端执行？](../questions/Q-2237.md) · [在线阅读](https://mianstack.com/question/q-2237) · **已有答案**
 - [Q-2306 算法如何工程化部署？](../questions/Q-2306.md) · [在线阅读](https://mianstack.com/question/q-2306)
 - [Q-2307 NFS 与 VPC 有什么区别？](../questions/Q-2307.md) · [在线阅读](https://mianstack.com/question/q-2307)

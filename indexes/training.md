@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 1,136 道题，分为 9 个专题。
+共 1,140 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -104,6 +104,9 @@
 - [Q-21426 项目训练数据对采用什么采样策略，怎样验证样本覆盖？](../questions/Q-21426.md) · [在线阅读](https://mianstack.com/question/q-21426)
 - [Q-21433 修复 Bad Case 的新增训练数据应混入原数据，还是单独训练？](../questions/Q-21433.md) · [在线阅读](https://mianstack.com/question/q-21433)
 - [Q-21489 模型训练项目中怎样界定难样本？](../questions/Q-21489.md) · [在线阅读](https://mianstack.com/question/q-21489)
+- [Q-21651 为通用模型获取训练数据时，怎样满足不同学科的覆盖与推理需求？](../questions/Q-21651.md) · [在线阅读](https://mianstack.com/question/q-21651)
+- [Q-21652 多模态预训练数据通常如何获取？](../questions/Q-21652.md) · [在线阅读](https://mianstack.com/question/q-21652)
+- [Q-21653 文本训练数据如何进行语义去重，并控制误删与漏检？](../questions/Q-21653.md) · [在线阅读](https://mianstack.com/question/q-21653)
 - [Q-2681 训练数据的配比应如何确定？](../questions/Q-2681.md) · [在线阅读](https://mianstack.com/question/q-2681)
 - [Q-2687 RL 训练数据如何构建，能否直接复用 SFT 数据？](../questions/Q-2687.md) · [在线阅读](https://mianstack.com/question/q-2687)
 - [Q-2698 项目训练集有多少数据，数据规模如何确定？](../questions/Q-2698.md) · [在线阅读](https://mianstack.com/question/q-2698)
@@ -225,6 +228,7 @@
 - [Q-2021 Mid-training 与 Post-training 有什么区别？](../questions/Q-2021.md) · [在线阅读](https://mianstack.com/question/q-2021)
 - [Q-2022 业务算法什么时候应该训练模型？](../questions/Q-2022.md) · [在线阅读](https://mianstack.com/question/q-2022)
 - [Q-2145 Agent 训练为什么可能需要 Mask Observation Token？](../questions/Q-2145.md) · [在线阅读](https://mianstack.com/question/q-2145)
+- [Q-22100 Mid-training 的目标、训练流程和验收方式是什么？](../questions/Q-22100.md) · [在线阅读](https://mianstack.com/question/q-22100)
 - [Q-2323 Agent 如何通过 SFT 训练？](../questions/Q-2323.md) · [在线阅读](https://mianstack.com/question/q-2323)
 - [Q-2324 工具调用本身与基于结果继续生成，哪部分更依赖 SFT？](../questions/Q-2324.md) · [在线阅读](https://mianstack.com/question/q-2324)
 - [Q-2640 除了幻觉，大模型还存在哪些问题？](../questions/Q-2640.md) · [在线阅读](https://mianstack.com/question/q-2640)

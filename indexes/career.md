@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 1,371 道题，分为 9 个专题。
+共 1,379 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -467,6 +467,8 @@
 - [Q-21403 FDE 与研发或全栈开发的职责有什么区别？](../questions/Q-21403.md) · [在线阅读](https://mianstack.com/question/q-21403)
 - [Q-2159 传统后端与 Agent 开发哪个难度更高，为什么？](../questions/Q-2159.md) · [在线阅读](https://mianstack.com/question/q-2159)
 - [Q-2161 如何判断哪些需求值得做、哪些不值得做？](../questions/Q-2161.md) · [在线阅读](https://mianstack.com/question/q-2161)
+- [Q-21782 SAP 发展 AI 业务有哪些优势？](../questions/Q-21782.md) · [在线阅读](https://mianstack.com/question/q-21782)
+- [Q-22105 你怎样理解产品思维？](../questions/Q-22105.md) · [在线阅读](https://mianstack.com/question/q-22105)
 - [Q-2396 如何看待 FDE 的职责？](../questions/Q-2396.md) · [在线阅读](https://mianstack.com/question/q-2396)
 - [Q-2486 你对小鹏自动驾驶技术有哪些了解？](../questions/Q-2486.md) · [在线阅读](https://mianstack.com/question/q-2486)
 - [Q-2513 非研发人员提出需求时，研发如何确认需求真实性？](../questions/Q-2513.md) · [在线阅读](https://mianstack.com/question/q-2513)
@@ -598,6 +600,7 @@
 - [Q-21084 从实用性和业务价值看，你的哪段实习或项目工作最好？](../questions/Q-21084.md) · [在线阅读](https://mianstack.com/question/q-21084)
 - [Q-21284 项目怎样统计关键词规则的命中率，实际有多少请求被规则覆盖？](../questions/Q-21284.md) · [在线阅读](https://mianstack.com/question/q-21284)
 - [Q-21287 你实际设计过多少个数据看板，怎样说明完成范围？](../questions/Q-21287.md) · [在线阅读](https://mianstack.com/question/q-21287)
+- [Q-21751 怎样说明项目方案的理论依据，并区分方法改进与资源投入带来的收益？](../questions/Q-21751.md) · [在线阅读](https://mianstack.com/question/q-21751)
 - [Q-2305 项目面向哪些用户，QPS 等指标是多少？](../questions/Q-2305.md) · [在线阅读](https://mianstack.com/question/q-2305)
 - [Q-2412 你如何优化项目产出？](../questions/Q-2412.md) · [在线阅读](https://mianstack.com/question/q-2412)
 - [Q-2991 能否现场投屏展示项目实际效果？](../questions/Q-2991.md) · [在线阅读](https://mianstack.com/question/q-2991)
@@ -706,6 +709,8 @@
 - [Q-20306 采购合作中你怎样议价，如何判断谈判结果是否合适？](../questions/Q-20306.md) · [在线阅读](https://mianstack.com/question/q-20306)
 - [Q-20555 刚培训完的新员工要带新人团队在两个月内交付项目，自身技术和业务储备不足时怎么办？](../questions/Q-20555.md) · [在线阅读](https://mianstack.com/question/q-20555)
 - [Q-21286 数据看板的需求由谁提出，怎样和 DA、业务方确定指标与展示？](../questions/Q-21286.md) · [在线阅读](https://mianstack.com/question/q-21286)
+- [Q-21781 项目出现危机时，如何安排客户交付并沟通？](../questions/Q-21781.md) · [在线阅读](https://mianstack.com/question/q-21781)
+- [Q-22103 你参与的开源社区会有用户主动提交 Issue 吗？](../questions/Q-22103.md) · [在线阅读](https://mianstack.com/question/q-22103)
 - [Q-2393 如何与用户沟通需求与问题？](../questions/Q-2393.md) · [在线阅读](https://mianstack.com/question/q-2393)
 - [Q-2482 平时如何沟通需求，遇到困难怎样解决？](../questions/Q-2482.md) · [在线阅读](https://mianstack.com/question/q-2482)
 - [Q-2587 团队的规模和组织形式是什么？](../questions/Q-2587.md) · [在线阅读](https://mianstack.com/question/q-2587)
@@ -905,6 +910,9 @@
 - [Q-21205 除主要技术方向以外，你还学习过哪些内容？](../questions/Q-21205.md) · [在线阅读](https://mianstack.com/question/q-21205)
 - [Q-21268 给过去一年的自己打多少分，哪些方面还做得不够？](../questions/Q-21268.md) · [在线阅读](https://mianstack.com/question/q-21268)
 - [Q-21288 在学校学习阶段接触和使用过哪些大数据工程技术？](../questions/Q-21288.md) · [在线阅读](https://mianstack.com/question/q-21288)
+- [Q-22101 请介绍 GSoC 的参与流程、奖金机制及所在社区的参与情况。](../questions/Q-22101.md) · [在线阅读](https://mianstack.com/question/q-22101)
+- [Q-22102 参与开源社区带来了哪些收获？](../questions/Q-22102.md) · [在线阅读](https://mianstack.com/question/q-22102)
+- [Q-22106 在同学或同事中，你是否遇到过同样参与开源项目的人？](../questions/Q-22106.md) · [在线阅读](https://mianstack.com/question/q-22106)
 - [Q-2296 有哪些 Agent 知识是在亲自实践后才学到的？](../questions/Q-2296.md) · [在线阅读](https://mianstack.com/question/q-2296)
 - [Q-2387 如何设计 Agent 教程章节、组织来源并判断教程质量？](../questions/Q-2387.md) · [在线阅读](https://mianstack.com/question/q-2387)
 - [Q-2388 研究 Claude Code 等 Coding Agent 应重点研究哪些内容？](../questions/Q-2388.md) · [在线阅读](https://mianstack.com/question/q-2388)

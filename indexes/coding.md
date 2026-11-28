@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 838 道题，分为 9 个专题。
+共 839 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -163,6 +163,7 @@
 - [Q-2096 为包含小数的输入添加千位分隔符。](../questions/Q-2096.md) · [在线阅读](https://mianstack.com/question/q-2096)
 - [Q-21233 不使用临时变量交换两个整数，可以怎样实现，各有什么限制？](../questions/Q-21233.md) · [在线阅读](https://mianstack.com/question/q-21233)
 - [Q-21400 对数组去重、筛出偶数、排序并返回前三个元素。](../questions/Q-21400.md) · [在线阅读](https://mianstack.com/question/q-21400)
+- [Q-21551 给定 10^5 个有色球，每次消除三个同色球后可补任意颜色，清空全部球最少补多少？](../questions/Q-21551.md) · [在线阅读](https://mianstack.com/question/q-21551)
 - [Q-2285 给定 n 个会议起止时间，判断一个人能否全部参加。](../questions/Q-2285.md) · [在线阅读](https://mianstack.com/question/q-2285)
 - [Q-2446 求每个元素出现次数最多为 K 的最长子数组。](../questions/Q-2446.md) · [在线阅读](https://mianstack.com/question/q-2446)
 - [Q-2459 实现大数相加。](../questions/Q-2459.md) · [在线阅读](https://mianstack.com/question/q-2459)
