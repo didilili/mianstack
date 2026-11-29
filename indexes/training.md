@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 1,140 道题，分为 9 个专题。
+共 1,145 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -509,6 +509,8 @@
 - [Q-20258 多个奖励分数接近时，怎样判断哪个奖励维度在发挥作用？](../questions/Q-20258.md) · [在线阅读](https://mianstack.com/question/q-20258)
 - [Q-20259 多维奖励是否需要解耦，应该怎样设计并验证？](../questions/Q-20259.md) · [在线阅读](https://mianstack.com/question/q-20259)
 - [Q-2144 SFT、强化学习和 Agentic CFT 分别解决什么问题？](../questions/Q-2144.md) · [在线阅读](https://mianstack.com/question/q-2144)
+- [Q-22427 Dr.GRPO 相比原版 GRPO、PPO 和 DPO 有哪些改进与取舍？](../questions/Q-22427.md) · [在线阅读](https://mianstack.com/question/q-22427)
+- [Q-22428 强化学习训练中奖励分值集中、区分度不足时，如何优化反馈信号？](../questions/Q-22428.md) · [在线阅读](https://mianstack.com/question/q-22428)
 - [Q-2468 GRPO 的 Loss 如何计算？](../questions/Q-2468.md) · [在线阅读](https://mianstack.com/question/q-2468)
 - [Q-2469 Deep Research 如何与强化学习结合？](../questions/Q-2469.md) · [在线阅读](https://mianstack.com/question/q-2469)
 - [Q-2474 GRPO 训练实际使用什么数据？](../questions/Q-2474.md) · [在线阅读](https://mianstack.com/question/q-2474) · **已有答案**
@@ -722,6 +724,8 @@
 - [Q-21428 OPSD 中的特权信息指什么，怎样参与训练？](../questions/Q-21428.md) · [在线阅读](https://mianstack.com/question/q-21428)
 - [Q-21431 训练 Teacher 模型时，如何比较 OPSD 与 SFT 加 RL 等基线？](../questions/Q-21431.md) · [在线阅读](https://mianstack.com/question/q-21431)
 - [Q-21432 OPSD 为什么可能产生幻觉，怎样定位原因？](../questions/Q-21432.md) · [在线阅读](https://mianstack.com/question/q-21432)
+- [Q-22425 教师用完整上下文采样、学生用压缩上下文做 SFT，会有哪些风险，如何修复？](../questions/Q-22425.md) · [在线阅读](https://mianstack.com/question/q-22425)
+- [Q-22426 用强闭源模型蒸馏小模型时，如何保证轨迹可学习，怎样理解 OPSD？](../questions/Q-22426.md) · [在线阅读](https://mianstack.com/question/q-22426)
 - [Q-2970 蒸馏时如何避免学生学到教师错误的推理链？](../questions/Q-2970.md) · [在线阅读](https://mianstack.com/question/q-2970)
 - [Q-3270 什么是知识蒸馏？](../questions/Q-3270.md) · [在线阅读](https://mianstack.com/question/q-3270)
 - [Q-4166 模型蒸馏数据如何构造和清洗？](../questions/Q-4166.md) · [在线阅读](https://mianstack.com/question/q-4166)
@@ -1059,6 +1063,7 @@
 - [Q-20052 多机大模型训练被慢 GPU 节点拖累时，如何定位并设计硬件监控采集？](../questions/Q-20052.md) · [在线阅读](https://mianstack.com/question/q-20052)
 - [Q-2018 模型效果不好时，如何判断问题来自预训练、后训练还是数据？](../questions/Q-2018.md) · [在线阅读](https://mianstack.com/question/q-2018)
 - [Q-20556 项目采用哪些损失函数和优化方式，对应公式怎样表达？](../questions/Q-20556.md) · [在线阅读](https://mianstack.com/question/q-20556)
+- [Q-22424 基座模型在评测集上全部得零分时，后续训练流程应如何规划？](../questions/Q-22424.md) · [在线阅读](https://mianstack.com/question/q-22424)
 - [Q-2683 微调时如何判断并缓解过拟合？](../questions/Q-2683.md) · [在线阅读](https://mianstack.com/question/q-2683)
 - [Q-2684 SFT 常用的损失函数是什么，如何选择和计算？](../questions/Q-2684.md) · [在线阅读](https://mianstack.com/question/q-2684)
 - [Q-2705 训练时如何选择关键超参数并判断其影响？](../questions/Q-2705.md) · [在线阅读](https://mianstack.com/question/q-2705)

@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 1,562 道题，分为 8 个专题。
+共 1,563 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -166,6 +166,7 @@
 - [Q-18757 Token Mixing 的时间复杂度怎样分析，与 Transformer 相比有哪些优势？](../questions/Q-18757.md) · [在线阅读](https://mianstack.com/question/q-18757)
 - [Q-18850 怎样介绍大语言模型的基本原理与能力？](../questions/Q-18850.md) · [在线阅读](https://mianstack.com/question/q-18850)
 - [Q-18851 VAE 与大语言模型的建模目标和生成方式有什么区别？](../questions/Q-18851.md) · [在线阅读](https://mianstack.com/question/q-18851)
+- [Q-22423 Qwen3 的 Embedding、Reranker 与传统 BERT 类模型相比，训练和推理机制有什么差异？](../questions/Q-22423.md) · [在线阅读](https://mianstack.com/question/q-22423)
 - [Q-2677 大模型推理中各层 Tensor 的维度如何变化？](../questions/Q-2677.md) · [在线阅读](https://mianstack.com/question/q-2677)
 - [Q-2707 DeepSeek-R1 的主要技术贡献是什么？](../questions/Q-2707.md) · [在线阅读](https://mianstack.com/question/q-2707)
 - [Q-2835 Dense 模型与 MoE 模型有什么区别？](../questions/Q-2835.md) · [在线阅读](https://mianstack.com/question/q-2835)

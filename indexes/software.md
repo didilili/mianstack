@@ -6,7 +6,7 @@
 
 语言、框架、前后端、操作系统、网络、存储、并发与分布式系统。
 
-共 4,830 道题，分为 20 个专题。
+共 4,850 道题，分为 20 个专题。
 
 ## 页内导航
 
@@ -1147,6 +1147,8 @@
 - [Q-21406 二维交互项目为什么选择 Pixi.js，而不是 Three.js？](../questions/Q-21406.md) · [在线阅读](https://mianstack.com/question/q-21406)
 - [Q-22400 前端防抖的原理是什么？](../questions/Q-22400.md) · [在线阅读](https://mianstack.com/question/q-22400)
 - [Q-22401 浏览器标签页之间有哪些通信方式？](../questions/Q-22401.md) · [在线阅读](https://mianstack.com/question/q-22401)
+- [Q-22471 你做过哪些前端搭建工作，是否实现过拦截校验和邮件发送？](../questions/Q-22471.md) · [在线阅读](https://mianstack.com/question/q-22471)
+- [Q-22472 你是否实现过主路由下组织多个子页面的前端项目？](../questions/Q-22472.md) · [在线阅读](https://mianstack.com/question/q-22472)
 - [Q-2326 前端开发者编写后端时应注意哪些问题？](../questions/Q-2326.md) · [在线阅读](https://mianstack.com/question/q-2326)
 - [Q-2373 是否熟悉 React？请说明对其核心机制的理解。](../questions/Q-2373.md) · [在线阅读](https://mianstack.com/question/q-2373)
 - [Q-2456 如何完成前后端跨领域开发？](../questions/Q-2456.md) · [在线阅读](https://mianstack.com/question/q-2456)
@@ -1675,6 +1677,11 @@
 - [Q-21481 分页与分段的存储管理有什么区别？](../questions/Q-21481.md) · [在线阅读](https://mianstack.com/question/q-21481)
 - [Q-2155 查看机器 CPU 和进程状态常用哪些命令？](../questions/Q-2155.md) · [在线阅读](https://mianstack.com/question/q-2155)
 - [Q-22201 单个线程跑满时，CPU 使用率如何计算？](../questions/Q-22201.md) · [在线阅读](https://mianstack.com/question/q-22201)
+- [Q-22405 嵌入式项目中多任务之间的数据交互如何设计？](../questions/Q-22405.md) · [在线阅读](https://mianstack.com/question/q-22405)
+- [Q-22406 硬件原理图、驱动接口与软件预期不一致时，如何协同定位和处理？](../questions/Q-22406.md) · [在线阅读](https://mianstack.com/question/q-22406)
+- [Q-22407 SPI 的 CPOL、CPHA 如何组合成四种工作模式？](../questions/Q-22407.md) · [在线阅读](https://mianstack.com/question/q-22407)
+- [Q-22408 嵌入式系统中的临界区是什么，如何保护？](../questions/Q-22408.md) · [在线阅读](https://mianstack.com/question/q-22408)
+- [Q-22409 轮询和中断两种 IO 处理方式有哪些优缺点，如何选择？](../questions/Q-22409.md) · [在线阅读](https://mianstack.com/question/q-22409)
 - [Q-2380 键盘输入字符到应用读取之间发生了什么？](../questions/Q-2380.md) · [在线阅读](https://mianstack.com/question/q-2380)
 - [Q-2381 调用 malloc 后，操作系统会立即分配物理内存吗？](../questions/Q-2381.md) · [在线阅读](https://mianstack.com/question/q-2381)
 - [Q-2382 缺页中断与普通中断有什么区别？](../questions/Q-2382.md) · [在线阅读](https://mianstack.com/question/q-2382)
@@ -2205,6 +2212,7 @@
 - [Q-21272 WebSocket 能否像 HTTP 请求一样设置 Authorization 请求头，怎样完成身份校验？](../questions/Q-21272.md) · [在线阅读](https://mianstack.com/question/q-21272)
 - [Q-2139 TCP 如何保证可靠传输，发生丢包时如何处理？](../questions/Q-2139.md) · [在线阅读](https://mianstack.com/question/q-2139) · **已有答案**
 - [Q-2158 访问下游 TCP 服务连接超时时，如何完整排查？](../questions/Q-2158.md) · [在线阅读](https://mianstack.com/question/q-2158)
+- [Q-22476 同一采集任务中，Python 脚本被拦截而 WorkBuddy 未被拦截，应如何分析差异？](../questions/Q-22476.md) · [在线阅读](https://mianstack.com/question/q-22476)
 - [Q-2434 是否做过 NIO 开发，Reactor 模式如何工作？](../questions/Q-2434.md) · [在线阅读](https://mianstack.com/question/q-2434)
 - [Q-2455 RPC 使用什么请求协议？](../questions/Q-2455.md) · [在线阅读](https://mianstack.com/question/q-2455)
 - [Q-2620 HTTPS 是什么，如何保障传输安全？](../questions/Q-2620.md) · [在线阅读](https://mianstack.com/question/q-2620)
@@ -2520,6 +2528,7 @@
 - [Q-22203 一个班每位学生有六科成绩，如何用 SQL 查出最高总分及对应学生？](../questions/Q-22203.md) · [在线阅读](https://mianstack.com/question/q-22203)
 - [Q-22302 Elasticsearch 的 text、keyword 与 dense_vector 各适合什么查询，如何组合字段？](../questions/Q-22302.md) · [在线阅读](https://mianstack.com/question/q-22302)
 - [Q-2243 什么情况下加表锁，什么情况下加行锁？](../questions/Q-2243.md) · [在线阅读](https://mianstack.com/question/q-2243)
+- [Q-22467 你对 SQL 熟悉到什么程度，哪些部分自己完成、哪些依赖大模型？](../questions/Q-22467.md) · [在线阅读](https://mianstack.com/question/q-22467)
 - [Q-2336 索引的最左匹配规则是什么？](../questions/Q-2336.md) · [在线阅读](https://mianstack.com/question/q-2336)
 - [Q-2389 如何设计存储 K 线数据的表？](../questions/Q-2389.md) · [在线阅读](https://mianstack.com/question/q-2389)
 - [Q-2439 关联 Employee 与 Salary 表，查询各部门薪资最高的全部员工，保留并列结果。](../questions/Q-2439.md) · [在线阅读](https://mianstack.com/question/q-2439)
@@ -3488,6 +3497,10 @@
 - [Q-21467 业务数据埋点怎样设计，应关注哪些核心观测指标？](../questions/Q-21467.md) · [在线阅读](https://mianstack.com/question/q-21467)
 - [Q-21855 Elasticsearch 如何组合多个查询条件？](../questions/Q-21855.md) · [在线阅读](https://mianstack.com/question/q-21855)
 - [Q-21859 你做过哪些在线服务或实时数据工具开发？](../questions/Q-21859.md) · [在线阅读](https://mianstack.com/question/q-21859)
+- [Q-22468 如何收集竞对的航司招标信息，汇总分析并对照自身能力提炼业务优势？](../questions/Q-22468.md) · [在线阅读](https://mianstack.com/question/q-22468)
+- [Q-22473 请介绍一个你实际完成的数据分析案例。](../questions/Q-22473.md) · [在线阅读](https://mianstack.com/question/q-22473)
+- [Q-22475 结合一次复杂数据处理任务，介绍数据定位、判断与提取的逻辑。](../questions/Q-22475.md) · [在线阅读](https://mianstack.com/question/q-22475)
+- [Q-22478 是否有通过接口取数的经验，实际对接过程是怎样的？](../questions/Q-22478.md) · [在线阅读](https://mianstack.com/question/q-22478)
 - [Q-2303 4GB 内存的电脑如何读取 10GB 日志，Python 迭代器如何用于此场景？](../questions/Q-2303.md) · [在线阅读](https://mianstack.com/question/q-2303)
 - [Q-2573 是否接触过大数据开发，做过哪些项目？](../questions/Q-2573.md) · [在线阅读](https://mianstack.com/question/q-2573)
 - [Q-2630 如何识别文本字数？](../questions/Q-2630.md) · [在线阅读](https://mianstack.com/question/q-2630)
@@ -4004,6 +4017,12 @@
 - [Q-21056 敏捷及 V、W、H 等模型中，测试如何参与开发流程？](../questions/Q-21056.md) · [在线阅读](https://mianstack.com/question/q-21056)
 - [Q-21057 级联业务功能测试中，如何结合界面、接口和数据库核验结果？](../questions/Q-21057.md) · [在线阅读](https://mianstack.com/question/q-21057)
 - [Q-2164 研发自测与后续转测是什么关系？](../questions/Q-2164.md) · [在线阅读](https://mianstack.com/question/q-2164)
+- [Q-22404 嵌入式项目上线或验收前，应安排哪些可靠性测试？](../questions/Q-22404.md) · [在线阅读](https://mianstack.com/question/q-22404)
+- [Q-22460 Electron 内嵌 WebView 无法直接使用传统 Web 自动化时，如何实现 UI 自动化测试？](../questions/Q-22460.md) · [在线阅读](https://mianstack.com/question/q-22460)
+- [Q-22462 开发者 Console 控制台应覆盖哪些自动化回归测试点？](../questions/Q-22462.md) · [在线阅读](https://mianstack.com/question/q-22462)
+- [Q-22463 自动化测试用例如何在多环境和多个插件版本之间复用？](../questions/Q-22463.md) · [在线阅读](https://mianstack.com/question/q-22463)
+- [Q-22464 如何保证自动化测试用例的环境与数据隔离，避免相互干扰？](../questions/Q-22464.md) · [在线阅读](https://mianstack.com/question/q-22464)
+- [Q-22465 如何从零为业务搭建自动化测试体系？](../questions/Q-22465.md) · [在线阅读](https://mianstack.com/question/q-22465)
 - [Q-2411 BDD 与 TDD 分别是什么意思？](../questions/Q-2411.md) · [在线阅读](https://mianstack.com/question/q-2411)
 - [Q-2487 实习中的自动化框架如何搭建，pytest 有何优缺点？](../questions/Q-2487.md) · [在线阅读](https://mianstack.com/question/q-2487)
 - [Q-2488 如何验证生成的测试用例结果正确？](../questions/Q-2488.md) · [在线阅读](https://mianstack.com/question/q-2488)
@@ -4541,6 +4560,7 @@
 - [Q-19757 怎样设计数据库和缓存的监控工具，使业务人员能及时发现线上问题？](../questions/Q-19757.md) · [在线阅读](https://mianstack.com/question/q-19757)
 - [Q-2137 Agent 如何支撑高并发，长连接如何复用？](../questions/Q-2137.md) · [在线阅读](https://mianstack.com/question/q-2137)
 - [Q-2220 项目后续如何规划并发控制？](../questions/Q-2220.md) · [在线阅读](https://mianstack.com/question/q-2220)
+- [Q-22540 API 请求调度中，同一用户连续请求应重新排队还是复用调度资格？](../questions/Q-22540.md) · [在线阅读](https://mianstack.com/question/q-22540)
 - [Q-2284 限流、熔断、降级分别解决什么问题，有何区别？](../questions/Q-2284.md) · [在线阅读](https://mianstack.com/question/q-2284)
 - [Q-2295 Agent 如何设计限流？](../questions/Q-2295.md) · [在线阅读](https://mianstack.com/question/q-2295)
 - [Q-2594 如何优化服务延迟？](../questions/Q-2594.md) · [在线阅读](https://mianstack.com/question/q-2594)

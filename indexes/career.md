@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 1,379 道题，分为 9 个专题。
+共 1,385 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -85,6 +85,7 @@
 - [Q-21291 参加过的学科竞赛中，你认为哪一项含金量更高，为什么？](../questions/Q-21291.md) · [在线阅读](https://mianstack.com/question/q-21291)
 - [Q-21487 本科为什么选择当前专业，当时考虑了哪些因素？](../questions/Q-21487.md) · [在线阅读](https://mianstack.com/question/q-21487)
 - [Q-2209 你现在大几？](../questions/Q-2209.md) · [在线阅读](https://mianstack.com/question/q-2209)
+- [Q-22466 你通过什么途径申请软件著作权，具体申请过程是什么？](../questions/Q-22466.md) · [在线阅读](https://mianstack.com/question/q-22466)
 - [Q-2313 介绍与求职相关的家庭情况。](../questions/Q-2313.md) · [在线阅读](https://mianstack.com/question/q-2313)
 - [Q-2354 是否保研？](../questions/Q-2354.md) · [在线阅读](https://mianstack.com/question/q-2354)
 - [Q-2571 专业开设了哪些基础课程？](../questions/Q-2571.md) · [在线阅读](https://mianstack.com/question/q-2571)
@@ -231,6 +232,7 @@
 - [Q-21485 实习生与正式员工的工作要求和评价标准有哪些差异？](../questions/Q-21485.md) · [在线阅读](https://mianstack.com/question/q-21485)
 - [Q-2210 这段实习何时开始，为什么简历只记录约三个月？](../questions/Q-2210.md) · [在线阅读](https://mianstack.com/question/q-2210)
 - [Q-2229 为什么在同一段实习中经历了两个部门？](../questions/Q-2229.md) · [在线阅读](https://mianstack.com/question/q-2229)
+- [Q-22403 嵌入式项目的需求是什么，如何拆解为开发模块？](../questions/Q-22403.md) · [在线阅读](https://mianstack.com/question/q-22403)
 - [Q-2245 上一段实习为什么没有转正，后续秋招怎样安排？](../questions/Q-2245.md) · [在线阅读](https://mianstack.com/question/q-2245)
 - [Q-2298 没有人指导时，如何独立负责并落地一个项目？](../questions/Q-2298.md) · [在线阅读](https://mianstack.com/question/q-2298)
 - [Q-2351 你的技术栈发生过哪些变化？](../questions/Q-2351.md) · [在线阅读](https://mianstack.com/question/q-2351)
@@ -469,6 +471,7 @@
 - [Q-2161 如何判断哪些需求值得做、哪些不值得做？](../questions/Q-2161.md) · [在线阅读](https://mianstack.com/question/q-2161)
 - [Q-21782 SAP 发展 AI 业务有哪些优势？](../questions/Q-21782.md) · [在线阅读](https://mianstack.com/question/q-21782)
 - [Q-22105 你怎样理解产品思维？](../questions/Q-22105.md) · [在线阅读](https://mianstack.com/question/q-22105)
+- [Q-22470 已有项目采用云平台形式，是否考虑做成 App，应该怎样判断？](../questions/Q-22470.md) · [在线阅读](https://mianstack.com/question/q-22470)
 - [Q-2396 如何看待 FDE 的职责？](../questions/Q-2396.md) · [在线阅读](https://mianstack.com/question/q-2396)
 - [Q-2486 你对小鹏自动驾驶技术有哪些了解？](../questions/Q-2486.md) · [在线阅读](https://mianstack.com/question/q-2486)
 - [Q-2513 非研发人员提出需求时，研发如何确认需求真实性？](../questions/Q-2513.md) · [在线阅读](https://mianstack.com/question/q-2513)
@@ -1148,6 +1151,9 @@
 - [Q-21214 已有底层或硬件相关开发经历，为什么转向 Web 开发？](../questions/Q-21214.md) · [在线阅读](https://mianstack.com/question/q-21214)
 - [Q-21293 是否接受远程办公或线上实习？](../questions/Q-21293.md) · [在线阅读](https://mianstack.com/question/q-21293)
 - [Q-21483 你怎样看待当前的软件开发岗位，为什么愿意从事这个方向？](../questions/Q-21483.md) · [在线阅读](https://mianstack.com/question/q-21483)
+- [Q-22410 家电嵌入式与消费电子嵌入式开发有哪些差异？](../questions/Q-22410.md) · [在线阅读](https://mianstack.com/question/q-22410)
+- [Q-22413 入职前是否已了解岗位的日常出勤和薪资安排？](../questions/Q-22413.md) · [在线阅读](https://mianstack.com/question/q-22413)
+- [Q-22414 能否接受一周的线上面试测评期？](../questions/Q-22414.md) · [在线阅读](https://mianstack.com/question/q-22414)
 - [Q-2256 研究方向与求职方向不同，为什么转向 Agent 开发？](../questions/Q-2256.md) · [在线阅读](https://mianstack.com/question/q-2256)
 - [Q-2297 从互联网大厂跳槽后，是否会不习惯新的工作环境？](../questions/Q-2297.md) · [在线阅读](https://mianstack.com/question/q-2297)
 - [Q-2314 通勤情况如何？](../questions/Q-2314.md) · [在线阅读](https://mianstack.com/question/q-2314)

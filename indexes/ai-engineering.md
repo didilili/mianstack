@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 2,032 道题，分为 10 个专题。
+共 2,036 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -573,6 +573,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2206 使用 Agent 或 LLM Judge 评测时，如何设计评测 Prompt？](../questions/Q-2206.md) · [在线阅读](https://mianstack.com/question/q-2206)
 - [Q-2207 面对一万个不同 Case，评测 Prompt 如何通用化？](../questions/Q-2207.md) · [在线阅读](https://mianstack.com/question/q-2207)
 - [Q-2208 ToC 每天上万条任务时，如何自动发现执行问题而不对每条任务额外运行一次模型？](../questions/Q-2208.md) · [在线阅读](https://mianstack.com/question/q-2208)
+- [Q-22461 大模型输出不稳定时，自动化测试应如何编写断言？](../questions/Q-22461.md) · [在线阅读](https://mianstack.com/question/q-22461)
+- [Q-22477 自动化采集流程为什么没有引入 AI 二次检验，应怎样说明取舍？](../questions/Q-22477.md) · [在线阅读](https://mianstack.com/question/q-22477)
 - [Q-2265 如何搭建 Agent 评测体系，并让评测结果推动优化迭代？](../questions/Q-2265.md) · [在线阅读](https://mianstack.com/question/q-2265) · **已有答案**
 - [Q-2304 如何使用 AI 赋能自动化测试？](../questions/Q-2304.md) · [在线阅读](https://mianstack.com/question/q-2304) · **已有答案**
 - [Q-2311 如何生成或组织 AI 测试报告？](../questions/Q-2311.md) · [在线阅读](https://mianstack.com/question/q-2311)
@@ -1682,6 +1684,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21240 Spec.md 应保留哪些重要内容，哪些信息可以省略？](../questions/Q-21240.md) · [在线阅读](https://mianstack.com/question/q-21240)
 - [Q-2180 如何理解 Vibe Coding 与 Spec Coding？](../questions/Q-2180.md) · [在线阅读](https://mianstack.com/question/q-2180) · **已有答案**
 - [Q-2217 举一个复杂需求，说明 Agent 如何形成任务闭环。](../questions/Q-2217.md) · [在线阅读](https://mianstack.com/question/q-2217)
+- [Q-22412 使用 Codex 时，观察到哪些响应速度和任务执行能力的变化？](../questions/Q-22412.md) · [在线阅读](https://mianstack.com/question/q-22412)
 - [Q-2244 总结你的 AI Coding 使用经验与工作方法。](../questions/Q-2244.md) · [在线阅读](https://mianstack.com/question/q-2244) · **已有答案**
 - [Q-2271 如何理解 Vibe Coding，并搭建安全可靠的开发流程？](../questions/Q-2271.md) · [在线阅读](https://mianstack.com/question/q-2271) · **已有答案**
 - [Q-2273 AGENTS.md 中应包含哪些开发规范和约束？](../questions/Q-2273.md) · [在线阅读](https://mianstack.com/question/q-2273)
@@ -2056,6 +2059,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21402 如何看待基于工作流的智能体平台停止服务，应用应怎样应对？](../questions/Q-21402.md) · [在线阅读](https://mianstack.com/question/q-21402)
 - [Q-21404 作为 FDE，如何着手解决门店库存积压问题？](../questions/Q-21404.md) · [在线阅读](https://mianstack.com/question/q-21404)
 - [Q-2162 一个新系统如何让其他人开始使用？](../questions/Q-2162.md) · [在线阅读](https://mianstack.com/question/q-2162)
+- [Q-22429 如何理解大模型技术本身的价值与商业化落地的现实价值？](../questions/Q-22429.md) · [在线阅读](https://mianstack.com/question/q-22429)
 - [Q-2409 Agent 平台有哪些竞品？](../questions/Q-2409.md) · [在线阅读](https://mianstack.com/question/q-2409)
 - [Q-3175 智能点餐 Agent 是否比直接点餐体验更好？](../questions/Q-3175.md) · [在线阅读](https://mianstack.com/question/q-3175)
 - [Q-3415 AI 存在幻觉时，是否能够在工程中落地？](../questions/Q-3415.md) · [在线阅读](https://mianstack.com/question/q-3415)

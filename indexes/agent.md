@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 1,718 道题，分为 12 个专题。
+共 1,722 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -645,6 +645,10 @@
 - [Q-2181 自动化红队 Agent 的核心架构是什么，如何安排记忆、上下文与压缩？](../questions/Q-2181.md) · [在线阅读](https://mianstack.com/question/q-2181)
 - [Q-2198 全量摘要压缩时，最近保留的 8 条消息是否也参与摘要？](../questions/Q-2198.md) · [在线阅读](https://mianstack.com/question/q-2198)
 - [Q-2199 最近保留的 8 条消息本身超过上下文窗口时怎么办？](../questions/Q-2199.md) · [在线阅读](https://mianstack.com/question/q-2199)
+- [Q-22411 使用 Agent 时，如何根据长对话的 Token 成本决定是否开启新会话？](../questions/Q-22411.md) · [在线阅读](https://mianstack.com/question/q-22411)
+- [Q-22420 上下文压缩、检索和小模型辅助记忆如何取舍，能否避免信息丢失？](../questions/Q-22420.md) · [在线阅读](https://mianstack.com/question/q-22420)
+- [Q-22421 Claude Code 的冷热缓存如何工作，删减上下文后何时仍可命中 KV Cache？](../questions/Q-22421.md) · [在线阅读](https://mianstack.com/question/q-22421)
+- [Q-22422 Claude Code 的 MicroCompact 与 AutoCompact 有何差异，何时优先使用前者？](../questions/Q-22422.md) · [在线阅读](https://mianstack.com/question/q-22422)
 - [Q-2268 什么是上下文工程，主要解决哪些问题？](../questions/Q-2268.md) · [在线阅读](https://mianstack.com/question/q-2268) · **已有答案**
 - [Q-2369 多个任务之间如何隔离上下文？](../questions/Q-2369.md) · [在线阅读](https://mianstack.com/question/q-2369)
 - [Q-2386 Claude Code 如何压缩上下文，所谓三层压缩是什么？](../questions/Q-2386.md) · [在线阅读](https://mianstack.com/question/q-2386)
