@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 1,722 道题，分为 12 个专题。
+共 1,723 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -301,6 +301,7 @@
 - [Q-2148 本地部署 Agent 排查异常进程时，需要考虑哪些问题？](../questions/Q-2148.md) · [在线阅读](https://mianstack.com/question/q-2148)
 - [Q-2150 如果为现有 Agent 扩展新能力，你会设计哪些功能？](../questions/Q-2150.md) · [在线阅读](https://mianstack.com/question/q-2150)
 - [Q-21582 多 Agent 平台由谁拆分用户任务，负责拆分的 Agent 如何指定？](../questions/Q-21582.md) · [在线阅读](https://mianstack.com/question/q-21582)
+- [Q-22543 在 Agent 架构中，RAG 与工具调用应放在哪一层？](../questions/Q-22543.md) · [在线阅读](https://mianstack.com/question/q-22543)
 - [Q-2257 全链路追踪为何使用 Agent，而不用平台能力？](../questions/Q-2257.md) · [在线阅读](https://mianstack.com/question/q-2257)
 - [Q-2269 成熟企业级 Agent 系统应具备哪些核心能力？](../questions/Q-2269.md) · [在线阅读](https://mianstack.com/question/q-2269)
 - [Q-2329 画布看板能否实现项目中的这套操作？](../questions/Q-2329.md) · [在线阅读](https://mianstack.com/question/q-2329)

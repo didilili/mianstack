@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 1,385 道题，分为 9 个专题。
+共 1,386 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -86,6 +86,7 @@
 - [Q-21487 本科为什么选择当前专业，当时考虑了哪些因素？](../questions/Q-21487.md) · [在线阅读](https://mianstack.com/question/q-21487)
 - [Q-2209 你现在大几？](../questions/Q-2209.md) · [在线阅读](https://mianstack.com/question/q-2209)
 - [Q-22466 你通过什么途径申请软件著作权，具体申请过程是什么？](../questions/Q-22466.md) · [在线阅读](https://mianstack.com/question/q-22466)
+- [Q-22595 简历中的竞赛获奖对应哪个赛道？](../questions/Q-22595.md) · [在线阅读](https://mianstack.com/question/q-22595)
 - [Q-2313 介绍与求职相关的家庭情况。](../questions/Q-2313.md) · [在线阅读](https://mianstack.com/question/q-2313)
 - [Q-2354 是否保研？](../questions/Q-2354.md) · [在线阅读](https://mianstack.com/question/q-2354)
 - [Q-2571 专业开设了哪些基础课程？](../questions/Q-2571.md) · [在线阅读](https://mianstack.com/question/q-2571)

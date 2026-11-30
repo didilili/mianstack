@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 760 道题，分为 13 个专题。
+共 762 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -339,6 +339,7 @@
 - [Q-21435 倒排索引怎样支持短语搜索，仅命中多个词能否证明它们连续出现？](../questions/Q-21435.md) · [在线阅读](https://mianstack.com/question/q-21435)
 - [Q-2177 Milvus 与手写余弦相似度检索有什么区别？](../questions/Q-2177.md) · [在线阅读](https://mianstack.com/question/q-2177)
 - [Q-2178 Milvus 内部的存储与检索机制如何实现？](../questions/Q-2178.md) · [在线阅读](https://mianstack.com/question/q-2178)
+- [Q-22542 哪些向量数据库支持实时更新？](../questions/Q-22542.md) · [在线阅读](https://mianstack.com/question/q-22542)
 - [Q-2317 IVF_FLAT 是什么索引？](../questions/Q-2317.md) · [在线阅读](https://mianstack.com/question/q-2317)
 - [Q-2861 正排索引与倒排索引有什么区别？](../questions/Q-2861.md) · [在线阅读](https://mianstack.com/question/q-2861)
 - [Q-2897 FAISS 相比其他向量检索方案有何优点，如何选用？](../questions/Q-2897.md) · [在线阅读](https://mianstack.com/question/q-2897)
@@ -600,6 +601,7 @@
 - [Q-1891 RAG 系统回答不正确时，如何排查？](../questions/Q-1891.md) · [在线阅读](https://mianstack.com/question/q-1891) · **已有答案**
 - [Q-19657 GraphRAG 项目如何选择和使用评测工具？](../questions/Q-19657.md) · [在线阅读](https://mianstack.com/question/q-19657)
 - [Q-2168 RAG 从文档到答案的哪些步骤构成挑战并影响最终效果？](../questions/Q-2168.md) · [在线阅读](https://mianstack.com/question/q-2168)
+- [Q-22593 RAG 检索链路优化后，实际召回率能稳定达到多少？](../questions/Q-22593.md) · [在线阅读](https://mianstack.com/question/q-22593)
 - [Q-2270 如何提高知识库检索召回的准确性与上下文匹配能力？](../questions/Q-2270.md) · [在线阅读](https://mianstack.com/question/q-2270) · **已有答案**
 - [Q-2315 RAG 如何控制召回噪声？](../questions/Q-2315.md) · [在线阅读](https://mianstack.com/question/q-2315)
 - [Q-2892 如何构建 Golden Dataset 并评估忠实度，如何处理评分不稳定？](../questions/Q-2892.md) · [在线阅读](https://mianstack.com/question/q-2892)

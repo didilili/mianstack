@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 2,036 道题，分为 10 个专题。
+共 2,039 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -243,6 +243,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21217 平台侧与用户侧的质量门禁和校验应放在哪里？](../questions/Q-21217.md) · [在线阅读](https://mianstack.com/question/q-21217)
 - [Q-21753 如何为数据召回自动化模块设计提示词与配套流程？](../questions/Q-21753.md) · [在线阅读](https://mianstack.com/question/q-21753)
 - [Q-22104 项目中的 AG-UI 事件流主要承担什么职责？](../questions/Q-22104.md) · [在线阅读](https://mianstack.com/question/q-22104)
+- [Q-22592 教育项目中的知识点是否由大模型自由总结？](../questions/Q-22592.md) · [在线阅读](https://mianstack.com/question/q-22592)
 - [Q-2518 模型的流式输出如何实现？](../questions/Q-2518.md) · [在线阅读](https://mianstack.com/question/q-2518)
 - [Q-3135 对接多家模型厂商时，如何设计统一调用网关屏蔽接口差异？](../questions/Q-3135.md) · [在线阅读](https://mianstack.com/question/q-3135)
 - [Q-3329 如何设计一个大模型网关系统？](../questions/Q-3329.md) · [在线阅读](https://mianstack.com/question/q-3329)
@@ -575,6 +576,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2208 ToC 每天上万条任务时，如何自动发现执行问题而不对每条任务额外运行一次模型？](../questions/Q-2208.md) · [在线阅读](https://mianstack.com/question/q-2208)
 - [Q-22461 大模型输出不稳定时，自动化测试应如何编写断言？](../questions/Q-22461.md) · [在线阅读](https://mianstack.com/question/q-22461)
 - [Q-22477 自动化采集流程为什么没有引入 AI 二次检验，应怎样说明取舍？](../questions/Q-22477.md) · [在线阅读](https://mianstack.com/question/q-22477)
+- [Q-22591 教育判题项目中，不同题型与学科是否存在准确率差异？](../questions/Q-22591.md) · [在线阅读](https://mianstack.com/question/q-22591)
 - [Q-2265 如何搭建 Agent 评测体系，并让评测结果推动优化迭代？](../questions/Q-2265.md) · [在线阅读](https://mianstack.com/question/q-2265) · **已有答案**
 - [Q-2304 如何使用 AI 赋能自动化测试？](../questions/Q-2304.md) · [在线阅读](https://mianstack.com/question/q-2304) · **已有答案**
 - [Q-2311 如何生成或组织 AI 测试报告？](../questions/Q-2311.md) · [在线阅读](https://mianstack.com/question/q-2311)
@@ -1080,6 +1082,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2223 Agent 状态放沙箱内而用户状态放外部时，如何设计架构，有何优缺点？](../questions/Q-2223.md) · [在线阅读](https://mianstack.com/question/q-2223)
 - [Q-2225 会话状态如何持久化存储？](../questions/Q-2225.md) · [在线阅读](https://mianstack.com/question/q-2225) · **已有答案**
 - [Q-2231 如何确保分析师 Agent 返回的结论正确？](../questions/Q-2231.md) · [在线阅读](https://mianstack.com/question/q-2231)
+- [Q-22541 如何与算法团队沟通并完成 Bad Case 归因？](../questions/Q-22541.md) · [在线阅读](https://mianstack.com/question/q-22541)
 - [Q-2262 真正无人化的业务链路如何设计？](../questions/Q-2262.md) · [在线阅读](https://mianstack.com/question/q-2262)
 - [Q-2290 Agent 常见的调度、工具调用、状态管理等工程问题如何解决？](../questions/Q-2290.md) · [在线阅读](https://mianstack.com/question/q-2290)
 - [Q-2309 如何解决单点依赖？](../questions/Q-2309.md) · [在线阅读](https://mianstack.com/question/q-2309)

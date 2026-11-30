@@ -6,7 +6,7 @@
 
 语言、框架、前后端、操作系统、网络、存储、并发与分布式系统。
 
-共 4,850 道题，分为 20 个专题。
+共 4,851 道题，分为 20 个专题。
 
 ## 页内导航
 
@@ -1926,6 +1926,7 @@
 - [Q-21581 分布式多实例环境中，ThreadLocal 能否跨实例传递用户信息？](../questions/Q-21581.md) · [在线阅读](https://mianstack.com/question/q-21581)
 - [Q-2179 3 万协程和 3 万线程在同一颗 8 核 16 线程 CPU 上运行，调度有何区别？](../questions/Q-2179.md) · [在线阅读](https://mianstack.com/question/q-2179)
 - [Q-2242 举例说明 MySQL 乐观锁和悲观锁的使用场景。](../questions/Q-2242.md) · [在线阅读](https://mianstack.com/question/q-2242) · **已有答案**
+- [Q-22594 项目为什么配置独立线程池和异步队列，两者如何分工？](../questions/Q-22594.md) · [在线阅读](https://mianstack.com/question/q-22594)
 - [Q-2288 并发与异步编程有何区别，分别适用什么场景？](../questions/Q-2288.md) · [在线阅读](https://mianstack.com/question/q-2288)
 - [Q-2289 异步任务如何实现，常见方案有哪些？](../questions/Q-2289.md) · [在线阅读](https://mianstack.com/question/q-2289) · **已有答案**
 - [Q-2301 实现令牌桶限流。](../questions/Q-2301.md) · [在线阅读](https://mianstack.com/question/q-2301)
