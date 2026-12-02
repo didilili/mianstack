@@ -103,6 +103,7 @@ frontmatter 保存来源身份和检索元数据，正文保存当前已收录�
 | `business`            | 业务方向       | string   | 可选；有内容时填写                               |
 | `department`          | 部门           | string   | 可选；有内容时填写                               |
 | `roleFamily`          | 岗位分类       | string   | 可选；主职能单值，取值见 schema 的 `roleFamily`  |
+| `jobGroup`            | 一级岗位组标识 | enum     | 可选；取值见 schema 的 `jobGroup`                |
 | `role`                | 岗位名称       | string   | 可为空                                           |
 | `roleMethod`          | 岗位判定方式   | enum     | 取值见 schema 的 `roleMethod`                    |
 | `roleConfidence`      | 岗位置信度     | enum     | 可选；取值见 schema 的 `roleConfidence`          |
@@ -119,7 +120,9 @@ frontmatter 保存来源身份和检索元数据，正文保存当前已收录�
 
 `roleMethod` 为 `资料不足` 时，`role` 必须为空字符串，并省略 `roleFamily`；有依据的技术方向仍可保留。来源已明确但宽泛的岗位名不属于岗位未知：保留该名称及 `原文明示`，主职能证据不足时只省略 `roleFamily`。
 
-面经的 `publishedAt`、`publicationRegion`、`result`、`statusReason` 及 `contexts[]` 中的可选字段没有内容时直接省略，不写空字符串或空数组。统一加载器补全相应空值，消费端保持稳定结构；推断岗位仍必须填写符合要求的置信度。
+`jobGroup` 用于一级岗位导航，填写稳定标识，展示文案由消费端提供。它与同一场次的岗位名称、主职能和技术方向并存。无法确定分组时省略，加载器保留这一缺失状态。
+
+面经的 `publishedAt`、`publicationRegion`、`result`、`statusReason` 及 `contexts[]` 中的可选字段没有内容时直接省略，不写空字符串或空数组。除 `jobGroup` 外，统一加载器补全相应空值，消费端保持稳定结构；推断岗位仍必须填写符合要求的置信度。
 
 `contexts` 是公司、岗位、轮次等组合关系的唯一权威数据。即使只有一条公司与岗位记录，也保留一个 `contexts[]` 项，避免单条与多条记录采用两套结构。供展示与检索使用的顶层摘要只由统一加载器动态生成，不在 Markdown 中重复保存。
 

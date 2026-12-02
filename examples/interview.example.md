@@ -9,6 +9,7 @@
         "company": "示例公司",
         "business": "Agent 平台",
         "roleFamily": "AI 应用与智能体工程",
+        "jobGroup": "ai-app",
         "role": "AI 应用开发工程师",
         "roleMethod": "原文明示",
         "roleDirections": ["AI 应用与 Agent"],

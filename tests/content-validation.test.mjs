@@ -817,6 +817,82 @@ test("accepts a role directly supported by source responsibilities", () => {
   assert.doesNotThrow(() => loadContent(root));
 });
 
+test("preserves optional job groups by interview context without changing role summaries", () => {
+  const root = createFixture();
+  const metadata = interview();
+  metadata.contexts[0].jobGroup = "software-dev";
+  metadata.contexts.push(
+    {
+      company: "另一家公司",
+      role: "Agent 平台开发",
+      roleMethod: "原文明示",
+      roleFamily: "平台与基础设施开发",
+      jobGroup: "ai-app"
+    },
+    {
+      company: "公司未注明",
+      role: "",
+      roleMethod: "资料不足",
+      roleConfidence: "不可判定"
+    }
+  );
+  fs.writeFileSync(
+    path.join(root, "interviews/MJ-NC-2026-0001.md"),
+    markdown(metadata, currentInterviewBody)
+  );
+
+  const loaded = loadContent(root).interviews[0];
+  assert.deepEqual(
+    loaded.contexts.map((context) => context.jobGroup),
+    ["software-dev", "ai-app", undefined]
+  );
+  assert.equal(Object.hasOwn(loaded.contexts[2], "jobGroup"), false);
+  assert.deepEqual(loaded.roleFamilies, ["前端开发", "平台与基础设施开发"]);
+  assert.equal(Object.hasOwn(loaded, "jobGroup"), false);
+});
+
+test("validates only stable context job group IDs", () => {
+  const schema = loadContentSchema(repositoryRoot);
+  const validators = createContentSchemaValidators(schema);
+  const supported = [
+    "ai-app",
+    "software-dev",
+    "algorithms",
+    "infrastructure",
+    "qa",
+    "data-work",
+    "security",
+    "hardware-embedded",
+    "product",
+    "operations",
+    "delivery"
+  ];
+  assert.deepEqual(schema.$defs.jobGroup?.enum, supported);
+  const context = interview().contexts[0];
+  for (const jobGroup of supported)
+    assert.deepEqual(
+      schemaErrors(
+        validators.interview,
+        interview({ contexts: [{ ...context, jobGroup }] }),
+        "interview"
+      ),
+      []
+    );
+  for (const jobGroup of ["", "unknown", "软件开发", ["software-dev"]])
+    assert.ok(
+      schemaErrors(
+        validators.interview,
+        interview({ contexts: [{ ...context, jobGroup }] }),
+        "interview"
+      ).some((message) => message.includes("contexts[0].jobGroup"))
+    );
+  assert.ok(
+    schemaErrors(validators.interview, interview({ jobGroup: "software-dev" }), "interview").some(
+      (message) => message.includes("jobGroup is not allowed")
+    )
+  );
+});
+
 test("normalizes sparse interview metadata without sharing mutable defaults", () => {
   const root = createFixture();
   const metadata = interview();

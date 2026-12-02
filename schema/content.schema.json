@@ -150,6 +150,23 @@
         "解决方案与交付"
       ]
     },
+    "jobGroup": {
+      "title": "一级岗位组标识",
+      "type": "string",
+      "enum": [
+        "ai-app",
+        "software-dev",
+        "algorithms",
+        "infrastructure",
+        "qa",
+        "data-work",
+        "security",
+        "hardware-embedded",
+        "product",
+        "operations",
+        "delivery"
+      ]
+    },
     "roleDirection": {
       "title": "标准化技术方向",
       "type": "string",
@@ -482,6 +499,9 @@
         "roleFamily": {
           "$ref": "#/$defs/roleFamily",
           "title": "岗位分类"
+        },
+        "jobGroup": {
+          "$ref": "#/$defs/jobGroup"
         },
         "role": {
           "type": "string",
