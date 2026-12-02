@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 1,723 道题，分为 12 个专题。
+共 1,726 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -1175,6 +1175,9 @@
 - [Q-2241 为什么采用 Skills 而不直接加进 Prompt？](../questions/Q-2241.md) · [在线阅读](https://mianstack.com/question/q-2241)
 - [Q-2248 Skill 输出给下游的文本或文件出现幻觉、路径错误时如何处理？](../questions/Q-2248.md) · [在线阅读](https://mianstack.com/question/q-2248)
 - [Q-2254 是否设计开发过 Skill，功能边界与实现方式是什么？](../questions/Q-2254.md) · [在线阅读](https://mianstack.com/question/q-2254) · **已有答案**
+- [Q-22647 Skill 持续自迭代时，如何避免功能条目无限膨胀？](../questions/Q-22647.md) · [在线阅读](https://mianstack.com/question/q-22647)
+- [Q-22648 新增 Skill 前，如何识别并避免与现有能力重复？](../questions/Q-22648.md) · [在线阅读](https://mianstack.com/question/q-22648)
+- [Q-22707 Skill 流程中的参考资料全部必读时，是否仍应与 SKILL.md 分开保存？](../questions/Q-22707.md) · [在线阅读](https://mianstack.com/question/q-22707)
 - [Q-2278 Skill 懒加载怎样实现，为什么需要？](../questions/Q-2278.md) · [在线阅读](https://mianstack.com/question/q-2278) · **已有答案**
 - [Q-2366 两个相似 Skill 被选错时如何预防和纠正？](../questions/Q-2366.md) · [在线阅读](https://mianstack.com/question/q-2366)
 - [Q-2367 只有一个 Skill 但执行错误时如何处理？](../questions/Q-2367.md) · [在线阅读](https://mianstack.com/question/q-2367)

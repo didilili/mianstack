@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 1,386 道题，分为 9 个专题。
+共 1,389 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -1156,6 +1156,7 @@
 - [Q-22413 入职前是否已了解岗位的日常出勤和薪资安排？](../questions/Q-22413.md) · [在线阅读](https://mianstack.com/question/q-22413)
 - [Q-22414 能否接受一周的线上面试测评期？](../questions/Q-22414.md) · [在线阅读](https://mianstack.com/question/q-22414)
 - [Q-2256 研究方向与求职方向不同，为什么转向 Agent 开发？](../questions/Q-2256.md) · [在线阅读](https://mianstack.com/question/q-2256)
+- [Q-22806 你对华为 OD 有哪些了解？](../questions/Q-22806.md) · [在线阅读](https://mianstack.com/question/q-22806)
 - [Q-2297 从互联网大厂跳槽后，是否会不习惯新的工作环境？](../questions/Q-2297.md) · [在线阅读](https://mianstack.com/question/q-2297)
 - [Q-2314 通勤情况如何？](../questions/Q-2314.md) · [在线阅读](https://mianstack.com/question/q-2314)
 - [Q-2350 目前是否在职？](../questions/Q-2350.md) · [在线阅读](https://mianstack.com/question/q-2350)
@@ -1387,6 +1388,8 @@
 - [Q-2121 团队使用哪些技术栈和语言？](../questions/Q-2121.md) · [在线阅读](https://mianstack.com/question/q-2121) · **已有答案**
 - [Q-21294 目前低年级学生提前寻找实习的情况多吗？](../questions/Q-21294.md) · [在线阅读](https://mianstack.com/question/q-21294)
 - [Q-21486 如何向面试官了解公司近期是否扩招？](../questions/Q-21486.md) · [在线阅读](https://mianstack.com/question/q-21486)
+- [Q-22709 文心模型当前采用什么技术路线？](../questions/Q-22709.md) · [在线阅读](https://mianstack.com/question/q-22709)
+- [Q-22710 文心模型的合版方式是什么？](../questions/Q-22710.md) · [在线阅读](https://mianstack.com/question/q-22710)
 - [Q-2534 Vibe Coding 在团队业务开发中的使用比例是多少？](../questions/Q-2534.md) · [在线阅读](https://mianstack.com/question/q-2534)
 - [Q-2584 团队有多少人？](../questions/Q-2584.md) · [在线阅读](https://mianstack.com/question/q-2584) · **已有答案**
 - [Q-2585 岗位是今年新设还是一直存在？](../questions/Q-2585.md) · [在线阅读](https://mianstack.com/question/q-2585)

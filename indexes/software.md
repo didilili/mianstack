@@ -6,7 +6,7 @@
 
 语言、框架、前后端、操作系统、网络、存储、并发与分布式系统。
 
-共 4,851 道题，分为 20 个专题。
+共 4,866 道题，分为 20 个专题。
 
 ## 页内导航
 
@@ -2214,6 +2214,7 @@
 - [Q-2139 TCP 如何保证可靠传输，发生丢包时如何处理？](../questions/Q-2139.md) · [在线阅读](https://mianstack.com/question/q-2139) · **已有答案**
 - [Q-2158 访问下游 TCP 服务连接超时时，如何完整排查？](../questions/Q-2158.md) · [在线阅读](https://mianstack.com/question/q-2158)
 - [Q-22476 同一采集任务中，Python 脚本被拦截而 WorkBuddy 未被拦截，应如何分析差异？](../questions/Q-22476.md) · [在线阅读](https://mianstack.com/question/q-22476)
+- [Q-22601 服务本地正常但怀疑网络故障时，怎样向网络团队提供可核验的证据？](../questions/Q-22601.md) · [在线阅读](https://mianstack.com/question/q-22601)
 - [Q-2434 是否做过 NIO 开发，Reactor 模式如何工作？](../questions/Q-2434.md) · [在线阅读](https://mianstack.com/question/q-2434)
 - [Q-2455 RPC 使用什么请求协议？](../questions/Q-2455.md) · [在线阅读](https://mianstack.com/question/q-2455)
 - [Q-2620 HTTPS 是什么，如何保障传输安全？](../questions/Q-2620.md) · [在线阅读](https://mianstack.com/question/q-2620)
@@ -2804,6 +2805,9 @@
 - [Q-21455 模型服务的缓存键如何区分实体组合与模型版本？](../questions/Q-21455.md) · [在线阅读](https://mianstack.com/question/q-21455)
 - [Q-21456 缓存结构怎样在 Redis String 与 Hash 之间选择，并避免大 Key？](../questions/Q-21456.md) · [在线阅读](https://mianstack.com/question/q-21456)
 - [Q-21490 怎样统计项目缓存命中率，并分析不同模型的命中差异？](../questions/Q-21490.md) · [在线阅读](https://mianstack.com/question/q-21490)
+- [Q-22604 项目中使用哪些缓存，保存什么数据、采用什么存储介质？](../questions/Q-22604.md) · [在线阅读](https://mianstack.com/question/q-22604)
+- [Q-22605 怎样判断项目中的某种数据存储是否在发挥缓存作用？](../questions/Q-22605.md) · [在线阅读](https://mianstack.com/question/q-22605)
+- [Q-22712 为什么选择 Redis ZSet 构建 Feed 列表，而不使用 String 或 Hash？](../questions/Q-22712.md) · [在线阅读](https://mianstack.com/question/q-22712)
 - [Q-2283 是否用过分布式缓存，实际如何设计和应用？](../questions/Q-2283.md) · [在线阅读](https://mianstack.com/question/q-2283)
 - [Q-2293 Redis 有序集合如何使用？](../questions/Q-2293.md) · [在线阅读](https://mianstack.com/question/q-2293)
 - [Q-2433 Redis 是单线程还是多线程，集群模式是否相同？](../questions/Q-2433.md) · [在线阅读](https://mianstack.com/question/q-2433) · **已有答案**
@@ -3025,6 +3029,7 @@
 - [Q-20706 消息处理中，怎样区分暂时失败与最终不可达？](../questions/Q-20706.md) · [在线阅读](https://mianstack.com/question/q-20706)
 - [Q-20806 项目是否存在业务需要重复消息的场景，应怎样处理？](../questions/Q-20806.md) · [在线阅读](https://mianstack.com/question/q-20806)
 - [Q-21408 Socket.IO 怎样建立连接、传递事件并处理重连？](../questions/Q-21408.md) · [在线阅读](https://mianstack.com/question/q-21408)
+- [Q-22713 MySQL 中的 Outbox 消息表应如何设计结构？](../questions/Q-22713.md) · [在线阅读](https://mianstack.com/question/q-22713)
 - [Q-2282 消息队列如何保证消息不丢失，生产端和消费端各做哪些保障？](../questions/Q-2282.md) · [在线阅读](https://mianstack.com/question/q-2282) · **已有答案**
 - [Q-2319 是否使用过分布式消息队列？](../questions/Q-2319.md) · [在线阅读](https://mianstack.com/question/q-2319)
 - [Q-2335 网页中的一次点击如何发送到服务器并获得响应？](../questions/Q-2335.md) · [在线阅读](https://mianstack.com/question/q-2335)
@@ -3245,6 +3250,8 @@
 - [Q-21464 ZooKeeper 怎样保证节点间的数据一致性？](../questions/Q-21464.md) · [在线阅读](https://mianstack.com/question/q-21464)
 - [Q-2202 一致性哈希如何实现？](../questions/Q-2202.md) · [在线阅读](https://mianstack.com/question/q-2202)
 - [Q-2212 点赞关系表与直播点赞数量同时更新，其中一个失败怎么办？](../questions/Q-2212.md) · [在线阅读](https://mianstack.com/question/q-2212)
+- [Q-22602 只有两台云服务器时，如何设计采集服务的高可用部署？](../questions/Q-22602.md) · [在线阅读](https://mianstack.com/question/q-22602)
+- [Q-22606 ZooKeeper 有哪些节点类型，各自的生命周期与顺序属性是什么？](../questions/Q-22606.md) · [在线阅读](https://mianstack.com/question/q-22606)
 - [Q-2337 多台机器如何生成唯一 ID？](../questions/Q-2337.md) · [在线阅读](https://mianstack.com/question/q-2337)
 - [Q-2338 分布式唯一 ID 还要求自增时如何设计？](../questions/Q-2338.md) · [在线阅读](https://mianstack.com/question/q-2338)
 - [Q-2496 如何保证分布式最终一致性？](../questions/Q-2496.md) · [在线阅读](https://mianstack.com/question/q-2496)
@@ -4425,6 +4432,10 @@
 - [Q-2128 是否用 Docker 进行过打包和部署？](../questions/Q-2128.md) · [在线阅读](https://mianstack.com/question/q-2128)
 - [Q-2156 程序在 Docker 容器和宿主机直接运行有什么区别？](../questions/Q-2156.md) · [在线阅读](https://mianstack.com/question/q-2156)
 - [Q-2163 不走完整 CI/CD 流程时如何保证安全上线？](../questions/Q-2163.md) · [在线阅读](https://mianstack.com/question/q-2163)
+- [Q-22597 多 Kubernetes 集群环境下，如何连接指定集群并查询节点？](../questions/Q-22597.md) · [在线阅读](https://mianstack.com/question/q-22597)
+- [Q-22598 Kubernetes RBAC 如何通过角色与绑定配置访问权限？](../questions/Q-22598.md) · [在线阅读](https://mianstack.com/question/q-22598)
+- [Q-22599 Pod 每隔约 20–30 分钟重启时，怎样排查原因？](../questions/Q-22599.md) · [在线阅读](https://mianstack.com/question/q-22599)
+- [Q-22600 如何根据域名定位对应的 Kubernetes Ingress？](../questions/Q-22600.md) · [在线阅读](https://mianstack.com/question/q-22600)
 - [Q-2308 多个 Pod 挂载同一硬盘时，怎样避免读写冲突？](../questions/Q-2308.md) · [在线阅读](https://mianstack.com/question/q-2308)
 - [Q-2320 如何搭建 Kubernetes 和容器化环境？](../questions/Q-2320.md) · [在线阅读](https://mianstack.com/question/q-2320)
 - [Q-2333 线上 Pod CPU 与内存异常时如何排查？](../questions/Q-2333.md) · [在线阅读](https://mianstack.com/question/q-2333)
@@ -4843,6 +4854,10 @@
 - [Q-2214 上万个直播间即使批量更新仍产生大量数据库写请求，如何处理？](../questions/Q-2214.md) · [在线阅读](https://mianstack.com/question/q-2214)
 - [Q-22304 如何从零设计并交付全栈功能，兼顾接口契约、数据模型和版本兼容？](../questions/Q-22304.md) · [在线阅读](https://mianstack.com/question/q-22304)
 - [Q-22402 大文件分片的基本思路是什么？](../questions/Q-22402.md) · [在线阅读](https://mianstack.com/question/q-22402)
+- [Q-22603 服务实例性能不同时，怎样按权重实现轮询请求分配？](../questions/Q-22603.md) · [在线阅读](https://mianstack.com/question/q-22603)
+- [Q-22646 多用户同时转人工时，如何通知坐席并分配客服资源？](../questions/Q-22646.md) · [在线阅读](https://mianstack.com/question/q-22646)
+- [Q-22651 如何设计机器人管理平台，实现状态上报、实时展示、任务下发和进度跟踪？](../questions/Q-22651.md) · [在线阅读](https://mianstack.com/question/q-22651)
+- [Q-22717 分布式系统与微服务有什么区别？](../questions/Q-22717.md) · [在线阅读](https://mianstack.com/question/q-22717)
 - [Q-2348 如何解决热点账户问题？](../questions/Q-2348.md) · [在线阅读](https://mianstack.com/question/q-2348)
 - [Q-2413 项目的数据如何存储？](../questions/Q-2413.md) · [在线阅读](https://mianstack.com/question/q-2413)
 - [Q-2452 什么是微服务？](../questions/Q-2452.md) · [在线阅读](https://mianstack.com/question/q-2452)

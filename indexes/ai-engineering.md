@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 2,039 道题，分为 10 个专题。
+共 2,042 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -244,6 +244,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21753 如何为数据召回自动化模块设计提示词与配套流程？](../questions/Q-21753.md) · [在线阅读](https://mianstack.com/question/q-21753)
 - [Q-22104 项目中的 AG-UI 事件流主要承担什么职责？](../questions/Q-22104.md) · [在线阅读](https://mianstack.com/question/q-22104)
 - [Q-22592 教育项目中的知识点是否由大模型自由总结？](../questions/Q-22592.md) · [在线阅读](https://mianstack.com/question/q-22592)
+- [Q-22807 现有深度学习项目可以怎样与大模型结合？](../questions/Q-22807.md) · [在线阅读](https://mianstack.com/question/q-22807)
 - [Q-2518 模型的流式输出如何实现？](../questions/Q-2518.md) · [在线阅读](https://mianstack.com/question/q-2518)
 - [Q-3135 对接多家模型厂商时，如何设计统一调用网关屏蔽接口差异？](../questions/Q-3135.md) · [在线阅读](https://mianstack.com/question/q-3135)
 - [Q-3329 如何设计一个大模型网关系统？](../questions/Q-3329.md) · [在线阅读](https://mianstack.com/question/q-3329)
@@ -577,6 +578,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-22461 大模型输出不稳定时，自动化测试应如何编写断言？](../questions/Q-22461.md) · [在线阅读](https://mianstack.com/question/q-22461)
 - [Q-22477 自动化采集流程为什么没有引入 AI 二次检验，应怎样说明取舍？](../questions/Q-22477.md) · [在线阅读](https://mianstack.com/question/q-22477)
 - [Q-22591 教育判题项目中，不同题型与学科是否存在准确率差异？](../questions/Q-22591.md) · [在线阅读](https://mianstack.com/question/q-22591)
+- [Q-22649 Agent 生成产物的效果评测有哪些主要难点？](../questions/Q-22649.md) · [在线阅读](https://mianstack.com/question/q-22649)
 - [Q-2265 如何搭建 Agent 评测体系，并让评测结果推动优化迭代？](../questions/Q-2265.md) · [在线阅读](https://mianstack.com/question/q-2265) · **已有答案**
 - [Q-2304 如何使用 AI 赋能自动化测试？](../questions/Q-2304.md) · [在线阅读](https://mianstack.com/question/q-2304) · **已有答案**
 - [Q-2311 如何生成或组织 AI 测试报告？](../questions/Q-2311.md) · [在线阅读](https://mianstack.com/question/q-2311)
@@ -1690,6 +1692,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-22412 使用 Codex 时，观察到哪些响应速度和任务执行能力的变化？](../questions/Q-22412.md) · [在线阅读](https://mianstack.com/question/q-22412)
 - [Q-2244 总结你的 AI Coding 使用经验与工作方法。](../questions/Q-2244.md) · [在线阅读](https://mianstack.com/question/q-2244) · **已有答案**
 - [Q-2271 如何理解 Vibe Coding，并搭建安全可靠的开发流程？](../questions/Q-2271.md) · [在线阅读](https://mianstack.com/question/q-2271) · **已有答案**
+- [Q-22716 基于 Spec 开发时，遇到 AI 过度设计未要求的功能应怎样处理？](../questions/Q-22716.md) · [在线阅读](https://mianstack.com/question/q-22716)
 - [Q-2273 AGENTS.md 中应包含哪些开发规范和约束？](../questions/Q-2273.md) · [在线阅读](https://mianstack.com/question/q-2273)
 - [Q-2291 Vibe Coding 是什么，实际使用有哪些优缺点？](../questions/Q-2291.md) · [在线阅读](https://mianstack.com/question/q-2291) · **已有答案**
 - [Q-2310 OpenSpec 的基本机制是什么？](../questions/Q-2310.md) · [在线阅读](https://mianstack.com/question/q-2310)
