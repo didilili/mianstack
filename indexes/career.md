@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 1,389 道题，分为 9 个专题。
+共 1,397 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -320,6 +320,8 @@
 - [Q-1942 你的项目与成熟产品相比有哪些差距？](../questions/Q-1942.md) · [在线阅读](https://mianstack.com/question/q-1942)
 - [Q-19978 智能总结项目针对哪些细分业务场景做过优化？](../questions/Q-19978.md) · [在线阅读](https://mianstack.com/question/q-19978)
 - [Q-21416 处理过哪些枯燥而细致的任务，怎样保证准确并改进流程？](../questions/Q-21416.md) · [在线阅读](https://mianstack.com/question/q-21416)
+- [Q-22813 做好一个项目，你认为需要抓住哪些关键点？](../questions/Q-22813.md) · [在线阅读](https://mianstack.com/question/q-22813)
+- [Q-23157 项目迭代过程中做过哪些版本改动，如何推进？](../questions/Q-23157.md) · [在线阅读](https://mianstack.com/question/q-23157)
 - [Q-2656 实现 MyRPC Demo 学到哪些新知识，对后续开发有何帮助？](../questions/Q-2656.md) · [在线阅读](https://mianstack.com/question/q-2656)
 - [Q-2783 学习或工作中最有成就的事情是什么？](../questions/Q-2783.md) · [在线阅读](https://mianstack.com/question/q-2783)
 - [Q-3062 近两年遇到最大的困难是什么？](../questions/Q-3062.md) · [在线阅读](https://mianstack.com/question/q-3062)
@@ -473,6 +475,7 @@
 - [Q-21782 SAP 发展 AI 业务有哪些优势？](../questions/Q-21782.md) · [在线阅读](https://mianstack.com/question/q-21782)
 - [Q-22105 你怎样理解产品思维？](../questions/Q-22105.md) · [在线阅读](https://mianstack.com/question/q-22105)
 - [Q-22470 已有项目采用云平台形式，是否考虑做成 App，应该怎样判断？](../questions/Q-22470.md) · [在线阅读](https://mianstack.com/question/q-22470)
+- [Q-23156 DBA 与 SRE 的职责有什么区别和重合？](../questions/Q-23156.md) · [在线阅读](https://mianstack.com/question/q-23156)
 - [Q-2396 如何看待 FDE 的职责？](../questions/Q-2396.md) · [在线阅读](https://mianstack.com/question/q-2396)
 - [Q-2486 你对小鹏自动驾驶技术有哪些了解？](../questions/Q-2486.md) · [在线阅读](https://mianstack.com/question/q-2486)
 - [Q-2513 非研发人员提出需求时，研发如何确认需求真实性？](../questions/Q-2513.md) · [在线阅读](https://mianstack.com/question/q-2513)
@@ -1390,6 +1393,11 @@
 - [Q-21486 如何向面试官了解公司近期是否扩招？](../questions/Q-21486.md) · [在线阅读](https://mianstack.com/question/q-21486)
 - [Q-22709 文心模型当前采用什么技术路线？](../questions/Q-22709.md) · [在线阅读](https://mianstack.com/question/q-22709)
 - [Q-22710 文心模型的合版方式是什么？](../questions/Q-22710.md) · [在线阅读](https://mianstack.com/question/q-22710)
+- [Q-22952 团队目前的稳定性与资金状况如何？](../questions/Q-22952.md) · [在线阅读](https://mianstack.com/question/q-22952)
+- [Q-22953 结合我的经历，你对后续能力与职业发展有哪些建议？](../questions/Q-22953.md) · [在线阅读](https://mianstack.com/question/q-22953)
+- [Q-22954 你如何看待近期大厂降本增效的做法？](../questions/Q-22954.md) · [在线阅读](https://mianstack.com/question/q-22954)
+- [Q-23108 这场知识竞赛面向哪些群体、覆盖什么知识，以科普还是比赛为目标？](../questions/Q-23108.md) · [在线阅读](https://mianstack.com/question/q-23108)
+- [Q-23109 为什么要把答题与游戏结合，希望改善什么用户行为？](../questions/Q-23109.md) · [在线阅读](https://mianstack.com/question/q-23109)
 - [Q-2534 Vibe Coding 在团队业务开发中的使用比例是多少？](../questions/Q-2534.md) · [在线阅读](https://mianstack.com/question/q-2534)
 - [Q-2584 团队有多少人？](../questions/Q-2584.md) · [在线阅读](https://mianstack.com/question/q-2584) · **已有答案**
 - [Q-2585 岗位是今年新设还是一直存在？](../questions/Q-2585.md) · [在线阅读](https://mianstack.com/question/q-2585)

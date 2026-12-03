@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 1,726 道题，分为 12 个专题。
+共 1,732 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -504,6 +504,7 @@
 - [Q-22002 级联意图识别中的缓存容量怎样确定，如何验证取值依据？](../questions/Q-22002.md) · [在线阅读](https://mianstack.com/question/q-22002)
 - [Q-2227 金融 Agent 执行股价提醒等定时任务时，哪些场景应带入历史上下文？](../questions/Q-2227.md) · [在线阅读](https://mianstack.com/question/q-2227)
 - [Q-2253 Plan Mode 如何设计，怎样拆解任务与组织执行？](../questions/Q-2253.md) · [在线阅读](https://mianstack.com/question/q-2253) · **已有答案**
+- [Q-22852 人工沉淀的分类经验是否适用于模型推理，如何验证？](../questions/Q-22852.md) · [在线阅读](https://mianstack.com/question/q-22852)
 - [Q-2294 子 Agent 选择失败时如何处理？](../questions/Q-2294.md) · [在线阅读](https://mianstack.com/question/q-2294)
 - [Q-2345 Agent Runtime 如何实现和维护？](../questions/Q-2345.md) · [在线阅读](https://mianstack.com/question/q-2345) · **已有答案**
 - [Q-2399 自动建单 Agent 中 ReAct 与 Plan and Solve 分别负责什么？](../questions/Q-2399.md) · [在线阅读](https://mianstack.com/question/q-2399)
@@ -651,6 +652,8 @@
 - [Q-22421 Claude Code 的冷热缓存如何工作，删减上下文后何时仍可命中 KV Cache？](../questions/Q-22421.md) · [在线阅读](https://mianstack.com/question/q-22421)
 - [Q-22422 Claude Code 的 MicroCompact 与 AutoCompact 有何差异，何时优先使用前者？](../questions/Q-22422.md) · [在线阅读](https://mianstack.com/question/q-22422)
 - [Q-2268 什么是上下文工程，主要解决哪些问题？](../questions/Q-2268.md) · [在线阅读](https://mianstack.com/question/q-2268) · **已有答案**
+- [Q-23020 多模型切换时，会话状态机怎样设计和流转？](../questions/Q-23020.md) · [在线阅读](https://mianstack.com/question/q-23020)
+- [Q-23021 重新回答时，怎样避免把已放弃的回答带入上下文？](../questions/Q-23021.md) · [在线阅读](https://mianstack.com/question/q-23021)
 - [Q-2369 多个任务之间如何隔离上下文？](../questions/Q-2369.md) · [在线阅读](https://mianstack.com/question/q-2369)
 - [Q-2386 Claude Code 如何压缩上下文，所谓三层压缩是什么？](../questions/Q-2386.md) · [在线阅读](https://mianstack.com/question/q-2386)
 - [Q-2392 Claude 与 CodeBuddy 的上下文压缩方案有什么区别？](../questions/Q-2392.md) · [在线阅读](https://mianstack.com/question/q-2392)
@@ -1179,6 +1182,7 @@
 - [Q-22648 新增 Skill 前，如何识别并避免与现有能力重复？](../questions/Q-22648.md) · [在线阅读](https://mianstack.com/question/q-22648)
 - [Q-22707 Skill 流程中的参考资料全部必读时，是否仍应与 SKILL.md 分开保存？](../questions/Q-22707.md) · [在线阅读](https://mianstack.com/question/q-22707)
 - [Q-2278 Skill 懒加载怎样实现，为什么需要？](../questions/Q-2278.md) · [在线阅读](https://mianstack.com/question/q-2278) · **已有答案**
+- [Q-22902 项目中的 Skill 放在什么位置？](../questions/Q-22902.md) · [在线阅读](https://mianstack.com/question/q-22902)
 - [Q-2366 两个相似 Skill 被选错时如何预防和纠正？](../questions/Q-2366.md) · [在线阅读](https://mianstack.com/question/q-2366)
 - [Q-2367 只有一个 Skill 但执行错误时如何处理？](../questions/Q-2367.md) · [在线阅读](https://mianstack.com/question/q-2367)
 - [Q-2368 Skill 的动态入参如何适配？](../questions/Q-2368.md) · [在线阅读](https://mianstack.com/question/q-2368)
@@ -1473,6 +1477,7 @@
 - [Q-2261 如何让多 Agent 通信结果明确可验证，减少自然语言不确定性？](../questions/Q-2261.md) · [在线阅读](https://mianstack.com/question/q-2261)
 - [Q-2277 为什么使用 Agent Teams，相比 Workflow 编排有何优势？](../questions/Q-2277.md) · [在线阅读](https://mianstack.com/question/q-2277)
 - [Q-2286 多 Agent 并行时如何管理任务状态并汇总结果？](../questions/Q-2286.md) · [在线阅读](https://mianstack.com/question/q-2286)
+- [Q-22904 主 Agent 与多个子 Agent 使用同一套编排程序，还是各自独立编排？](../questions/Q-22904.md) · [在线阅读](https://mianstack.com/question/q-22904)
 - [Q-2299 如何解决 Agent 之间上下文丢失？](../questions/Q-2299.md) · [在线阅读](https://mianstack.com/question/q-2299) · **已有答案**
 - [Q-2402 流程编排型与自主规划型多 Agent 有什么区别？](../questions/Q-2402.md) · [在线阅读](https://mianstack.com/question/q-2402)
 - [Q-2403 自主规划多 Agent 如何传递任务与结果，尤其怎样处理大量订单列表等信息？](../questions/Q-2403.md) · [在线阅读](https://mianstack.com/question/q-2403)
@@ -1646,6 +1651,7 @@
 - [Q-21852 Eino 的钩子与回调在什么时机执行，可以扩展哪些行为？](../questions/Q-21852.md) · [在线阅读](https://mianstack.com/question/q-21852)
 - [Q-2232 为什么选择 OpenManus，而不用 LangGraph 实现 Agent 编排？](../questions/Q-2232.md) · [在线阅读](https://mianstack.com/question/q-2232)
 - [Q-2252 调研过哪些 AI 框架，哪些更适合长链路场景？](../questions/Q-2252.md) · [在线阅读](https://mianstack.com/question/q-2252)
+- [Q-22955 Claude Agent SDK 内置提示词承担什么作用？](../questions/Q-22955.md) · [在线阅读](https://mianstack.com/question/q-22955)
 - [Q-2302 项目的 Harness 如何设计？](../questions/Q-2302.md) · [在线阅读](https://mianstack.com/question/q-2302) · **已有答案**
 - [Q-2343 Workflow 是什么，如何组织执行流程？](../questions/Q-2343.md) · [在线阅读](https://mianstack.com/question/q-2343)
 - [Q-2344 你对 MetaHarness 有哪些了解？](../questions/Q-2344.md) · [在线阅读](https://mianstack.com/question/q-2344)

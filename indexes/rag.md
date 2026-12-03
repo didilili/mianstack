@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 762 道题，分为 13 个专题。
+共 765 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -392,6 +392,8 @@
 - [Q-20262 搜索语义适配应放在上游 Query Rewrite，还是搜索系统自身，怎样判断？](../questions/Q-20262.md) · [在线阅读](https://mianstack.com/question/q-20262)
 - [Q-2170 三五字短 Query 如何与一两百字 Chunk 比较向量，相比长 Query 的召回有何差异？](../questions/Q-2170.md) · [在线阅读](https://mianstack.com/question/q-2170)
 - [Q-2171 除了压缩，还会对长 Query 做哪些处理？](../questions/Q-2171.md) · [在线阅读](https://mianstack.com/question/q-2171)
+- [Q-22957 RAG 接收用户问题后，检索前会做哪些处理？](../questions/Q-22957.md) · [在线阅读](https://mianstack.com/question/q-22957)
+- [Q-23101 RAG 在什么情况下不应进行查询改写？](../questions/Q-23101.md) · [在线阅读](https://mianstack.com/question/q-23101)
 - [Q-3721 Query 重构有哪些常见方法，各适合什么场景？](../questions/Q-3721.md) · [在线阅读](https://mianstack.com/question/q-3721)
 - [Q-4750 用 Python 实现 HyDE 检索流程。](../questions/Q-4750.md) · [在线阅读](https://mianstack.com/question/q-4750)
 - [Q-7061 什么是 RAG 自查询（Self-Query），它如何生成检索查询与元数据过滤条件？](../questions/Q-7061.md) · [在线阅读](https://mianstack.com/question/q-7061)
@@ -786,6 +788,7 @@
 - [Q-1995 命中多个实体或三元组时，如何排序，是否召回全部内容？](../questions/Q-1995.md) · [在线阅读](https://mianstack.com/question/q-1995)
 - [Q-21231 你是否实践过知识图谱，相关经验来自学习资料还是项目？](../questions/Q-21231.md) · [在线阅读](https://mianstack.com/question/q-21231)
 - [Q-21421 Ontology 与传统数据模型、数据库 Schema 或直接暴露 API 有什么区别？](../questions/Q-21421.md) · [在线阅读](https://mianstack.com/question/q-21421)
+- [Q-23002 知识节点变化时，如何分析影响范围并更新关联节点？](../questions/Q-23002.md) · [在线阅读](https://mianstack.com/question/q-23002)
 - [Q-2694 GraphRAG 与纯向量检索有什么区别，适合解决哪些问题？](../questions/Q-2694.md) · [在线阅读](https://mianstack.com/question/q-2694)
 - [Q-3731 GraphRAG 有哪些常见检索方式？](../questions/Q-3731.md) · [在线阅读](https://mianstack.com/question/q-3731)
 - [Q-3732 GraphRAG 有哪些改进算法，它们分别解决什么问题？](../questions/Q-3732.md) · [在线阅读](https://mianstack.com/question/q-3732)

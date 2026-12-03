@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 2,042 道题，分为 10 个专题。
+共 2,051 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -245,6 +245,9 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-22104 项目中的 AG-UI 事件流主要承担什么职责？](../questions/Q-22104.md) · [在线阅读](https://mianstack.com/question/q-22104)
 - [Q-22592 教育项目中的知识点是否由大模型自由总结？](../questions/Q-22592.md) · [在线阅读](https://mianstack.com/question/q-22592)
 - [Q-22807 现有深度学习项目可以怎样与大模型结合？](../questions/Q-22807.md) · [在线阅读](https://mianstack.com/question/q-22807)
+- [Q-23003 Spring AI 2.0 与 1.0 有哪些变化？](../questions/Q-23003.md) · [在线阅读](https://mianstack.com/question/q-23003)
+- [Q-23024 怎样选择直接提供知识文档、检索知识库或调用工具？](../questions/Q-23024.md) · [在线阅读](https://mianstack.com/question/q-23024)
+- [Q-23105 用户上传文档后，如何根据文档内容生成教案？](../questions/Q-23105.md) · [在线阅读](https://mianstack.com/question/q-23105)
 - [Q-2518 模型的流式输出如何实现？](../questions/Q-2518.md) · [在线阅读](https://mianstack.com/question/q-2518)
 - [Q-3135 对接多家模型厂商时，如何设计统一调用网关屏蔽接口差异？](../questions/Q-3135.md) · [在线阅读](https://mianstack.com/question/q-3135)
 - [Q-3329 如何设计一个大模型网关系统？](../questions/Q-3329.md) · [在线阅读](https://mianstack.com/question/q-3329)
@@ -1086,7 +1089,9 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2231 如何确保分析师 Agent 返回的结论正确？](../questions/Q-2231.md) · [在线阅读](https://mianstack.com/question/q-2231)
 - [Q-22541 如何与算法团队沟通并完成 Bad Case 归因？](../questions/Q-22541.md) · [在线阅读](https://mianstack.com/question/q-22541)
 - [Q-2262 真正无人化的业务链路如何设计？](../questions/Q-2262.md) · [在线阅读](https://mianstack.com/question/q-2262)
+- [Q-22851 质量归因中，为什么先提出假设，而不直接根据 Trace 和日志定位？](../questions/Q-22851.md) · [在线阅读](https://mianstack.com/question/q-22851)
 - [Q-2290 Agent 常见的调度、工具调用、状态管理等工程问题如何解决？](../questions/Q-2290.md) · [在线阅读](https://mianstack.com/question/q-2290)
+- [Q-23001 项目中实际做过哪些 Agent 优化，怎样验证效果？](../questions/Q-23001.md) · [在线阅读](https://mianstack.com/question/q-23001)
 - [Q-2309 如何解决单点依赖？](../questions/Q-2309.md) · [在线阅读](https://mianstack.com/question/q-2309)
 - [Q-2318 跨机器 Agent 如何容灾、调度和重试？](../questions/Q-2318.md) · [在线阅读](https://mianstack.com/question/q-2318)
 - [Q-2397 外部任务成功但写 checkpoint 前宕机，恢复后如何避免重复提单？](../questions/Q-2397.md) · [在线阅读](https://mianstack.com/question/q-2397)
@@ -1359,6 +1364,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21459 模型服务中的过滤逻辑为什么要前置，如何判断哪些过滤可以提前执行？](../questions/Q-21459.md) · [在线阅读](https://mianstack.com/question/q-21459)
 - [Q-21583 模型轻量化部署有哪些常用方法，如何选择？](../questions/Q-21583.md) · [在线阅读](https://mianstack.com/question/q-21583)
 - [Q-2237 Agent 扩展为分布式架构时，如何覆盖大量设备和本地、云端执行？](../questions/Q-2237.md) · [在线阅读](https://mianstack.com/question/q-2237) · **已有答案**
+- [Q-22958 项目为什么没有直接对接底层模型供应商？](../questions/Q-22958.md) · [在线阅读](https://mianstack.com/question/q-22958)
 - [Q-2306 算法如何工程化部署？](../questions/Q-2306.md) · [在线阅读](https://mianstack.com/question/q-2306)
 - [Q-2307 NFS 与 VPC 有什么区别？](../questions/Q-2307.md) · [在线阅读](https://mianstack.com/question/q-2307)
 - [Q-2418 修改线上接口返回字段时，如何灰度与发布？](../questions/Q-2418.md) · [在线阅读](https://mianstack.com/question/q-2418)
@@ -2066,6 +2072,9 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21404 作为 FDE，如何着手解决门店库存积压问题？](../questions/Q-21404.md) · [在线阅读](https://mianstack.com/question/q-21404)
 - [Q-2162 一个新系统如何让其他人开始使用？](../questions/Q-2162.md) · [在线阅读](https://mianstack.com/question/q-2162)
 - [Q-22429 如何理解大模型技术本身的价值与商业化落地的现实价值？](../questions/Q-22429.md) · [在线阅读](https://mianstack.com/question/q-22429)
+- [Q-22956 除 RunningHub、Tabnow 外，你还了解哪些 AI 平台？](../questions/Q-22956.md) · [在线阅读](https://mianstack.com/question/q-22956)
+- [Q-23103 如何利用 AI 快速生成一套知识竞赛试卷？](../questions/Q-23103.md) · [在线阅读](https://mianstack.com/question/q-23103)
+- [Q-23110 使用 AI 完成复杂任务时，如何组织沟通和执行流程？](../questions/Q-23110.md) · [在线阅读](https://mianstack.com/question/q-23110)
 - [Q-2409 Agent 平台有哪些竞品？](../questions/Q-2409.md) · [在线阅读](https://mianstack.com/question/q-2409)
 - [Q-3175 智能点餐 Agent 是否比直接点餐体验更好？](../questions/Q-3175.md) · [在线阅读](https://mianstack.com/question/q-3175)
 - [Q-3415 AI 存在幻觉时，是否能够在工程中落地？](../questions/Q-3415.md) · [在线阅读](https://mianstack.com/question/q-3415)

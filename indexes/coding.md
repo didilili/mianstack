@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 842 道题，分为 9 个专题。
+共 843 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -300,6 +300,7 @@
 - [Q-20907 用两个队列实现一个栈。](../questions/Q-20907.md) · [在线阅读](https://mianstack.com/question/q-20907)
 - [Q-2097 实现支持 O(1) 取最小值的栈。](../questions/Q-2097.md) · [在线阅读](https://mianstack.com/question/q-2097)
 - [Q-22596 如何求固定长度滑动窗口中的第二大值？](../questions/Q-22596.md) · [在线阅读](https://mianstack.com/question/q-22596)
+- [Q-23016 快慢指针怎样用于链表问题？](../questions/Q-23016.md) · [在线阅读](https://mianstack.com/question/q-23016)
 - [Q-2643 每 K 个节点一组翻转链表。](../questions/Q-2643.md) · [在线阅读](https://mianstack.com/question/q-2643)
 - [Q-2724 找出两个链表的相交节点。](../questions/Q-2724.md) · [在线阅读](https://mianstack.com/question/q-2724)
 - [Q-2725 合并两个有序链表。](../questions/Q-2725.md) · [在线阅读](https://mianstack.com/question/q-2725)
