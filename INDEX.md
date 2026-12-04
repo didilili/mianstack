@@ -16,7 +16,7 @@
 <a id="current-content"></a>
 ## 当前内容
 
-- 14,407 道整理后的面试题
+- 14,455 道整理后的面试题
 - 47 篇真实面经
 - 356 份公开题集
 - 18 位公开题集发布者
@@ -39,12 +39,12 @@
 | --- | ---: | ---: | --- |
 | 模型基础与推理 | 1566 | 8 | [查看题目](indexes/llm.md) |
 | RAG 与知识系统 | 765 | 13 | [查看题目](indexes/rag.md) |
-| Agent 原理与系统 | 1732 | 12 | [查看题目](indexes/agent.md) |
-| AI 应用工程与治理 | 2051 | 10 | [查看题目](indexes/ai-engineering.md) |
-| 模型训练与对齐 | 1146 | 9 | [查看题目](indexes/training.md) |
-| 软件工程基础 | 4899 | 20 | [查看题目](indexes/software.md) |
-| 算法与编程题 | 843 | 9 | [查看题目](indexes/coding.md) |
-| 项目与综合面试 | 1397 | 9 | [查看题目](indexes/career.md) |
+| Agent 原理与系统 | 1736 | 12 | [查看题目](indexes/agent.md) |
+| AI 应用工程与治理 | 2062 | 10 | [查看题目](indexes/ai-engineering.md) |
+| 模型训练与对齐 | 1155 | 9 | [查看题目](indexes/training.md) |
+| 软件工程基础 | 4918 | 20 | [查看题目](indexes/software.md) |
+| 算法与编程题 | 845 | 9 | [查看题目](indexes/coding.md) |
+| 项目与综合面试 | 1400 | 9 | [查看题目](indexes/career.md) |
 | 硬件与电路基础 | 8 | 2 | [查看题目](indexes/hardware.md) |
 
 <a id="source-indexes"></a>

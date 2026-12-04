@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 843 道题，分为 9 个专题。
+共 845 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -51,6 +51,7 @@
 - [Q-18921 常见队列类型有哪些，分别适用于什么场景？](../questions/Q-18921.md) · [在线阅读](https://mianstack.com/question/q-18921)
 - [Q-21248 矩阵乘法中 M、N、K 确定后，怎样计算运算量？](../questions/Q-21248.md) · [在线阅读](https://mianstack.com/question/q-21248)
 - [Q-2274 实现盛最多水的容器，并分析时间与空间复杂度。](../questions/Q-2274.md) · [在线阅读](https://mianstack.com/question/q-2274)
+- [Q-23288 持续输入数字且需要按数值区间查找时，应选择什么数据结构？](../questions/Q-23288.md) · [在线阅读](https://mianstack.com/question/q-23288)
 - [Q-2485 还了解哪些类似的调度算法？](../questions/Q-2485.md) · [在线阅读](https://mianstack.com/question/q-2485)
 - [Q-2572 算法学习有多深入，在项目中使用过哪些算法？](../questions/Q-2572.md) · [在线阅读](https://mianstack.com/question/q-2572)
 - [Q-2577 开发中实际使用过哪些数据结构？](../questions/Q-2577.md) · [在线阅读](https://mianstack.com/question/q-2577)
@@ -165,6 +166,7 @@
 - [Q-21400 对数组去重、筛出偶数、排序并返回前三个元素。](../questions/Q-21400.md) · [在线阅读](https://mianstack.com/question/q-21400)
 - [Q-21551 给定 10^5 个有色球，每次消除三个同色球后可补任意颜色，清空全部球最少补多少？](../questions/Q-21551.md) · [在线阅读](https://mianstack.com/question/q-21551)
 - [Q-2285 给定 n 个会议起止时间，判断一个人能否全部参加。](../questions/Q-2285.md) · [在线阅读](https://mianstack.com/question/q-2285)
+- [Q-23382 给定一个数组，去除其中重复出现的数字。](../questions/Q-23382.md) · [在线阅读](https://mianstack.com/question/q-23382)
 - [Q-2446 求每个元素出现次数最多为 K 的最长子数组。](../questions/Q-2446.md) · [在线阅读](https://mianstack.com/question/q-2446)
 - [Q-2459 实现大数相加。](../questions/Q-2459.md) · [在线阅读](https://mianstack.com/question/q-2459)
 - [Q-2460 实现大数乘法。](../questions/Q-2460.md) · [在线阅读](https://mianstack.com/question/q-2460)

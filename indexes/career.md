@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 1,397 道题，分为 9 个专题。
+共 1,400 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -236,6 +236,7 @@
 - [Q-22403 嵌入式项目的需求是什么，如何拆解为开发模块？](../questions/Q-22403.md) · [在线阅读](https://mianstack.com/question/q-22403)
 - [Q-2245 上一段实习为什么没有转正，后续秋招怎样安排？](../questions/Q-2245.md) · [在线阅读](https://mianstack.com/question/q-2245)
 - [Q-2298 没有人指导时，如何独立负责并落地一个项目？](../questions/Q-2298.md) · [在线阅读](https://mianstack.com/question/q-2298)
+- [Q-23355 画出你所做项目的流程图，说明主要步骤和流转关系。](../questions/Q-23355.md) · [在线阅读](https://mianstack.com/question/q-23355)
 - [Q-2351 你的技术栈发生过哪些变化？](../questions/Q-2351.md) · [在线阅读](https://mianstack.com/question/q-2351)
 - [Q-2605 是否使用过飞书多维表格，用过哪些功能模块？](../questions/Q-2605.md) · [在线阅读](https://mianstack.com/question/q-2605)
 - [Q-2759 实际编写过哪些测试用例？](../questions/Q-2759.md) · [在线阅读](https://mianstack.com/question/q-2759)
@@ -322,6 +323,7 @@
 - [Q-21416 处理过哪些枯燥而细致的任务，怎样保证准确并改进流程？](../questions/Q-21416.md) · [在线阅读](https://mianstack.com/question/q-21416)
 - [Q-22813 做好一个项目，你认为需要抓住哪些关键点？](../questions/Q-22813.md) · [在线阅读](https://mianstack.com/question/q-22813)
 - [Q-23157 项目迭代过程中做过哪些版本改动，如何推进？](../questions/Q-23157.md) · [在线阅读](https://mianstack.com/question/q-23157)
+- [Q-23163 如何判断项目中的问题是新出现的，还是既有问题尚未被处理？](../questions/Q-23163.md) · [在线阅读](https://mianstack.com/question/q-23163)
 - [Q-2656 实现 MyRPC Demo 学到哪些新知识，对后续开发有何帮助？](../questions/Q-2656.md) · [在线阅读](https://mianstack.com/question/q-2656)
 - [Q-2783 学习或工作中最有成就的事情是什么？](../questions/Q-2783.md) · [在线阅读](https://mianstack.com/question/q-2783)
 - [Q-3062 近两年遇到最大的困难是什么？](../questions/Q-3062.md) · [在线阅读](https://mianstack.com/question/q-3062)
@@ -476,6 +478,7 @@
 - [Q-22105 你怎样理解产品思维？](../questions/Q-22105.md) · [在线阅读](https://mianstack.com/question/q-22105)
 - [Q-22470 已有项目采用云平台形式，是否考虑做成 App，应该怎样判断？](../questions/Q-22470.md) · [在线阅读](https://mianstack.com/question/q-22470)
 - [Q-23156 DBA 与 SRE 的职责有什么区别和重合？](../questions/Q-23156.md) · [在线阅读](https://mianstack.com/question/q-23156)
+- [Q-23290 你为什么停止游玩一款游戏，哪些体验影响了这一决定？](../questions/Q-23290.md) · [在线阅读](https://mianstack.com/question/q-23290)
 - [Q-2396 如何看待 FDE 的职责？](../questions/Q-2396.md) · [在线阅读](https://mianstack.com/question/q-2396)
 - [Q-2486 你对小鹏自动驾驶技术有哪些了解？](../questions/Q-2486.md) · [在线阅读](https://mianstack.com/question/q-2486)
 - [Q-2513 非研发人员提出需求时，研发如何确认需求真实性？](../questions/Q-2513.md) · [在线阅读](https://mianstack.com/question/q-2513)

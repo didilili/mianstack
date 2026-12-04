@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 1,732 道题，分为 12 个专题。
+共 1,736 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -304,7 +304,10 @@
 - [Q-22543 在 Agent 架构中，RAG 与工具调用应放在哪一层？](../questions/Q-22543.md) · [在线阅读](https://mianstack.com/question/q-22543)
 - [Q-2257 全链路追踪为何使用 Agent，而不用平台能力？](../questions/Q-2257.md) · [在线阅读](https://mianstack.com/question/q-2257)
 - [Q-2269 成熟企业级 Agent 系统应具备哪些核心能力？](../questions/Q-2269.md) · [在线阅读](https://mianstack.com/question/q-2269)
+- [Q-23159 智能问答 Agent 与普通智能客服在业务能力上有什么区别？](../questions/Q-23159.md) · [在线阅读](https://mianstack.com/question/q-23159)
+- [Q-23160 Agent 接入既有业务平台时，如何划分双方的功能与职责边界？](../questions/Q-23160.md) · [在线阅读](https://mianstack.com/question/q-23160)
 - [Q-2329 画布看板能否实现项目中的这套操作？](../questions/Q-2329.md) · [在线阅读](https://mianstack.com/question/q-2329)
+- [Q-23353 项目中多条 Workflow 与 Agent 系统如何划分职责和组织关系？](../questions/Q-23353.md) · [在线阅读](https://mianstack.com/question/q-23353)
 - [Q-2342 当前 Agent 有哪些垂直落地领域和常用架构？](../questions/Q-2342.md) · [在线阅读](https://mianstack.com/question/q-2342)
 - [Q-2358 Agent 流程一定比单次 LLM 调用更优吗？](../questions/Q-2358.md) · [在线阅读](https://mianstack.com/question/q-2358)
 - [Q-2363 如何从零设计类似 Claude Code 的 Coding Agent？](../questions/Q-2363.md) · [在线阅读](https://mianstack.com/question/q-2363)
@@ -654,6 +657,7 @@
 - [Q-2268 什么是上下文工程，主要解决哪些问题？](../questions/Q-2268.md) · [在线阅读](https://mianstack.com/question/q-2268) · **已有答案**
 - [Q-23020 多模型切换时，会话状态机怎样设计和流转？](../questions/Q-23020.md) · [在线阅读](https://mianstack.com/question/q-23020)
 - [Q-23021 重新回答时，怎样避免把已放弃的回答带入上下文？](../questions/Q-23021.md) · [在线阅读](https://mianstack.com/question/q-23021)
+- [Q-23351 Agent 生成文件后，如何把文件信息并入对话上下文？](../questions/Q-23351.md) · [在线阅读](https://mianstack.com/question/q-23351)
 - [Q-2369 多个任务之间如何隔离上下文？](../questions/Q-2369.md) · [在线阅读](https://mianstack.com/question/q-2369)
 - [Q-2386 Claude Code 如何压缩上下文，所谓三层压缩是什么？](../questions/Q-2386.md) · [在线阅读](https://mianstack.com/question/q-2386)
 - [Q-2392 Claude 与 CodeBuddy 的上下文压缩方案有什么区别？](../questions/Q-2392.md) · [在线阅读](https://mianstack.com/question/q-2392)

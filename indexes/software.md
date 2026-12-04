@@ -6,7 +6,7 @@
 
 语言、框架、前后端、操作系统、网络、存储、并发与分布式系统。
 
-共 4,899 道题，分为 20 个专题。
+共 4,918 道题，分为 20 个专题。
 
 ## 页内导航
 
@@ -81,6 +81,8 @@
 - [Q-21052 Python 有哪些主要优势与适用场景？](../questions/Q-21052.md) · [在线阅读](https://mianstack.com/question/q-21052)
 - [Q-2126 是否熟悉 Python？请用项目或具体知识点说明。](../questions/Q-2126.md) · [在线阅读](https://mianstack.com/question/q-2126)
 - [Q-21279 启动一个 Python 脚本时，解释器和脚本怎样在操作系统进程中运行？](../questions/Q-21279.md) · [在线阅读](https://mianstack.com/question/q-21279)
+- [Q-23222 你是否使用过 Python 多线程，实际怎样使用？](../questions/Q-23222.md) · [在线阅读](https://mianstack.com/question/q-23222)
+- [Q-23228 Python 中有哪些复制列表的方式，各自会复制哪些对象？](../questions/Q-23228.md) · [在线阅读](https://mianstack.com/question/q-23228)
 - [Q-2447 Python 函数参数有哪些形式？](../questions/Q-2447.md) · [在线阅读](https://mianstack.com/question/q-2447)
 - [Q-2448 Python 参数中的 * 与 ** 是什么意思，如何使用？](../questions/Q-2448.md) · [在线阅读](https://mianstack.com/question/q-2448)
 - [Q-2449 什么是鸭子类型？](../questions/Q-2449.md) · [在线阅读](https://mianstack.com/question/q-2449)
@@ -1159,6 +1161,9 @@
 - [Q-23019 常见跨端开发方案有哪些，怎样按项目要求选择？](../questions/Q-23019.md) · [在线阅读](https://mianstack.com/question/q-23019)
 - [Q-23022 文本和结构化卡片异步到达时，怎样保证展示位置正确？](../questions/Q-23022.md) · [在线阅读](https://mianstack.com/question/q-23022)
 - [Q-2326 前端开发者编写后端时应注意哪些问题？](../questions/Q-2326.md) · [在线阅读](https://mianstack.com/question/q-2326)
+- [Q-23284 Vite 的热更新是怎样实现的？](../questions/Q-23284.md) · [在线阅读](https://mianstack.com/question/q-23284)
+- [Q-23301 前端常见的模块化规范有哪些，彼此有什么区别？](../questions/Q-23301.md) · [在线阅读](https://mianstack.com/question/q-23301)
+- [Q-23302 在不同刷新率的显示器之间移动页面时，requestAnimationFrame 的回调频率会怎样变化？](../questions/Q-23302.md) · [在线阅读](https://mianstack.com/question/q-23302)
 - [Q-2373 是否熟悉 React？请说明对其核心机制的理解。](../questions/Q-2373.md) · [在线阅读](https://mianstack.com/question/q-2373)
 - [Q-2456 如何完成前后端跨领域开发？](../questions/Q-2456.md) · [在线阅读](https://mianstack.com/question/q-2456)
 - [Q-2515 ES6 有哪些新特性？](../questions/Q-2515.md) · [在线阅读](https://mianstack.com/question/q-2515)
@@ -1469,6 +1474,7 @@
 - [Q-21022 Android WebView 开发中遇到过哪些兼容问题，怎样处理机型差异？](../questions/Q-21022.md) · [在线阅读](https://mianstack.com/question/q-21022)
 - [Q-21023 你调研或实践过哪些 WebView 性能优化？](../questions/Q-21023.md) · [在线阅读](https://mianstack.com/question/q-21023)
 - [Q-21070 React Native 与 React Web 有什么区别？](../questions/Q-21070.md) · [在线阅读](https://mianstack.com/question/q-21070)
+- [Q-23283 Electron 应用的安装包为什么通常较大？](../questions/Q-23283.md) · [在线阅读](https://mianstack.com/question/q-23283)
 - [Q-3086 从客户端视角统计 Token 用量，应在哪些节点埋点？](../questions/Q-3086.md) · [在线阅读](https://mianstack.com/question/q-3086)
 - [Q-3913 Electron 的多窗口架构如何设计？](../questions/Q-3913.md) · [在线阅读](https://mianstack.com/question/q-3913)
 - [Q-3914 Electron 中 Main、Renderer 与 Worker 如何分工，并避免主进程卡顿？](../questions/Q-3914.md) · [在线阅读](https://mianstack.com/question/q-3914)
@@ -2832,6 +2838,9 @@
 - [Q-2283 是否用过分布式缓存，实际如何设计和应用？](../questions/Q-2283.md) · [在线阅读](https://mianstack.com/question/q-2283)
 - [Q-22903 项目中怎样使用 Redisson，有哪些使用形式与适用场景？](../questions/Q-22903.md) · [在线阅读](https://mianstack.com/question/q-22903)
 - [Q-2293 Redis 有序集合如何使用？](../questions/Q-2293.md) · [在线阅读](https://mianstack.com/question/q-2293)
+- [Q-23225 你手写的 Redis 项目实现了哪些能力，与官方实现有什么区别？](../questions/Q-23225.md) · [在线阅读](https://mianstack.com/question/q-23225)
+- [Q-23226 你实现的 Redis 项目采用什么线程模型？](../questions/Q-23226.md) · [在线阅读](https://mianstack.com/question/q-23226)
+- [Q-23229 Redis 生成 RDB 快照时，为什么要 fork 子进程？](../questions/Q-23229.md) · [在线阅读](https://mianstack.com/question/q-23229)
 - [Q-2433 Redis 是单线程还是多线程，集群模式是否相同？](../questions/Q-2433.md) · [在线阅读](https://mianstack.com/question/q-2433) · **已有答案**
 - [Q-2497 如何处理 Redis 热 Key？](../questions/Q-2497.md) · [在线阅读](https://mianstack.com/question/q-2497)
 - [Q-2642 Redis NX 是什么缩写？](../questions/Q-2642.md) · [在线阅读](https://mianstack.com/question/q-2642)
@@ -3277,6 +3286,7 @@
 - [Q-2212 点赞关系表与直播点赞数量同时更新，其中一个失败怎么办？](../questions/Q-2212.md) · [在线阅读](https://mianstack.com/question/q-2212)
 - [Q-22602 只有两台云服务器时，如何设计采集服务的高可用部署？](../questions/Q-22602.md) · [在线阅读](https://mianstack.com/question/q-22602)
 - [Q-22606 ZooKeeper 有哪些节点类型，各自的生命周期与顺序属性是什么？](../questions/Q-22606.md) · [在线阅读](https://mianstack.com/question/q-22606)
+- [Q-23230 批量任务怎样支持断点续跑，避免重复执行已完成的部分？](../questions/Q-23230.md) · [在线阅读](https://mianstack.com/question/q-23230)
 - [Q-2337 多台机器如何生成唯一 ID？](../questions/Q-2337.md) · [在线阅读](https://mianstack.com/question/q-2337)
 - [Q-2338 分布式唯一 ID 还要求自增时如何设计？](../questions/Q-2338.md) · [在线阅读](https://mianstack.com/question/q-2338)
 - [Q-2496 如何保证分布式最终一致性？](../questions/Q-2496.md) · [在线阅读](https://mianstack.com/question/q-2496)
@@ -3535,6 +3545,8 @@
 - [Q-22475 结合一次复杂数据处理任务，介绍数据定位、判断与提取的逻辑。](../questions/Q-22475.md) · [在线阅读](https://mianstack.com/question/q-22475)
 - [Q-22478 是否有通过接口取数的经验，实际对接过程是怎样的？](../questions/Q-22478.md) · [在线阅读](https://mianstack.com/question/q-22478)
 - [Q-2303 4GB 内存的电脑如何读取 10GB 日志，Python 迭代器如何用于此场景？](../questions/Q-2303.md) · [在线阅读](https://mianstack.com/question/q-2303)
+- [Q-23285 客户端日志清洗的效果怎样量化评估？](../questions/Q-23285.md) · [在线阅读](https://mianstack.com/question/q-23285)
+- [Q-23286 日志清洗过程中出现未标记的新日志时，怎样处理？](../questions/Q-23286.md) · [在线阅读](https://mianstack.com/question/q-23286)
 - [Q-2573 是否接触过大数据开发，做过哪些项目？](../questions/Q-2573.md) · [在线阅读](https://mianstack.com/question/q-2573)
 - [Q-2630 如何识别文本字数？](../questions/Q-2630.md) · [在线阅读](https://mianstack.com/question/q-2630)
 - [Q-2816 导入 Excel 时如何防止内存溢出？](../questions/Q-2816.md) · [在线阅读](https://mianstack.com/question/q-2816)
@@ -3767,6 +3779,7 @@
 - [Q-21409 应用中的端到端加密如何实现？](../questions/Q-21409.md) · [在线阅读](https://mianstack.com/question/q-21409)
 - [Q-21410 端到端加密的密钥应该保存在哪里，怎样管理生命周期？](../questions/Q-21410.md) · [在线阅读](https://mianstack.com/question/q-21410)
 - [Q-22303 分享日志和诊断记录时，如何设计脱敏、复检与访问授权？](../questions/Q-22303.md) · [在线阅读](https://mianstack.com/question/q-22303)
+- [Q-23158 用户中心单点登录出现脏数据时，怎样定位产生原因？](../questions/Q-23158.md) · [在线阅读](https://mianstack.com/question/q-23158)
 - [Q-2558 如何防止 XSS 攻击？](../questions/Q-2558.md) · [在线阅读](https://mianstack.com/question/q-2558)
 - [Q-2581 项目 Redis 鉴权的完整流程是什么？](../questions/Q-2581.md) · [在线阅读](https://mianstack.com/question/q-2581)
 - [Q-2615 如何安全地显示纯文本？](../questions/Q-2615.md) · [在线阅读](https://mianstack.com/question/q-2615)
@@ -4057,6 +4070,10 @@
 - [Q-22464 如何保证自动化测试用例的环境与数据隔离，避免相互干扰？](../questions/Q-22464.md) · [在线阅读](https://mianstack.com/question/q-22464)
 - [Q-22465 如何从零为业务搭建自动化测试体系？](../questions/Q-22465.md) · [在线阅读](https://mianstack.com/question/q-22465)
 - [Q-22812 系统生成的测试用例占全量用例多少，怎样统计？](../questions/Q-22812.md) · [在线阅读](https://mianstack.com/question/q-22812)
+- [Q-23221 如何为库存模块设计测试用例，并确定重点异常场景？](../questions/Q-23221.md) · [在线阅读](https://mianstack.com/question/q-23221)
+- [Q-23223 让模型生成测试用例时，怎样提供被测功能和操作步骤的信息？](../questions/Q-23223.md) · [在线阅读](https://mianstack.com/question/q-23223)
+- [Q-23287 自动化校验工具重复输出结果时，会产生什么影响，怎样避免？](../questions/Q-23287.md) · [在线阅读](https://mianstack.com/question/q-23287)
+- [Q-23289 如何测试动作游戏中怪物闪光、切换角色并触发格挡的完整流程？](../questions/Q-23289.md) · [在线阅读](https://mianstack.com/question/q-23289)
 - [Q-2411 BDD 与 TDD 分别是什么意思？](../questions/Q-2411.md) · [在线阅读](https://mianstack.com/question/q-2411)
 - [Q-2487 实习中的自动化框架如何搭建，pytest 有何优缺点？](../questions/Q-2487.md) · [在线阅读](https://mianstack.com/question/q-2487)
 - [Q-2488 如何验证生成的测试用例结果正确？](../questions/Q-2488.md) · [在线阅读](https://mianstack.com/question/q-2488)
@@ -4324,6 +4341,7 @@
 - [Q-2272 接到新需求时，除补充测试用例还要做哪些准备？](../questions/Q-2272.md) · [在线阅读](https://mianstack.com/question/q-2272)
 - [Q-2287 Java 与 Python 各有什么开发优势，你更熟悉哪种？](../questions/Q-2287.md) · [在线阅读](https://mianstack.com/question/q-2287) · **已有答案**
 - [Q-2321 项目为何选用 tRPC？](../questions/Q-2321.md) · [在线阅读](https://mianstack.com/question/q-2321)
+- [Q-23227 Git Clone 与 Git Worktree 分别用于什么，有什么区别？](../questions/Q-23227.md) · [在线阅读](https://mianstack.com/question/q-23227)
 - [Q-2435 如何让自建配置中心优先级高于环境变量、application.yml、Spring Cloud 和命令行配置？](../questions/Q-2435.md) · [在线阅读](https://mianstack.com/question/q-2435)
 - [Q-2436 通过 @Value 注入的配置运行时变化，应用如何感知并刷新内存？](../questions/Q-2436.md) · [在线阅读](https://mianstack.com/question/q-2436)
 - [Q-2437 配置变更监听失败导致配置中心与应用内存不一致时怎么办？](../questions/Q-2437.md) · [在线阅读](https://mianstack.com/question/q-2437)
@@ -4605,6 +4623,7 @@
 - [Q-2284 限流、熔断、降级分别解决什么问题，有何区别？](../questions/Q-2284.md) · [在线阅读](https://mianstack.com/question/q-2284)
 - [Q-2295 Agent 如何设计限流？](../questions/Q-2295.md) · [在线阅读](https://mianstack.com/question/q-2295)
 - [Q-23011 不扩容、不依赖负载均衡和限流时，怎样提升单实例吞吐？](../questions/Q-23011.md) · [在线阅读](https://mianstack.com/question/q-23011)
+- [Q-23383 你使用什么编程语言编写自定义算子和融合算子？](../questions/Q-23383.md) · [在线阅读](https://mianstack.com/question/q-23383)
 - [Q-2594 如何优化服务延迟？](../questions/Q-2594.md) · [在线阅读](https://mianstack.com/question/q-2594)
 - [Q-2968 FastAPI 加 SSE 高并发时有哪些瓶颈，如何重设计？](../questions/Q-2968.md) · [在线阅读](https://mianstack.com/question/q-2968)
 - [Q-3673 用户反馈网站加载很慢时，应该如何排查？](../questions/Q-3673.md) · [在线阅读](https://mianstack.com/question/q-3673)

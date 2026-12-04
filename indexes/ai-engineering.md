@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 2,051 道题，分为 10 个专题。
+共 2,062 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -248,6 +248,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-23003 Spring AI 2.0 与 1.0 有哪些变化？](../questions/Q-23003.md) · [在线阅读](https://mianstack.com/question/q-23003)
 - [Q-23024 怎样选择直接提供知识文档、检索知识库或调用工具？](../questions/Q-23024.md) · [在线阅读](https://mianstack.com/question/q-23024)
 - [Q-23105 用户上传文档后，如何根据文档内容生成教案？](../questions/Q-23105.md) · [在线阅读](https://mianstack.com/question/q-23105)
+- [Q-23224 AI 素材生成中，如何通过复用素材保持风格一致性？](../questions/Q-23224.md) · [在线阅读](https://mianstack.com/question/q-23224)
 - [Q-2518 模型的流式输出如何实现？](../questions/Q-2518.md) · [在线阅读](https://mianstack.com/question/q-2518)
 - [Q-3135 对接多家模型厂商时，如何设计统一调用网关屏蔽接口差异？](../questions/Q-3135.md) · [在线阅读](https://mianstack.com/question/q-3135)
 - [Q-3329 如何设计一个大模型网关系统？](../questions/Q-3329.md) · [在线阅读](https://mianstack.com/question/q-3329)
@@ -585,6 +586,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2265 如何搭建 Agent 评测体系，并让评测结果推动优化迭代？](../questions/Q-2265.md) · [在线阅读](https://mianstack.com/question/q-2265) · **已有答案**
 - [Q-2304 如何使用 AI 赋能自动化测试？](../questions/Q-2304.md) · [在线阅读](https://mianstack.com/question/q-2304) · **已有答案**
 - [Q-2311 如何生成或组织 AI 测试报告？](../questions/Q-2311.md) · [在线阅读](https://mianstack.com/question/q-2311)
+- [Q-23161 评测集如何划分类别，并设置各类样本的权重？](../questions/Q-23161.md) · [在线阅读](https://mianstack.com/question/q-23161)
+- [Q-23356 实际使用 AI 生成测试用例的效果怎么样？](../questions/Q-23356.md) · [在线阅读](https://mianstack.com/question/q-23356)
 - [Q-2457 QA Agent 如何验证最终效果？](../questions/Q-2457.md) · [在线阅读](https://mianstack.com/question/q-2457)
 - [Q-2511 AB 系统如何设计？](../questions/Q-2511.md) · [在线阅读](https://mianstack.com/question/q-2511)
 - [Q-2512 如何保证数据可信度？](../questions/Q-2512.md) · [在线阅读](https://mianstack.com/question/q-2512)
@@ -927,6 +930,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2218 平台每周处理多少需求，成功率是否包含人工介入？](../questions/Q-2218.md) · [在线阅读](https://mianstack.com/question/q-2218)
 - [Q-2226 云端 Agent 沙箱应常驻还是用完销毁，如何优化启动和上下文通信性能？](../questions/Q-2226.md) · [在线阅读](https://mianstack.com/question/q-2226)
 - [Q-2235 不限制 Agent 工具调用会产生哪些风险，如何避免？](../questions/Q-2235.md) · [在线阅读](https://mianstack.com/question/q-2235)
+- [Q-23162 Agent 项目的输入环节怎样实施管控，识别与拦截规则是什么？](../questions/Q-23162.md) · [在线阅读](https://mianstack.com/question/q-23162)
+- [Q-23166 Agent 项目中的智能内容风控如何实现？](../questions/Q-23166.md) · [在线阅读](https://mianstack.com/question/q-23166)
 - [Q-2325 对 AI 的约束应分哪些层设置？](../questions/Q-2325.md) · [在线阅读](https://mianstack.com/question/q-2325)
 - [Q-2372 如何保证 Agent 执行过程不暴露密钥？](../questions/Q-2372.md) · [在线阅读](https://mianstack.com/question/q-2372)
 - [Q-2377 Skill 结果含敏感信息且需要传给下一个 Skill 时，如何让用户接触不到敏感内容？](../questions/Q-2377.md) · [在线阅读](https://mianstack.com/question/q-2377)
@@ -1094,6 +1099,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-23001 项目中实际做过哪些 Agent 优化，怎样验证效果？](../questions/Q-23001.md) · [在线阅读](https://mianstack.com/question/q-23001)
 - [Q-2309 如何解决单点依赖？](../questions/Q-2309.md) · [在线阅读](https://mianstack.com/question/q-2309)
 - [Q-2318 跨机器 Agent 如何容灾、调度和重试？](../questions/Q-2318.md) · [在线阅读](https://mianstack.com/question/q-2318)
+- [Q-23281 后端系统与 Agent 系统在可靠性保障上有什么差别？](../questions/Q-23281.md) · [在线阅读](https://mianstack.com/question/q-23281)
 - [Q-2397 外部任务成功但写 checkpoint 前宕机，恢复后如何避免重复提单？](../questions/Q-2397.md) · [在线阅读](https://mianstack.com/question/q-2397)
 - [Q-2463 云端 Agent 容器迁移或重启后，怎样处理上下文？](../questions/Q-2463.md) · [在线阅读](https://mianstack.com/question/q-2463)
 - [Q-2494 Skill、知识库和 MCP 返回数据冲突时，Agent 如何判断以谁为准？](../questions/Q-2494.md) · [在线阅读](https://mianstack.com/question/q-2494)
@@ -1228,6 +1234,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-21247 怎样优化 Softmax 算子的执行效率？](../questions/Q-21247.md) · [在线阅读](https://mianstack.com/question/q-21247)
 - [Q-2228 全量开放 Agent 时如何承担推理和成本压力，是否探索低成本模型？](../questions/Q-2228.md) · [在线阅读](https://mianstack.com/question/q-2228)
 - [Q-2312 怎样在保证 Agent 效果的同时加速推理？](../questions/Q-2312.md) · [在线阅读](https://mianstack.com/question/q-2312)
+- [Q-23164 AIGC 项目如何利用并发降低首包延迟？](../questions/Q-23164.md) · [在线阅读](https://mianstack.com/question/q-23164)
 - [Q-2371 为什么需要限制 Agent 并发数？](../questions/Q-2371.md) · [在线阅读](https://mianstack.com/question/q-2371)
 - [Q-2453 线上流量如何控制和回放？](../questions/Q-2453.md) · [在线阅读](https://mianstack.com/question/q-2453)
 - [Q-2505 Agent 如何同时控制成本和延迟？](../questions/Q-2505.md) · [在线阅读](https://mianstack.com/question/q-2505)
@@ -1702,6 +1709,10 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-2273 AGENTS.md 中应包含哪些开发规范和约束？](../questions/Q-2273.md) · [在线阅读](https://mianstack.com/question/q-2273)
 - [Q-2291 Vibe Coding 是什么，实际使用有哪些优缺点？](../questions/Q-2291.md) · [在线阅读](https://mianstack.com/question/q-2291) · **已有答案**
 - [Q-2310 OpenSpec 的基本机制是什么？](../questions/Q-2310.md) · [在线阅读](https://mianstack.com/question/q-2310)
+- [Q-23165 使用 Superpowers 的体验如何，有哪些同类替代方案？](../questions/Q-23165.md) · [在线阅读](https://mianstack.com/question/q-23165)
+- [Q-23299 使用大模型编写 Triton 算子时，怎样提供 Prompt 并避免生成错误？](../questions/Q-23299.md) · [在线阅读](https://mianstack.com/question/q-23299)
+- [Q-23300 一次 AI 编程任务需要多久交付、多少次修改与多少 Token？](../questions/Q-23300.md) · [在线阅读](https://mianstack.com/question/q-23300)
+- [Q-23381 你如何为 Codex 开通付费使用或充值？](../questions/Q-23381.md) · [在线阅读](https://mianstack.com/question/q-23381)
 - [Q-2346 面向不同使用人群，研发提效平台如何设计？](../questions/Q-2346.md) · [在线阅读](https://mianstack.com/question/q-2346)
 - [Q-2352 AI 提效具体提升哪些人的效率？](../questions/Q-2352.md) · [在线阅读](https://mianstack.com/question/q-2352) · **已有答案**
 - [Q-2374 是否付费使用 Codex 或 Claude Code？](../questions/Q-2374.md) · [在线阅读](https://mianstack.com/question/q-2374)

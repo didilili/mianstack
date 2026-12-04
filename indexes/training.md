@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 1,146 道题，分为 9 个专题。
+共 1,155 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -889,6 +889,15 @@
 - [Q-19147 算子 Auto-tuning 如何自动搜索和选择优化实现？](../questions/Q-19147.md) · [在线阅读](https://mianstack.com/question/q-19147)
 - [Q-19172 算子融合有哪些常见模式与适用场景？](../questions/Q-19172.md) · [在线阅读](https://mianstack.com/question/q-19172)
 - [Q-19512 项目微调训练实际占用多少显存，怎样测量并说明配置？](../questions/Q-19512.md) · [在线阅读](https://mianstack.com/question/q-19512)
+- [Q-23291 GPU 算子并发执行应采用静态执行图调度，还是运行时调度？](../questions/Q-23291.md) · [在线阅读](https://mianstack.com/question/q-23291)
+- [Q-23292 多个 GPU 算子并发时，怎样分配资源并控制争抢造成的性能损失？](../questions/Q-23292.md) · [在线阅读](https://mianstack.com/question/q-23292)
+- [Q-23293 多个算子都能并发时，怎样选择适合重叠执行的算子组合？](../questions/Q-23293.md) · [在线阅读](https://mianstack.com/question/q-23293)
+- [Q-23294 算子并发时怎样调整寄存器占用，手写 Kernel 与调用库对控制能力有什么影响？](../questions/Q-23294.md) · [在线阅读](https://mianstack.com/question/q-23294)
+- [Q-23295 实际使用过的两款 AI 加速卡有哪些差异，怎样比较？](../questions/Q-23295.md) · [在线阅读](https://mianstack.com/question/q-23295)
+- [Q-23296 国产 AI 加速卡是否支持卡间高速互联，项目中怎样使用卡间通信？](../questions/Q-23296.md) · [在线阅读](https://mianstack.com/question/q-23296)
+- [Q-23297 CPU 到 AI 加速卡的数据传输带宽如何确定和测量？](../questions/Q-23297.md) · [在线阅读](https://mianstack.com/question/q-23297)
+- [Q-23298 cudaMallocHost 与 C 的 malloc 有什么区别，后续拷贝到设备时性能为何不同？](../questions/Q-23298.md) · [在线阅读](https://mianstack.com/question/q-23298)
+- [Q-23304 实际使用的 AI 加速卡是哪一型号，算力和带宽规格如何？](../questions/Q-23304.md) · [在线阅读](https://mianstack.com/question/q-23304)
 - [Q-2491 4B 模型推理时的显存占用是多少，如何估算？](../questions/Q-2491.md) · [在线阅读](https://mianstack.com/question/q-2491)
 - [Q-2678 如何估算并优化 7B 模型 GRPO 训练的显存开销？](../questions/Q-2678.md) · [在线阅读](https://mianstack.com/question/q-2678)
 - [Q-2837 显存受限时如何选择模型训练方案？](../questions/Q-2837.md) · [在线阅读](https://mianstack.com/question/q-2837)
