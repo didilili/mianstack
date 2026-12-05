@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 1,566 道题，分为 8 个专题。
+共 1,574 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -168,6 +168,8 @@
 - [Q-18851 VAE 与大语言模型的建模目标和生成方式有什么区别？](../questions/Q-18851.md) · [在线阅读](https://mianstack.com/question/q-18851)
 - [Q-22423 Qwen3 的 Embedding、Reranker 与传统 BERT 类模型相比，训练和推理机制有什么差异？](../questions/Q-22423.md) · [在线阅读](https://mianstack.com/question/q-22423)
 - [Q-22808 Qwen 系列模型的架构与注意力方案如何演进？](../questions/Q-22808.md) · [在线阅读](https://mianstack.com/question/q-22808)
+- [Q-24441 你了解哪些典型的 CNN 架构，它们各有什么特点？](../questions/Q-24441.md) · [在线阅读](https://mianstack.com/question/q-24441)
+- [Q-24442 经典卷积网络的参数量怎样按层计算？](../questions/Q-24442.md) · [在线阅读](https://mianstack.com/question/q-24442)
 - [Q-2677 大模型推理中各层 Tensor 的维度如何变化？](../questions/Q-2677.md) · [在线阅读](https://mianstack.com/question/q-2677)
 - [Q-2707 DeepSeek-R1 的主要技术贡献是什么？](../questions/Q-2707.md) · [在线阅读](https://mianstack.com/question/q-2707)
 - [Q-2835 Dense 模型与 MoE 模型有什么区别？](../questions/Q-2835.md) · [在线阅读](https://mianstack.com/question/q-2835)
@@ -661,6 +663,10 @@
 - [Q-22003 在面试对话中，如何结合语言与人脸表情设计情绪识别方案？](../questions/Q-22003.md) · [在线阅读](https://mianstack.com/question/q-22003)
 - [Q-22809 视频模型的架构怎样设计？](../questions/Q-22809.md) · [在线阅读](https://mianstack.com/question/q-22809)
 - [Q-2356 如何实现关键帧场景检测？](../questions/Q-2356.md) · [在线阅读](https://mianstack.com/question/q-2356)
+- [Q-24444 自动驾驶感知里有哪些目标检测任务，你了解哪些典型方案？](../questions/Q-24444.md) · [在线阅读](https://mianstack.com/question/q-24444)
+- [Q-24473 扩散模型是什么，训练加噪和逐步去噪有什么关系？](../questions/Q-24473.md) · [在线阅读](https://mianstack.com/question/q-24473)
+- [Q-24506 AI 出图怎样保持角色与视觉风格的一致性？](../questions/Q-24506.md) · [在线阅读](https://mianstack.com/question/q-24506)
+- [Q-24627 你熟悉哪些 AI 内容工具，怎样评价它们的差异？](../questions/Q-24627.md) · [在线阅读](https://mianstack.com/question/q-24627)
 - [Q-2793 是否阅读过 Qwen2.5-VL 技术报告，理解哪些内容？](../questions/Q-2793.md) · [在线阅读](https://mianstack.com/question/q-2793)
 - [Q-2894 如何将深度相机二维图像转换成三维坐标？](../questions/Q-2894.md) · [在线阅读](https://mianstack.com/question/q-2894)
 - [Q-2962 项目中的 Cross-Attention 和动态门控如何实现多模态融合？](../questions/Q-2962.md) · [在线阅读](https://mianstack.com/question/q-2962)
@@ -1575,6 +1581,8 @@
 - [Q-2154 大模型本身是否具备记忆能力？](../questions/Q-2154.md) · [在线阅读](https://mianstack.com/question/q-2154)
 - [Q-22811 如何看待 AI 探索数学难题的能力及其边界？](../questions/Q-22811.md) · [在线阅读](https://mianstack.com/question/q-22811)
 - [Q-2375 最喜欢使用哪个大模型？](../questions/Q-2375.md) · [在线阅读](https://mianstack.com/question/q-2375)
+- [Q-24505 你试用过哪些 AI 模型，怎样比较优缺点和选用理由？](../questions/Q-24505.md) · [在线阅读](https://mianstack.com/question/q-24505)
+- [Q-24523 AI 客服项目选择了哪个大模型，为什么？](../questions/Q-24523.md) · [在线阅读](https://mianstack.com/question/q-24523)
 - [Q-2696 项目为什么选择当前基座模型或架构？](../questions/Q-2696.md) · [在线阅读](https://mianstack.com/question/q-2696) · **已有答案**
 - [Q-2791 混合推理如何实现，增强推理时如何避免遗忘通用能力？](../questions/Q-2791.md) · [在线阅读](https://mianstack.com/question/q-2791)
 - [Q-2909 如何提高模型挖掘关联关系并正确回答的能力？](../questions/Q-2909.md) · [在线阅读](https://mianstack.com/question/q-2909)

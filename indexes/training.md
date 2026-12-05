@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 1,155 道题，分为 9 个专题。
+共 1,157 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -898,6 +898,7 @@
 - [Q-23297 CPU 到 AI 加速卡的数据传输带宽如何确定和测量？](../questions/Q-23297.md) · [在线阅读](https://mianstack.com/question/q-23297)
 - [Q-23298 cudaMallocHost 与 C 的 malloc 有什么区别，后续拷贝到设备时性能为何不同？](../questions/Q-23298.md) · [在线阅读](https://mianstack.com/question/q-23298)
 - [Q-23304 实际使用的 AI 加速卡是哪一型号，算力和带宽规格如何？](../questions/Q-23304.md) · [在线阅读](https://mianstack.com/question/q-23304)
+- [Q-23575 怎样按算力、功耗和部署场景选择 NVIDIA Jetson 开发板？](../questions/Q-23575.md) · [在线阅读](https://mianstack.com/question/q-23575)
 - [Q-2491 4B 模型推理时的显存占用是多少，如何估算？](../questions/Q-2491.md) · [在线阅读](https://mianstack.com/question/q-2491)
 - [Q-2678 如何估算并优化 7B 模型 GRPO 训练的显存开销？](../questions/Q-2678.md) · [在线阅读](https://mianstack.com/question/q-2678)
 - [Q-2837 显存受限时如何选择模型训练方案？](../questions/Q-2837.md) · [在线阅读](https://mianstack.com/question/q-2837)
@@ -1074,6 +1075,7 @@
 - [Q-20556 项目采用哪些损失函数和优化方式，对应公式怎样表达？](../questions/Q-20556.md) · [在线阅读](https://mianstack.com/question/q-20556)
 - [Q-22424 基座模型在评测集上全部得零分时，后续训练流程应如何规划？](../questions/Q-22424.md) · [在线阅读](https://mianstack.com/question/q-22424)
 - [Q-22810 主流大模型强化学习框架在底层实现上有哪些差异？](../questions/Q-22810.md) · [在线阅读](https://mianstack.com/question/q-22810)
+- [Q-24451 你做过哪些模型微调或强化学习项目，负责哪一部分？](../questions/Q-24451.md) · [在线阅读](https://mianstack.com/question/q-24451)
 - [Q-2683 微调时如何判断并缓解过拟合？](../questions/Q-2683.md) · [在线阅读](https://mianstack.com/question/q-2683)
 - [Q-2684 SFT 常用的损失函数是什么，如何选择和计算？](../questions/Q-2684.md) · [在线阅读](https://mianstack.com/question/q-2684)
 - [Q-2705 训练时如何选择关键超参数并判断其影响？](../questions/Q-2705.md) · [在线阅读](https://mianstack.com/question/q-2705)

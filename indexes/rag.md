@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 765 道题，分为 13 个专题。
+共 766 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -606,6 +606,7 @@
 - [Q-22593 RAG 检索链路优化后，实际召回率能稳定达到多少？](../questions/Q-22593.md) · [在线阅读](https://mianstack.com/question/q-22593)
 - [Q-2270 如何提高知识库检索召回的准确性与上下文匹配能力？](../questions/Q-2270.md) · [在线阅读](https://mianstack.com/question/q-2270) · **已有答案**
 - [Q-2315 RAG 如何控制召回噪声？](../questions/Q-2315.md) · [在线阅读](https://mianstack.com/question/q-2315)
+- [Q-24116 怎样判定 RAG 调优真的提升了效果？](../questions/Q-24116.md) · [在线阅读](https://mianstack.com/question/q-24116)
 - [Q-2892 如何构建 Golden Dataset 并评估忠实度，如何处理评分不稳定？](../questions/Q-2892.md) · [在线阅读](https://mianstack.com/question/q-2892)
 - [Q-2919 RAG 如何开展对比与消融实验？](../questions/Q-2919.md) · [在线阅读](https://mianstack.com/question/q-2919)
 - [Q-2967 私有知识库无相关内容但模型回答正确时，如何评价和处理？](../questions/Q-2967.md) · [在线阅读](https://mianstack.com/question/q-2967)
