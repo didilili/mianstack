@@ -137,7 +137,7 @@
       "originalTitle": "2.Triton-Inference-Server自定义推理后端实现python-backend",
       "sourceUrl": "https://github.com/WeThinkIn/AIGC-Interview-Book/blob/275fdf1eeb65e3b233081d3b8e74ff5d8eeb2e03/%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E5%9F%BA%E7%A1%80/%E6%8E%A8%E7%90%86%E6%A1%86%E6%9E%B6%E7%9F%A5%E8%AF%86%E7%82%B9.md#L1374",
       "reviewStatus": "confirmed",
-      "reviewNote": "此处 Triton 指 NVIDIA Triton Inference Server 的 Python Backend；它与用于编写 GPU 算子的 Triton 语言属于不同层次。"
+      "reviewNoteDetails": "此处 Triton 指 NVIDIA Triton Inference Server 的 Python Backend；它与用于编写 GPU 算子的 Triton 语言属于不同层次。"
     }
   ]
 }

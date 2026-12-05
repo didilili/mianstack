@@ -16,140 +16,140 @@
       "originalTitle": "什么是 ReAct？它的思考-行动-观察循环和工具调用流程是怎样的？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L15",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：淘天、腾讯、字节、百度。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：淘天、腾讯、字节、百度。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-001"
     },
     {
       "originalTitle": "RAG 中长文档切片的粒度和分块策略如何设计与优化？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L16",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手、字节、淘天。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手、字节、淘天。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-002"
     },
     {
       "originalTitle": "RAG 系统评测的维度和常用指标如何设计？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L17",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手、米可。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手、米可。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-003"
     },
     {
       "originalTitle": "RAG 系统中的文档分块策略如何设计？chunk 大小、父子分块和不同文档格式要怎么取舍？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L18",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：Moka、阿里、百度。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：Moka、阿里、百度。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-004"
     },
     {
       "originalTitle": "多 Agent 协作有哪些常见模式、适用场景和主要挑战？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L19",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：字节、阿里云、阿里、蚂蚁、小红书、淘天。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：字节、阿里云、阿里、蚂蚁、小红书、淘天。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-005"
     },
     {
       "originalTitle": "Agent 的上下文管理和记忆机制通常如何设计，如何避免上下文过长或信息污染？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L20",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手、百度、字节、阿里云、蚂蚁。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手、百度、字节、阿里云、蚂蚁。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-006"
     },
     {
       "originalTitle": "在开发工作中如何使用 AI 工具辅助编程和提效？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L21",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：小红书、蚂蚁、影石。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：小红书、蚂蚁、影石。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-007"
     },
     {
       "originalTitle": "大模型长上下文场景下，如何进行上下文压缩与优化？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L22",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手、淘天、拼多多、腾讯。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手、淘天、拼多多、腾讯。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-008"
     },
     {
       "originalTitle": "在 LLM 或 RAG 应用中，如何减少和规避幻觉问题？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L23",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：阿里云、京东、蚂蚁。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：阿里云、京东、蚂蚁。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-009"
     },
     {
       "originalTitle": "在 RAG 中，既然向量检索已经计算了相似度，为什么还需要引入交叉编码器进行重排？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L24",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-010"
     },
     {
       "originalTitle": "如何评估 Rerank 的有效性，常用哪些指标？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L25",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-011"
     },
     {
       "originalTitle": "GRPO 和 PPO 的核心区别是什么？在信用分配、优势估计和方差控制上分别有什么差异？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L26",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：作业帮、腾讯、三七互娱。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：作业帮、腾讯、三七互娱。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-012"
     },
     {
       "originalTitle": "工具调用的安全控制与敏感接口限制如何实现？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L27",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-013"
     },
     {
       "originalTitle": "ReAct 与 Plan-and-Execute 有什么区别，分别适用于什么场景，为什么在项目中会选择 ReAct？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L28",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：淘天、腾讯。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：淘天、腾讯。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-014"
     },
     {
       "originalTitle": "如何自建一个 Agent 系统，并将其做到生产级落地？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L29",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：万类智生、蚂蚁、字节、腾讯。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：万类智生、蚂蚁、字节、腾讯。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-015"
     },
     {
       "originalTitle": "向量数据库检索到的历史信息即使语义相关但时间过久，还能直接使用吗？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L30",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-016"
     },
     {
       "originalTitle": "单 Agent 和多 Agent 分别适用于哪些场景，如何判断是否需要多 Agent？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L31",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：字节、淘天、阿里云。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：字节、淘天、阿里云。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-017"
     },
     {
       "originalTitle": "Rerank 的 Top-k 数量通常如何确定？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L32",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-018"
     },
     {
       "originalTitle": "工具调用超时或返回空值时，如何设计 Prompt 让 Agent 进行用户反馈？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L33",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-019"
     },
     {
       "originalTitle": "MCP 和 Skills 有什么区别？它们分别解决什么问题？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L34",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：作业帮、腾讯。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：作业帮、腾讯。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-020"
     },
     {
@@ -162,7 +162,7 @@
       "originalTitle": "你做过的 AI 项目中最困难的技术挑战是什么，你是如何解决的？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L36",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：阿里云。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：阿里云。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-022"
     },
     {
@@ -187,7 +187,7 @@
       "originalTitle": "在项目中是如何进行 LLM 模型选择的？是支持多模型切换、统一使用某家模型，还是自研模型？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L40",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：Shopee、腾讯、Moka。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：Shopee、腾讯、Moka。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-026"
     },
     {
@@ -206,7 +206,7 @@
       "originalTitle": "如何评估 Agent 的执行效果和项目效果？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L43",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：数坤科技。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：数坤科技。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-029"
     },
     {
@@ -219,42 +219,42 @@
       "originalTitle": "在多轮工具调用中，如何判断下一步是继续调用工具还是直接结束流程？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L45",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：淘天。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：淘天。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-031"
     },
     {
       "originalTitle": "Agent 项目通常如何进行测试与评估？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L46",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：字节。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：字节。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-032"
     },
     {
       "originalTitle": "为什么 Agent 需要 Memory 系统来维持任务连贯性？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L47",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：淘天。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：淘天。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-033"
     },
     {
       "originalTitle": "长上下文场景下如何做摘要压缩，既控制上下文长度又尽量避免关键信息丢失和语义扭曲？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L48",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：淘天。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：淘天。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-034"
     },
     {
       "originalTitle": "在 RAG 场景中，什么时候适合使用静态知识库，什么时候适合使用动态网页检索？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L49",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：蚂蚁。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：蚂蚁。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-035"
     },
     {
       "originalTitle": "RAG 中长文本应该如何切分，如何选择合适的切分策略？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L50",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：海天同创、淘天。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：海天同创、淘天。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-036"
     },
     {
@@ -273,7 +273,7 @@
       "originalTitle": "为什么要使用 RAG（检索增强生成）技术？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L53",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：字节、淘天。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：字节、淘天。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-039"
     },
     {
@@ -292,14 +292,14 @@
       "originalTitle": "Rerank 之后的 TopK 截断如何实现，截断值怎么确定？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L56",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：快手。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：快手。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-042"
     },
     {
       "originalTitle": "什么是 Memory？短期记忆在对话轮次增加时如何持续处理上下文爆炸和重复压缩？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L57",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：阿里、Moka。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：阿里、Moka。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-043"
     },
     {
@@ -324,7 +324,7 @@
       "originalTitle": "请介绍 MCP（Model Context Protocol）的作用、原理，以及你是否有过相关实践？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L61",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：腾讯、蚂蚁、字节。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：腾讯、蚂蚁、字节。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-047"
     },
     {
@@ -337,7 +337,7 @@
       "originalTitle": "Agent 长期记忆的 FIFO 淘汰策略有哪些问题，如何优化？",
       "sourceUrl": "https://github.com/nageoffer/ai-handbook/blob/03ad9c7d90b68e0b744b8f4c108f9c8747407aba/docs/interview/top50.md#L63",
       "reviewStatus": "confirmed",
-      "reviewNote": "原文“高频公司”：腾讯。",
+      "reviewNoteDetails": "上游题集标注的“高频公司”：腾讯。",
       "id": "COL-NAGEOFFER-AGENT-TOP50-049"
     },
     {

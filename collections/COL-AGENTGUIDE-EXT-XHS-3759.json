@@ -235,7 +235,8 @@
       "originalTitle": "【双塔模型】双塔模型相关：1. 讲一下DAT双塔？2. YouTubeDNN和DSSM的区别是什么？3. 双塔召回优缺点，为什么 serving 不放交叉特征？4. 介绍一下双塔的特征工程连续型特征的处理方式，在你的项目里分桶在。 「拼多多、腾讯」",
       "sourceUrl": "https://github.com/adongwanai/AgentGuide/blob/663d91056d20823e2a2084b8e6a88c7706e8aa85/docs/04-interview/19-xiaohongshu-ai-algorithm-interview-bank.md#L3815",
       "reviewStatus": "confirmed",
-      "reviewNote": "“在你的项目里分桶在”疑似截断。"
+      "reviewNote": "题干疑似截断。",
+      "reviewNoteDetails": "原问法在“在你的项目里分桶在”处疑似截断。"
     },
     {
       "id": "COL-AGENTGUIDE-EXT-XHS-3759-037",

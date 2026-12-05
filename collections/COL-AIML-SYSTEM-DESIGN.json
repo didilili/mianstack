@@ -249,14 +249,16 @@
       "originalTitle": "what if we only have a query and personal (item, provider) history?",
       "sourceUrl": "https://github.com/alirezadir/AIMLInterviews/blob/9ee330857b953e6e95376a901f8b12cd89bd2234/src/MLSD/mlsd-game-recom.md#L312",
       "reviewStatus": "confirmed",
-      "reviewNote": "此追问位于游戏推荐的 Other Extensions；personal (item, provider) history 的字段语义未展开，后文 query-aware attention 的说明在 computes 处截断。"
+      "reviewNote": "此追问位于游戏推荐的 Other Extensions。",
+      "reviewNoteDetails": "personal (item, provider) history 的字段语义未展开，后文 query-aware attention 的说明在 computes 处截断。"
     },
     {
       "id": "COL-AIML-SYSTEM-DESIGN-040",
       "originalTitle": "what if we only have a query and personal (item, provider) history?",
       "sourceUrl": "https://github.com/alirezadir/AIMLInterviews/blob/9ee330857b953e6e95376a901f8b12cd89bd2234/src/MLSD/mlsd-video-recom.md#L278",
       "reviewStatus": "confirmed",
-      "reviewNote": "此追问位于视频推荐的 Other Extensions；personal (item, provider) history 的字段语义未展开，后文说明不完整。"
+      "reviewNote": "此追问位于视频推荐的 Other Extensions。",
+      "reviewNoteDetails": "personal (item, provider) history 的字段语义未展开，后文说明不完整。"
     }
   ]
 }

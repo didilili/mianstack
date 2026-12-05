@@ -270,14 +270,15 @@
       "originalTitle": "The task at hand is to assign a label of 1 to words in a sentence that correspond with a LOCATION, and a label of 0 to everything else. \n\nIn this simplified example, we only ever see spans of length 1.",
       "sourceUrl": "https://github.com/alirezadir/AIMLInterviews/blob/9ee330857b953e6e95376a901f8b12cd89bd2234/src/MLC/notebooks/ww_classifier.ipynb",
       "reviewStatus": "confirmed",
-      "reviewNote": "来源定位：markdown cell 3。此条为 CS224N 课程背景的单词跨度 LOCATION 二分类练习。"
+      "reviewNote": "此条为 CS224N 课程背景的单词跨度 LOCATION 二分类练习。",
+      "reviewNoteDetails": "来源定位：markdown cell 3。"
     },
     {
       "id": "COL-AIML-CODING-043",
       "originalTitle": "# Implement LoRA on a Linear Layer\n\n**Difficulty**: 🟡 Medium\n\n\n---\n\n### Problem Statement\n\nLow-Rank Adaptation (LoRA) is one of the most important parameter-efficient fine-tuning techniques in modern deep learning. Instead of fine-tuning all parameters of a pretrained model, LoRA freezes the original weights and injects small, trainable low-rank matrices into each layer. This dramatically reduces the number of trainable parameters while maintaining model quality.\n\nThe key idea: instead of learning a full weight update ΔW (d_in × d_out), LoRA decomposes it into two low-rank matrices: ΔW = B × A, where A is (d_in, r) and B is (r, d_out), with rank r << min(d_in, d_out).\n\nThe forward pass becomes: output = Wx + (α/r) × x @ A @ B\n\nYour task is to implement LoRA from scratch, apply it to an existing model, and merge the adapted weights back.\n\n---\n\n### Requirements\n\n1. **LoRALinear** — A module that wraps an existing `nn.Linear`, adds low-rank matrices A and B, and freezes the original weights.\n2. **apply_lora** — A function that injects LoRA into specified layers of an existing model.\n3. **merge_lora** — A function that merges LoRA weights back into the original linear layer (W_new = W + (α/r) × BᵀAᵀ transposed appropriately).\n4. **Parameter Efficiency** — Show that trainable parameters are much fewer than total parameters.\n5. **Training** — Train a simple model with LoRA on synthetic data.\n\n---\n\n### Constraints\n\n- A should be initialized with Kaiming uniform; B should be initialized to zeros (so ΔW starts at zero).\n- Original weights must be frozen (requires_grad=False).\n- Merged model must produce identical outputs to the LoRA model.\n- Do **not** use any existing LoRA libraries (peft, loralib, etc.).\n\n---",
       "sourceUrl": "https://github.com/alirezadir/AIMLInterviews/blob/9ee330857b953e6e95376a901f8b12cd89bd2234/v3/alignment-training/lora/lora.ipynb",
       "reviewStatus": "confirmed",
-      "reviewNote": "来源定位：markdown cell 2。该 Notebook 标注来自 TorchLeet 的派生练习。"
+      "reviewNoteDetails": "来源定位：markdown cell 2。该 Notebook 标注来自 TorchLeet 的派生练习。"
     }
   ]
 }

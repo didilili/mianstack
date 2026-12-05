@@ -30,7 +30,8 @@ const item = {
   originalTitle: "工具调用如何执行？",
   sourceUrl: "https://example.com/questions#1",
   reviewStatus: "confirmed",
-  reviewNote: "原题未注明工具类型。"
+  reviewNote: "原题未注明工具类型。",
+  reviewNoteDetails: "公开附注可按需查看。"
 };
 const collection = {
   id: "COL-DEMO",

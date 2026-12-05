@@ -798,6 +798,11 @@
         "reviewNote": {
           "type": "string",
           "title": "题目补充说明"
+        },
+        "reviewNoteDetails": {
+          "$ref": "#/$defs/nonEmptyString",
+          "title": "可按需查看的题目附注",
+          "description": "题意之外的纯文字补充，例如来源定位或整理说明。理解题目所需的信息放在 reviewNote。"
         }
       }
     },
