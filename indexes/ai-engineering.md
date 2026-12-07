@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 2,125 道题，分为 10 个专题。
+共 2,128 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -592,8 +592,11 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-24180 怎样验证 AI 应用能正确识别用户意图并输出业务期望的结果？](../questions/Q-24180.md) · [在线阅读](https://mianstack.com/question/q-24180)
 - [Q-24400 客户如何验证 AI 与 RPA 产品处理数据的可靠性？](../questions/Q-24400.md) · [在线阅读](https://mianstack.com/question/q-24400)
 - [Q-2457 QA Agent 如何验证最终效果？](../questions/Q-2457.md) · [在线阅读](https://mianstack.com/question/q-2457)
+- [Q-25013 招聘助手抓取的岗位信息，怎样衡量正确率？](../questions/Q-25013.md) · [在线阅读](https://mianstack.com/question/q-25013)
 - [Q-2511 AB 系统如何设计？](../questions/Q-2511.md) · [在线阅读](https://mianstack.com/question/q-2511)
 - [Q-2512 如何保证数据可信度？](../questions/Q-2512.md) · [在线阅读](https://mianstack.com/question/q-2512)
+- [Q-25131 Agent 前置分析遗漏评分项时，Validator 能否发现，怎样保障检查完整性？](../questions/Q-25131.md) · [在线阅读](https://mianstack.com/question/q-25131)
+- [Q-25141 评测指标的相对提升百分比与提高若干百分点有什么区别，怎样计算？](../questions/Q-25141.md) · [在线阅读](https://mianstack.com/question/q-25141)
 - [Q-2523 如何降低大规模离线 Skill 评测成本？](../questions/Q-2523.md) · [在线阅读](https://mianstack.com/question/q-2523)
 - [Q-2596 如何把已有 AI 工具与目标业务结合？](../questions/Q-2596.md) · [在线阅读](https://mianstack.com/question/q-2596)
 - [Q-2597 怎样复用现有自动化框架并避免每次全量读取浪费 Token？](../questions/Q-2597.md) · [在线阅读](https://mianstack.com/question/q-2597)

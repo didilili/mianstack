@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 766 道题，分为 13 个专题。
+共 768 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -270,6 +270,8 @@
 - [Q-18709 预先计算并存储 Embedding 与查询时计算有何区别，对性能和检索质量有什么影响？](../questions/Q-18709.md) · [在线阅读](https://mianstack.com/question/q-18709)
 - [Q-18714 项目中怎样降低向量化耗时，如何验证优化收益？](../questions/Q-18714.md) · [在线阅读](https://mianstack.com/question/q-18714)
 - [Q-2498 RAG Embedding 模型不准确时如何优化？](../questions/Q-2498.md) · [在线阅读](https://mianstack.com/question/q-2498)
+- [Q-25061 Qwen3-Embedding-8B 采用什么架构，怎样生成文本向量？](../questions/Q-25061.md) · [在线阅读](https://mianstack.com/question/q-25061)
+- [Q-25062 如何验证 Qwen3-Embedding-8B 的代码理解能力？](../questions/Q-25062.md) · [在线阅读](https://mianstack.com/question/q-25062)
 - [Q-2918 文档向量化的具体流程是什么？](../questions/Q-2918.md) · [在线阅读](https://mianstack.com/question/q-2918)
 - [Q-3231 向量查询如何判断命中，返回的命中数值代表什么？](../questions/Q-3231.md) · [在线阅读](https://mianstack.com/question/q-3231)
 - [Q-3266 向量距离计算与 Embedding 模型分别负责什么？](../questions/Q-3266.md) · [在线阅读](https://mianstack.com/question/q-3266)

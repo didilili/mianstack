@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 1,157 道题，分为 9 个专题。
+共 1,162 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -231,6 +231,7 @@
 - [Q-22100 Mid-training 的目标、训练流程和验收方式是什么？](../questions/Q-22100.md) · [在线阅读](https://mianstack.com/question/q-22100)
 - [Q-2323 Agent 如何通过 SFT 训练？](../questions/Q-2323.md) · [在线阅读](https://mianstack.com/question/q-2323)
 - [Q-2324 工具调用本身与基于结果继续生成，哪部分更依赖 SFT？](../questions/Q-2324.md) · [在线阅读](https://mianstack.com/question/q-2324)
+- [Q-25067 MoE 在 SFT 与强化学习阶段，Router 是否参与训练，怎样取舍？](../questions/Q-25067.md) · [在线阅读](https://mianstack.com/question/q-25067)
 - [Q-2640 除了幻觉，大模型还存在哪些问题？](../questions/Q-2640.md) · [在线阅读](https://mianstack.com/question/q-2640)
 - [Q-2682 SFT 中如何平衡简单任务和复杂任务的训练权重？](../questions/Q-2682.md) · [在线阅读](https://mianstack.com/question/q-2682)
 - [Q-2685 开启或关闭 Thinking 对 SFT 训练有什么影响？](../questions/Q-2685.md) · [在线阅读](https://mianstack.com/question/q-2685)
@@ -726,6 +727,10 @@
 - [Q-21432 OPSD 为什么可能产生幻觉，怎样定位原因？](../questions/Q-21432.md) · [在线阅读](https://mianstack.com/question/q-21432)
 - [Q-22425 教师用完整上下文采样、学生用压缩上下文做 SFT，会有哪些风险，如何修复？](../questions/Q-22425.md) · [在线阅读](https://mianstack.com/question/q-22425)
 - [Q-22426 用强闭源模型蒸馏小模型时，如何保证轨迹可学习，怎样理解 OPSD？](../questions/Q-22426.md) · [在线阅读](https://mianstack.com/question/q-22426)
+- [Q-25063 MOPD 与常规 OPD 有哪些区别，训练难点是什么？](../questions/Q-25063.md) · [在线阅读](https://mianstack.com/question/q-25063)
+- [Q-25064 多教师蒸馏中，多任务训练不均衡应如何处理？](../questions/Q-25064.md) · [在线阅读](https://mianstack.com/question/q-25064)
+- [Q-25065 对十项任务进行蒸馏时，如何选择单个教师或多个教师？](../questions/Q-25065.md) · [在线阅读](https://mianstack.com/question/q-25065)
+- [Q-25066 直接调用闭源 API 进行模型蒸馏有哪些限制，如何判断是否适用？](../questions/Q-25066.md) · [在线阅读](https://mianstack.com/question/q-25066)
 - [Q-2970 蒸馏时如何避免学生学到教师错误的推理链？](../questions/Q-2970.md) · [在线阅读](https://mianstack.com/question/q-2970)
 - [Q-3270 什么是知识蒸馏？](../questions/Q-3270.md) · [在线阅读](https://mianstack.com/question/q-3270)
 - [Q-4166 模型蒸馏数据如何构造和清洗？](../questions/Q-4166.md) · [在线阅读](https://mianstack.com/question/q-4166)

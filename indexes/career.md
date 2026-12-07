@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 1,772 道题，分为 9 个专题。
+共 1,773 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -920,6 +920,7 @@
 - [Q-24656 团队反馈过你的哪些沟通问题，你做了什么调整？](../questions/Q-24656.md) · [在线阅读](https://mianstack.com/question/q-24656)
 - [Q-2482 平时如何沟通需求，遇到困难怎样解决？](../questions/Q-2482.md) · [在线阅读](https://mianstack.com/question/q-2482)
 - [Q-24902 产线物料不足、即将停产时，怎样向上级电话汇报？](../questions/Q-24902.md) · [在线阅读](https://mianstack.com/question/q-24902)
+- [Q-25014 讲一次你起初不认可、后来改变看法的经历。](../questions/Q-25014.md) · [在线阅读](https://mianstack.com/question/q-25014)
 - [Q-2587 团队的规模和组织形式是什么？](../questions/Q-2587.md) · [在线阅读](https://mianstack.com/question/q-2587)
 - [Q-2825 真实企业与学校工作室的开发流程有什么差异？](../questions/Q-2825.md) · [在线阅读](https://mianstack.com/question/q-2825)
 - [Q-2946 如何争取资源并推动有风险的新 AI 方案？](../questions/Q-2946.md) · [在线阅读](https://mianstack.com/question/q-2946)

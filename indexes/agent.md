@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 1,751 道题，分为 12 个专题。
+共 1,753 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -973,6 +973,7 @@
 - [Q-2224 你对 DSH 有哪些了解？](../questions/Q-2224.md) · [在线阅读](https://mianstack.com/question/q-2224)
 - [Q-2292 你对 multica 有哪些了解？](../questions/Q-2292.md) · [在线阅读](https://mianstack.com/question/q-2292)
 - [Q-2355 项目的工具调用如何设计？](../questions/Q-2355.md) · [在线阅读](https://mianstack.com/question/q-2355) · **已有答案**
+- [Q-25011 工作流需要串联多个 MCP 工具时，怎样减少模型调用次数？](../questions/Q-25011.md) · [在线阅读](https://mianstack.com/question/q-25011)
 - [Q-2595 是否参与搭建过大模型或 Agent 工具？](../questions/Q-2595.md) · [在线阅读](https://mianstack.com/question/q-2595)
 - [Q-2659 如何理解 Agent 中的 Tool？](../questions/Q-2659.md) · [在线阅读](https://mianstack.com/question/q-2659)
 - [Q-2672 Agent 在什么时机检索和选择已注册工具？](../questions/Q-2672.md) · [在线阅读](https://mianstack.com/question/q-2672)
@@ -1334,6 +1335,7 @@
 - [Q-24474 Lovart 属于 Agent 还是固定工作流？你会用什么标准判断？](../questions/Q-24474.md) · [在线阅读](https://mianstack.com/question/q-24474)
 - [Q-24906 Agent 任务执行时长的上限应固定设置，还是动态维护？](../questions/Q-24906.md) · [在线阅读](https://mianstack.com/question/q-24906)
 - [Q-2492 Agent 如何判断何时重试、何时降级？](../questions/Q-2492.md) · [在线阅读](https://mianstack.com/question/q-2492) · **已有答案**
+- [Q-25122 Agent 工作流各节点调用模型前，需要做哪些准备与专门配置？](../questions/Q-25122.md) · [在线阅读](https://mianstack.com/question/q-25122)
 - [Q-2520 项目历史记录如何实现？](../questions/Q-2520.md) · [在线阅读](https://mianstack.com/question/q-2520)
 - [Q-2537 Agent 的基本工作流程是什么？](../questions/Q-2537.md) · [在线阅读](https://mianstack.com/question/q-2537) · **已有答案**
 - [Q-2714 Agent 的数据存储层应如何选型？](../questions/Q-2714.md) · [在线阅读](https://mianstack.com/question/q-2714)
