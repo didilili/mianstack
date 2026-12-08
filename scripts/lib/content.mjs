@@ -143,7 +143,10 @@ export function resolveGeneratedPath(root, relativePath) {
   return target;
 }
 
-export function loadContent(inputRoot, { additionalInterviewDirectories = [] } = {}) {
+export function loadContent(
+  inputRoot,
+  { additionalInterviewDirectories = [], allowLegacyAdditionalInterviewFilenames = true } = {}
+) {
   const root = path.resolve(inputRoot);
   const errors = [];
   const add = (message) => errors.push(message);
@@ -208,9 +211,25 @@ export function loadContent(inputRoot, { additionalInterviewDirectories = [] } =
         if (schemaName === "interview" && path.isAbsolute(directory))
           interviewSourcePaths.set(record, relativePath);
         if (!isRecord(parsed.data)) return record;
-        const expectedId = path.basename(filename, ".md");
-        if (parsed.data.id !== expectedId)
-          add(`${relativePath}: filename must match id ${parsed.data.id}`);
+        const { id, publishedAt } = parsed.data;
+        const idFilename = `${id}.md`;
+        const publicationYear = /^(\d{4})-/.exec(publishedAt)?.[1];
+        const publicationFilename =
+          schemaName === "interview" && publicationYear && typeof id === "string"
+            ? id.replace(/^(MJ-(?:NC|XHS)-)\d{4}/, (_, prefix) => prefix + publicationYear) + ".md"
+            : idFilename;
+        // 允许尚未迁移的旧版 Web 使用更新后的公共内容仓库。
+        const legacyFilename =
+          schemaName === "interview" &&
+          directory !== "interviews" &&
+          allowLegacyAdditionalInterviewFilenames &&
+          filename === idFilename;
+        if (filename !== publicationFilename && !legacyFilename)
+          add(
+            publicationFilename === idFilename
+              ? `${relativePath}: filename must match id ${id}`
+              : `${relativePath}: filename must be ${publicationFilename} based on publishedAt`
+          );
         if (schemaName === "interview")
           for (const key of interviewSummaryFields)
             if (key in parsed.data)
@@ -229,7 +248,9 @@ export function loadContent(inputRoot, { additionalInterviewDirectories = [] } =
   );
   const interviews = interviewEntries
     .flatMap(({ directory, files }) => readMarkdown(directory, files, "interview"))
-    .sort((first, second) => first.filename.localeCompare(second.filename))
+    .sort((first, second) =>
+      String(first.id ?? first.filename).localeCompare(String(second.id ?? second.filename))
+    )
     .map((interview) => {
       if (!Array.isArray(interview.contexts) || !interview.contexts.every(isRecord))
         return interview;
@@ -300,7 +321,14 @@ export function loadContent(inputRoot, { additionalInterviewDirectories = [] } =
   }
 
   const interviewSerials = new Map();
+  const interviewFilenames = new Map();
   for (const interview of interviews) {
+    const filenameOwner = interviewFilenames.get(interview.filename);
+    if (filenameOwner && filenameOwner.id !== interview.id)
+      add(
+        `duplicate interview filename ${interview.filename}: ${filenameOwner.id} and ${interview.id}${interviewSourceSuffix(filenameOwner, interview)}`
+      );
+    interviewFilenames.set(interview.filename, interview);
     const serialMatch = interview.id?.match(/^MJ-(?:NC|XHS)-(\d{4})-(\d{4,})$/);
     if (!serialMatch) continue;
     const [, year, serial] = serialMatch;

@@ -271,6 +271,32 @@ test("merges additional interview directories with identical normalization and f
   );
 });
 
+test("uses the publication year in interview filenames and keeps lookup by archive ID", () => {
+  const root = createFixture();
+  const directory = temporaryDirectory("mianstack-extra-interviews-");
+  const id = "MJ-NC-2026-0002";
+  const publishedAt = "2025-11-28 09:30";
+  const legacyPath = path.join(directory, `${id}.md`);
+  const filename = "MJ-NC-2025-0002.md";
+  const options = { additionalInterviewDirectories: [directory] };
+  fs.writeFileSync(legacyPath, markdown(interview({ id, publishedAt }), currentInterviewBody));
+
+  assert.equal(loadContent(root, options).interviewById.get(id).publishedAt, publishedAt);
+  const strictOptions = { ...options, allowLegacyAdditionalInterviewFilenames: false };
+  assert.throws(() => loadContent(root, strictOptions), /MJ-NC-2025-0002\.md/);
+
+  fs.renameSync(legacyPath, path.join(directory, filename));
+  const combined = loadContent(root, strictOptions);
+  assert.equal(combined.interviewById.get(id).filename, filename);
+  assert.deepEqual(
+    combined.interviews.map((record) => record.id),
+    [interview().id, id]
+  );
+
+  fs.renameSync(path.join(directory, filename), path.join(root, "interviews", filename));
+  assert.equal(loadContent(root).interviewById.get(id).filename, filename);
+});
+
 test("rejects duplicate interview IDs across public and additional directories", () => {
   const root = createFixture();
   const directory = temporaryDirectory("mianstack-extra-interviews-");
