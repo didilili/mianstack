@@ -16,7 +16,7 @@
 <a id="current-content"></a>
 ## 当前内容
 
-- 22,845 道整理后的面试题
+- 44,713 道整理后的面试题
 - 47 篇真实面经
 - 356 份公开题集
 - 18 位公开题集发布者
@@ -37,15 +37,15 @@
 
 | 方向 | 题目数 | 专题数 | 入口 |
 | --- | ---: | ---: | --- |
-| 模型基础与推理 | 1855 | 8 | [查看题目](indexes/llm.md) |
-| RAG 与知识系统 | 901 | 13 | [查看题目](indexes/rag.md) |
-| Agent 原理与系统 | 1983 | 12 | [查看题目](indexes/agent.md) |
-| AI 应用工程与治理 | 3249 | 10 | [查看题目](indexes/ai-engineering.md) |
-| 模型训练与对齐 | 1324 | 9 | [查看题目](indexes/training.md) |
-| 软件工程基础 | 8993 | 20 | [查看题目](indexes/software.md) |
-| 算法与编程题 | 1145 | 9 | [查看题目](indexes/coding.md) |
-| 项目与综合面试 | 3159 | 9 | [查看题目](indexes/career.md) |
-| 硬件与电路基础 | 236 | 2 | [查看题目](indexes/hardware.md) |
+| 模型基础与推理 | 2923 | 8 | [查看题目](indexes/llm.md) |
+| RAG 与知识系统 | 1409 | 13 | [查看题目](indexes/rag.md) |
+| Agent 原理与系统 | 2839 | 12 | [查看题目](indexes/agent.md) |
+| AI 应用工程与治理 | 5369 | 10 | [查看题目](indexes/ai-engineering.md) |
+| 模型训练与对齐 | 2014 | 9 | [查看题目](indexes/training.md) |
+| 软件工程基础 | 18036 | 20 | [查看题目](indexes/software.md) |
+| 算法与编程题 | 2293 | 9 | [查看题目](indexes/coding.md) |
+| 项目与综合面试 | 9058 | 9 | [查看题目](indexes/career.md) |
+| 硬件与电路基础 | 772 | 2 | [查看题目](indexes/hardware.md) |
 
 <a id="source-indexes"></a>
 ## 按来源浏览
