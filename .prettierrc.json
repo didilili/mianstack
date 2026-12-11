@@ -2,5 +2,11 @@
   "printWidth": 100,
   "proseWrap": "preserve",
   "trailingComma": "none",
-  "endOfLine": "lf"
+  "endOfLine": "lf",
+  "overrides": [
+    {
+      "files": "questions/Q-29846.md",
+      "options": { "embeddedLanguageFormatting": "off" }
+    }
+  ]
 }
