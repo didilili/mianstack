@@ -19,7 +19,7 @@
 ## 模型基础与推理
 
 - [Q-3683 大语言模型与传统 NLP 模型有什么区别？](../questions/Q-3683.md) · [在线阅读](https://mianstack.com/question/q-3683)
-- [Q-3685 Tokenizer 的原理是什么，如何影响大模型训练与推理？](../questions/Q-3685.md) · [在线阅读](https://mianstack.com/question/q-3685)
+- [Q-3685 Tokenizer 的原理是什么，如何影响大模型训练与推理？](../questions/Q-3685.md) · [在线阅读](https://mianstack.com/question/q-3685) · **已有答案**
 - [Q-4241 Transformer 从接收用户输入到生成输出会经历哪些主要步骤？](../questions/Q-4241.md) · [在线阅读](https://mianstack.com/question/q-4241)
 
 <a id="category-2"></a>
@@ -44,7 +44,7 @@
 - [Q-0145 同一用户与多个 AI 角色的记忆如何维护和隔离？](../questions/Q-0145.md) · [在线阅读](https://mianstack.com/question/q-0145)
 - [Q-3921 Agent 相比普通大模型聊天增加了哪些执行步骤和能力？](../questions/Q-3921.md) · [在线阅读](https://mianstack.com/question/q-3921)
 - [Q-3930 选择开源框架构建 Agent Runtime 时应考虑哪些维度？](../questions/Q-3930.md) · [在线阅读](https://mianstack.com/question/q-3930)
-- [Q-3939 AI 项目使用了哪些模型能力，分别实现什么功能？](../questions/Q-3939.md) · [在线阅读](https://mianstack.com/question/q-3939)
+- [Q-3939 AI 项目使用了哪些模型能力，分别实现什么功能？](../questions/Q-3939.md) · [在线阅读](https://mianstack.com/question/q-3939) · **已有答案**
 - [Q-3946 如何判断一个系统只是调用 LLM 功能，还是构成了 Agent？](../questions/Q-3946.md) · [在线阅读](https://mianstack.com/question/q-3946)
 - [Q-3972 AI Agent 有哪些常用设计模式，分别适合解决什么问题？](../questions/Q-3972.md) · [在线阅读](https://mianstack.com/question/q-3972) · **已有答案**
 - [Q-4030 如何从零设计面向云产品的智能客服系统？](../questions/Q-4030.md) · [在线阅读](https://mianstack.com/question/q-4030)
@@ -72,15 +72,15 @@
 <a id="category-5"></a>
 ## 软件工程基础
 
-- [Q-3928 MySQL 索引为什么能提升查询效率，有无索引的时间复杂度如何比较？](../questions/Q-3928.md) · [在线阅读](https://mianstack.com/question/q-3928)
+- [Q-3928 MySQL 索引为什么能提升查询效率，有无索引的时间复杂度如何比较？](../questions/Q-3928.md) · [在线阅读](https://mianstack.com/question/q-3928) · **已有答案**
 - [Q-3934 Redis 是什么，核心特点与适用场景有哪些？](../questions/Q-3934.md) · [在线阅读](https://mianstack.com/question/q-3934)
 - [Q-3935 Java 中 sleep 和 wait 有什么区别？](../questions/Q-3935.md) · [在线阅读](https://mianstack.com/question/q-3935)
 - [Q-3953 如何避免 script 阻塞 HTML 解析，async 和 defer 有什么区别？](../questions/Q-3953.md) · [在线阅读](https://mianstack.com/question/q-3953)
 - [Q-3956 HTTP/2 和 HTTP/3 的主要特性与区别是什么？](../questions/Q-3956.md) · [在线阅读](https://mianstack.com/question/q-3956)
-- [Q-3959 TCP 拥塞控制如何工作，发生丢包或拥塞时窗口怎样变化？](../questions/Q-3959.md) · [在线阅读](https://mianstack.com/question/q-3959)
+- [Q-3959 TCP 拥塞控制如何工作，发生丢包或拥塞时窗口怎样变化？](../questions/Q-3959.md) · [在线阅读](https://mianstack.com/question/q-3959) · **已有答案**
 - [Q-3969 联合索引在 B+ 树中如何组织键值顺序，为什么支持最左匹配？](../questions/Q-3969.md) · [在线阅读](https://mianstack.com/question/q-3969)
-- [Q-3982 Spring 如何处理循环依赖，哪些循环依赖无法解决？](../questions/Q-3982.md) · [在线阅读](https://mianstack.com/question/q-3982)
-- [Q-3983 JWT 登录认证的完整流程是什么？](../questions/Q-3983.md) · [在线阅读](https://mianstack.com/question/q-3983)
+- [Q-3982 Spring 如何处理循环依赖，哪些循环依赖无法解决？](../questions/Q-3982.md) · [在线阅读](https://mianstack.com/question/q-3982) · **已有答案**
+- [Q-3983 JWT 登录认证的完整流程是什么？](../questions/Q-3983.md) · [在线阅读](https://mianstack.com/question/q-3983) · **已有答案**
 
 <a id="category-6"></a>
 ## 项目与综合面试

@@ -111,9 +111,9 @@
 - [Q-25508 你有构建数据集的经验吗？](../questions/Q-25508.md) · [在线阅读](https://mianstack.com/question/q-25508)
 - [Q-25509 如何判断一个数据集的质量？](../questions/Q-25509.md) · [在线阅读](https://mianstack.com/question/q-25509)
 - [Q-26456 项目微调使用了多少数据，如何处理这些数据？](../questions/Q-26456.md) · [在线阅读](https://mianstack.com/question/q-26456)
-- [Q-2681 训练数据的配比应如何确定？](../questions/Q-2681.md) · [在线阅读](https://mianstack.com/question/q-2681)
+- [Q-2681 训练数据的配比应如何确定？](../questions/Q-2681.md) · [在线阅读](https://mianstack.com/question/q-2681) · **已有答案**
 - [Q-2687 RL 训练数据如何构建，能否直接复用 SFT 数据？](../questions/Q-2687.md) · [在线阅读](https://mianstack.com/question/q-2687)
-- [Q-2698 项目训练集有多少数据，数据规模如何确定？](../questions/Q-2698.md) · [在线阅读](https://mianstack.com/question/q-2698)
+- [Q-2698 项目训练集有多少数据，数据规模如何确定？](../questions/Q-2698.md) · [在线阅读](https://mianstack.com/question/q-2698) · **已有答案**
 - [Q-27351 项目中的训练数据是什么格式？](../questions/Q-27351.md) · [在线阅读](https://mianstack.com/question/q-27351)
 - [Q-27352 怎样检查用于训练的数据质量？](../questions/Q-27352.md) · [在线阅读](https://mianstack.com/question/q-27352)
 - [Q-28227 怎样评价 SFT 训练数据的质量？](../questions/Q-28227.md) · [在线阅读](https://mianstack.com/question/q-28227)
@@ -346,7 +346,7 @@
 - [Q-10972 大模型训练退火阶段如何调整数据配比？](../questions/Q-10972.md) · [在线阅读](https://mianstack.com/question/q-10972)
 - [Q-10973 多轮对话 SFT 的 Loss Mask 漏设会造成什么问题？](../questions/Q-10973.md) · [在线阅读](https://mianstack.com/question/q-10973)
 - [Q-11840 预训练与 SFT 的数据和损失计算有什么区别？](../questions/Q-11840.md) · [在线阅读](https://mianstack.com/question/q-11840)
-- [Q-11937 大语言模型的预训练流程是怎样的？](../questions/Q-11937.md) · [在线阅读](https://mianstack.com/question/q-11937)
+- [Q-11937 大语言模型的预训练流程是怎样的？](../questions/Q-11937.md) · [在线阅读](https://mianstack.com/question/q-11937) · **已有答案**
 - [Q-1244 训练一个模型需要哪些步骤和关注点？](../questions/Q-1244.md) · [在线阅读](https://mianstack.com/question/q-1244)
 - [Q-12573 知识内化机制的设计目标是什么，如何证明它在 Token 节省之外的业务与能力收益？](../questions/Q-12573.md) · [在线阅读](https://mianstack.com/question/q-12573)
 - [Q-12574 知识内化与 Agent 迭代流程相比常规强化学习或模型对齐，新增价值是什么？](../questions/Q-12574.md) · [在线阅读](https://mianstack.com/question/q-12574)
@@ -440,7 +440,7 @@
 - [Q-41135 请介绍大模型微调的基本过程。](../questions/Q-41135.md) · [在线阅读](https://mianstack.com/question/q-41135)
 - [Q-41146 3D Gaussian Splatting 常用哪些训练损失？](../questions/Q-41146.md) · [在线阅读](https://mianstack.com/question/q-41146)
 - [Q-41490 这个项目为什么进行了 SFT？](../questions/Q-41490.md) · [在线阅读](https://mianstack.com/question/q-41490)
-- [Q-41504 预训练与 SFT 的目标和损失计算有何区别？](../questions/Q-41504.md) · [在线阅读](https://mianstack.com/question/q-41504)
+- [Q-41504 预训练与 SFT 的目标和损失计算有何区别？](../questions/Q-41504.md) · [在线阅读](https://mianstack.com/question/q-41504) · **已有答案**
 - [Q-41527 预训练与 SFT 的优化目标有哪些不同？](../questions/Q-41527.md) · [在线阅读](https://mianstack.com/question/q-41527)
 - [Q-41528 SFT 中不同长度的回答如何计算损失？](../questions/Q-41528.md) · [在线阅读](https://mianstack.com/question/q-41528)
 - [Q-41529 SFT 如何屏蔽提示词的损失，和预训练样本相比有哪些变化？](../questions/Q-41529.md) · [在线阅读](https://mianstack.com/question/q-41529)
@@ -731,7 +731,7 @@
 - [Q-42727 项目为什么使用 DPO，偏好数据来自哪里？](../questions/Q-42727.md) · [在线阅读](https://mianstack.com/question/q-42727)
 - [Q-42728 为 DPO 构建数据时，为什么选拒绝采样，而不是从商业 API 蒸馏正负样本？](../questions/Q-42728.md) · [在线阅读](https://mianstack.com/question/q-42728)
 - [Q-4511 RLHF 相比 SFT 解决哪些对齐问题，为什么仅靠 SFT 往往不够？](../questions/Q-4511.md) · [在线阅读](https://mianstack.com/question/q-4511)
-- [Q-4512 经典 RLHF 的三个阶段分别是什么，各阶段的输入、输出和目标是什么？](../questions/Q-4512.md) · [在线阅读](https://mianstack.com/question/q-4512)
+- [Q-4512 经典 RLHF 的三个阶段分别是什么，各阶段的输入、输出和目标是什么？](../questions/Q-4512.md) · [在线阅读](https://mianstack.com/question/q-4512) · **已有答案**
 - [Q-4516 RLHF 离线奖励很高，但上线回答模式化、奉承且信息不足，应如何排查？](../questions/Q-4516.md) · [在线阅读](https://mianstack.com/question/q-4516)
 - [Q-4518 什么是 RLAIF，使用 AI 反馈进行对齐有哪些潜力和风险？](../questions/Q-4518.md) · [在线阅读](https://mianstack.com/question/q-4518)
 - [Q-46137 项目使用的 SFT 和 RL 数据量分别是多少？](../questions/Q-46137.md) · [在线阅读](https://mianstack.com/question/q-46137)
@@ -772,7 +772,7 @@
 - [Q-6348 KTO 如何利用非成对的好坏反馈进行模型对齐？](../questions/Q-6348.md) · [在线阅读](https://mianstack.com/question/q-6348)
 - [Q-6349 SimPO 的无参考模型偏好目标如何工作？](../questions/Q-6349.md) · [在线阅读](https://mianstack.com/question/q-6349)
 - [Q-6350 在线 DPO 与离线 DPO 的数据流程、收益和代价有什么区别？](../questions/Q-6350.md) · [在线阅读](https://mianstack.com/question/q-6350)
-- [Q-8817 DPO 偏好数据对从哪里来，如何构造与验证？](../questions/Q-8817.md) · [在线阅读](https://mianstack.com/question/q-8817)
+- [Q-8817 DPO 偏好数据对从哪里来，如何构造与验证？](../questions/Q-8817.md) · [在线阅读](https://mianstack.com/question/q-8817) · **已有答案**
 
 <a id="topic-5"></a>
 ## 强化学习与奖励
@@ -780,7 +780,7 @@
 - [Q-0086 如何判断强化学习带来的实际收益？](../questions/Q-0086.md) · [在线阅读](https://mianstack.com/question/q-0086) · **已有答案**
 - [Q-0103 强化学习包含哪些主要组件？](../questions/Q-0103.md) · [在线阅读](https://mianstack.com/question/q-0103) · **已有答案**
 - [Q-0104 GRPO 算法如何工作？](../questions/Q-0104.md) · [在线阅读](https://mianstack.com/question/q-0104) · **已有答案**
-- [Q-0105 On-policy 和 Off-policy 有什么区别？](../questions/Q-0105.md) · [在线阅读](https://mianstack.com/question/q-0105)
+- [Q-0105 On-policy 和 Off-policy 有什么区别？](../questions/Q-0105.md) · [在线阅读](https://mianstack.com/question/q-0105) · **已有答案**
 - [Q-0169 RLHF/PPO 中 Actor、Critic、Reward Model 和 Reference Model 的职责是什么，为什么需要 KL 约束？](../questions/Q-0169.md) · [在线阅读](https://mianstack.com/question/q-0169) · **已有答案**
 - [Q-0212 为什么先做 Step-level SFT 再做 GRPO 可能更稳定？](../questions/Q-0212.md) · [在线阅读](https://mianstack.com/question/q-0212)
 - [Q-0213 GRPO 组内奖励相同或方差接近零时，会有什么问题，如何处理？](../questions/Q-0213.md) · [在线阅读](https://mianstack.com/question/q-0213) · **已有答案**
@@ -791,7 +791,7 @@
 - [Q-0514 PPO 算法原理是什么？](../questions/Q-0514.md) · [在线阅读](https://mianstack.com/question/q-0514) · **已有答案**
 - [Q-0515 DPO 与 PPO 有什么区别？](../questions/Q-0515.md) · [在线阅读](https://mianstack.com/question/q-0515) · **已有答案**
 - [Q-0524 GRPO 如何实现，奖励函数尤其长轨迹奖励如何设计？](../questions/Q-0524.md) · [在线阅读](https://mianstack.com/question/q-0524) · **已有答案**
-- [Q-0607 GRPO 和 DAPO 有什么区别？](../questions/Q-0607.md) · [在线阅读](https://mianstack.com/question/q-0607)
+- [Q-0607 GRPO 和 DAPO 有什么区别？](../questions/Q-0607.md) · [在线阅读](https://mianstack.com/question/q-0607) · **已有答案**
 - [Q-0609 Reward Model 常用什么结构，与 Value Model 有什么区别？](../questions/Q-0609.md) · [在线阅读](https://mianstack.com/question/q-0609)
 - [Q-0615 什么情况下使用 PPO，什么情况下使用 GRPO？](../questions/Q-0615.md) · [在线阅读](https://mianstack.com/question/q-0615) · **已有答案**
 - [Q-0634 了解哪些强化学习优化算法？](../questions/Q-0634.md) · [在线阅读](https://mianstack.com/question/q-0634) · **已有答案**
@@ -974,7 +974,7 @@
 - [Q-32911 DAPO 有哪些改进，它们分别解决什么问题？](../questions/Q-32911.md) · [在线阅读](https://mianstack.com/question/q-32911)
 - [Q-3297 简单介绍后训练和强化学习。](../questions/Q-3297.md) · [在线阅读](https://mianstack.com/question/q-3297)
 - [Q-33045 PPO 的原理是什么，怎样用广义优势估计计算优势？](../questions/Q-33045.md) · [在线阅读](https://mianstack.com/question/q-33045)
-- [Q-33136 你如何设计 GRPO 的奖励函数，最终结果怎样？](../questions/Q-33136.md) · [在线阅读](https://mianstack.com/question/q-33136)
+- [Q-33136 你如何设计 GRPO 的奖励函数，最终结果怎样？](../questions/Q-33136.md) · [在线阅读](https://mianstack.com/question/q-33136) · **已有答案**
 - [Q-33445 目前常见的强化学习算法有哪些？](../questions/Q-33445.md) · [在线阅读](https://mianstack.com/question/q-33445)
 - [Q-33449 怎样证明冷启动 SFT 后进行强化学习比直接做强化学习效果更好？](../questions/Q-33449.md) · [在线阅读](https://mianstack.com/question/q-33449)
 - [Q-33450 为什么项目没有采用 DPO 或 PPO？](../questions/Q-33450.md) · [在线阅读](https://mianstack.com/question/q-33450)
@@ -1257,7 +1257,7 @@
 - [Q-16894 怎样判断 SFT 效果已经达标，训练 Loss 的变化说明什么？](../questions/Q-16894.md) · [在线阅读](https://mianstack.com/question/q-16894)
 - [Q-18764 项目搭建离线仿真环境有什么目的和价值？](../questions/Q-18764.md) · [在线阅读](https://mianstack.com/question/q-18764)
 - [Q-25518 项目为什么选 Qwen 做裁判，如何验证裁判模型选型？](../questions/Q-25518.md) · [在线阅读](https://mianstack.com/question/q-25518)
-- [Q-2699 如何评估微调或训练后模型的效果？](../questions/Q-2699.md) · [在线阅读](https://mianstack.com/question/q-2699)
+- [Q-2699 如何评估微调或训练后模型的效果？](../questions/Q-2699.md) · [在线阅读](https://mianstack.com/question/q-2699) · **已有答案**
 - [Q-27353 微调前后模型有哪些能力变化，怎样验证？](../questions/Q-27353.md) · [在线阅读](https://mianstack.com/question/q-27353)
 - [Q-2796 论文方法能否泛化到垂直领域？](../questions/Q-2796.md) · [在线阅读](https://mianstack.com/question/q-2796)
 - [Q-28347 候选输出排序怎样选择规则、模型或奖励模型？](../questions/Q-28347.md) · [在线阅读](https://mianstack.com/question/q-28347)
@@ -1272,7 +1272,7 @@
 - [Q-49120 有限元仿真中怎样评价网格质量？](../questions/Q-49120.md) · [在线阅读](https://mianstack.com/question/q-49120)
 - [Q-50696 主车变道时，目标车道后车在仿真中怎样减速让行或加速不让？](../questions/Q-50696.md) · [在线阅读](https://mianstack.com/question/q-50696)
 - [Q-52253 项目里基于专家经验构建的推理过程监督数据指什么？](../questions/Q-52253.md) · [在线阅读](https://mianstack.com/question/q-52253)
-- [Q-5883 如何通过消融与敏感度实验评估网络层或模块的实际贡献？](../questions/Q-5883.md) · [在线阅读](https://mianstack.com/question/q-5883)
+- [Q-5883 如何通过消融与敏感度实验评估网络层或模块的实际贡献？](../questions/Q-5883.md) · [在线阅读](https://mianstack.com/question/q-5883) · **已有答案**
 - [Q-5982 OCR 如何分别评估文字定位、转录与端到端识别质量？](../questions/Q-5982.md) · [在线阅读](https://mianstack.com/question/q-5982)
 - [Q-5987 人脸模型与生成身份保持如何评估，身份相似度阈值怎样校准？](../questions/Q-5987.md) · [在线阅读](https://mianstack.com/question/q-5987)
 - [Q-6019 增量目标检测如何设计分阶段评估并量化遗忘？](../questions/Q-6019.md) · [在线阅读](https://mianstack.com/question/q-6019)
@@ -1310,7 +1310,7 @@
 - [Q-25066 直接调用闭源 API 进行模型蒸馏有哪些限制，如何判断是否适用？](../questions/Q-25066.md) · [在线阅读](https://mianstack.com/question/q-25066)
 - [Q-28021 模型蒸馏在大模型应用落地中有哪些作用和常见做法？](../questions/Q-28021.md) · [在线阅读](https://mianstack.com/question/q-28021)
 - [Q-2970 蒸馏时如何避免学生学到教师错误的推理链？](../questions/Q-2970.md) · [在线阅读](https://mianstack.com/question/q-2970)
-- [Q-3270 什么是知识蒸馏？](../questions/Q-3270.md) · [在线阅读](https://mianstack.com/question/q-3270)
+- [Q-3270 什么是知识蒸馏？](../questions/Q-3270.md) · [在线阅读](https://mianstack.com/question/q-3270) · **已有答案**
 - [Q-33602 你在多模态项目里怎样选教师模型和学生模型，具体如何实施蒸馏？](../questions/Q-33602.md) · [在线阅读](https://mianstack.com/question/q-33602)
 - [Q-37713 知识蒸馏的基本原理是什么？](../questions/Q-37713.md) · [在线阅读](https://mianstack.com/question/q-37713)
 - [Q-39239 OPD 的损失由哪些部分构成，为什么这样设计？](../questions/Q-39239.md) · [在线阅读](https://mianstack.com/question/q-39239)
@@ -1344,15 +1344,15 @@
 - [Q-0033 DCU 如何把数据传入寄存器，并在芯片上共享？](../questions/Q-0033.md) · [在线阅读](https://mianstack.com/question/q-0033)
 - [Q-0034 大矩阵 GEMM 在 DCU 上如何切分与实现？](../questions/Q-0034.md) · [在线阅读](https://mianstack.com/question/q-0034)
 - [Q-0035 大模型计算中的流水线并行和张量并行如何工作？](../questions/Q-0035.md) · [在线阅读](https://mianstack.com/question/q-0035)
-- [Q-0170 ZeRO-1、ZeRO-2 和 ZeRO-3 有何区别？](../questions/Q-0170.md) · [在线阅读](https://mianstack.com/question/q-0170)
+- [Q-0170 ZeRO-1、ZeRO-2 和 ZeRO-3 有何区别？](../questions/Q-0170.md) · [在线阅读](https://mianstack.com/question/q-0170) · **已有答案**
 - [Q-0526 轨迹模型训练使用多少计算资源？](../questions/Q-0526.md) · [在线阅读](https://mianstack.com/question/q-0526)
-- [Q-0629 模型训练的显存由哪些部分占用？](../questions/Q-0629.md) · [在线阅读](https://mianstack.com/question/q-0629)
+- [Q-0629 模型训练的显存由哪些部分占用？](../questions/Q-0629.md) · [在线阅读](https://mianstack.com/question/q-0629) · **已有答案**
 - [Q-0904 是否做过分布式训练，常见的模型并行方式有哪些？](../questions/Q-0904.md) · [在线阅读](https://mianstack.com/question/q-0904)
 - [Q-10273 SIMD 与 SIMT 的执行模型有什么区别，是否可以组合使用？](../questions/Q-10273.md) · [在线阅读](https://mianstack.com/question/q-10273)
 - [Q-10274 SIMT 线程组因依赖阻塞后切换到就绪线程组，调度开销主要来自哪里？](../questions/Q-10274.md) · [在线阅读](https://mianstack.com/question/q-10274)
 - [Q-10381 CUDA 中为什么常为一个 Block 配置 128 或 256 个线程，应如何选择线程数？](../questions/Q-10381.md) · [在线阅读](https://mianstack.com/question/q-10381)
 - [Q-10530 MoE 有哪些负载均衡方法，分别解决什么问题？](../questions/Q-10530.md) · [在线阅读](https://mianstack.com/question/q-10530)
-- [Q-10563 线性层、Attention 和 FFN 如何实施张量并行，列并行与行并行怎样组合？](../questions/Q-10563.md) · [在线阅读](https://mianstack.com/question/q-10563)
+- [Q-10563 线性层、Attention 和 FFN 如何实施张量并行，列并行与行并行怎样组合？](../questions/Q-10563.md) · [在线阅读](https://mianstack.com/question/q-10563) · **已有答案**
 - [Q-10567 推理服务中的数据并行与训练阶段的数据并行有什么区别？](../questions/Q-10567.md) · [在线阅读](https://mianstack.com/question/q-10567)
 - [Q-10568 流水线并行中的 Micro-Batch 是什么？](../questions/Q-10568.md) · [在线阅读](https://mianstack.com/question/q-10568)
 - [Q-10569 你是否动手实现过流水线并行？](../questions/Q-10569.md) · [在线阅读](https://mianstack.com/question/q-10569)
@@ -1469,7 +1469,7 @@
 - [Q-18315 部署超大模型需要多机多卡时，除了单卡规格，还需关注哪些互联指标？](../questions/Q-18315.md) · [在线阅读](https://mianstack.com/question/q-18315)
 - [Q-18316 CPU 与 GPU 之间的通信何时会成为瓶颈，如何分析？](../questions/Q-18316.md) · [在线阅读](https://mianstack.com/question/q-18316)
 - [Q-1850 是否遇到 memory、data 或 CPU/GPU bound，发生在训练还是推理？](../questions/Q-1850.md) · [在线阅读](https://mianstack.com/question/q-1850)
-- [Q-1853 模型训练或推理显存不足时有哪些优化方法？](../questions/Q-1853.md) · [在线阅读](https://mianstack.com/question/q-1853)
+- [Q-1853 模型训练或推理显存不足时有哪些优化方法？](../questions/Q-1853.md) · [在线阅读](https://mianstack.com/question/q-1853) · **已有答案**
 - [Q-1854 ZeRO-3 的原理是什么？](../questions/Q-1854.md) · [在线阅读](https://mianstack.com/question/q-1854)
 - [Q-1855 已经使用 ZeRO-3 后，还可以采用哪些显存优化方法？](../questions/Q-1855.md) · [在线阅读](https://mianstack.com/question/q-1855)
 - [Q-18697 Megatron 的张量、流水线和序列并行怎样配置？](../questions/Q-18697.md) · [在线阅读](https://mianstack.com/question/q-18697)
@@ -1603,7 +1603,7 @@
 - [Q-46767 除了 DeepSpeed，你了解哪些分布式训练方案？](../questions/Q-46767.md) · [在线阅读](https://mianstack.com/question/q-46767)
 - [Q-4682 如何估算 7B 模型训练显存，并量化 ZeRO 各阶段的节省？](../questions/Q-4682.md) · [在线阅读](https://mianstack.com/question/q-4682)
 - [Q-4683 分布式训练中，FSDP 与 DeepSpeed ZeRO 应如何选择？](../questions/Q-4683.md) · [在线阅读](https://mianstack.com/question/q-4683)
-- [Q-4686 FP16、BF16 与 FP32 有什么区别，训练时如何选择？](../questions/Q-4686.md) · [在线阅读](https://mianstack.com/question/q-4686)
+- [Q-4686 FP16、BF16 与 FP32 有什么区别，训练时如何选择？](../questions/Q-4686.md) · [在线阅读](https://mianstack.com/question/q-4686) · **已有答案**
 - [Q-4705 混合精度训练如何工作，为什么能改善训练资源效率？](../questions/Q-4705.md) · [在线阅读](https://mianstack.com/question/q-4705)
 - [Q-47659 你会怎样优化小程序页面的渲染性能？](../questions/Q-47659.md) · [在线阅读](https://mianstack.com/question/q-47659)
 - [Q-47782 只加载权重做推理且不保存梯度时，怎样估算参数的显存开销？](../questions/Q-47782.md) · [在线阅读](https://mianstack.com/question/q-47782)
@@ -1651,11 +1651,11 @@
 - [Q-53600 怎样用 HIP 或 CUDA 的性能数据判断寄存器复用是否不足？](../questions/Q-53600.md) · [在线阅读](https://mianstack.com/question/q-53600)
 - [Q-54137 NTP 与 PTP（IEEE 1588）如何同步时钟，各有哪些差异？](../questions/Q-54137.md) · [在线阅读](https://mianstack.com/question/q-54137)
 - [Q-5590 Ray 如何调度任务，并处理 Worker、节点和对象故障？](../questions/Q-5590.md) · [在线阅读](https://mianstack.com/question/q-5590)
-- [Q-5599 如何用 Roofline 与性能剖析定位和优化 GPU 算子瓶颈？](../questions/Q-5599.md) · [在线阅读](https://mianstack.com/question/q-5599)
+- [Q-5599 如何用 Roofline 与性能剖析定位和优化 GPU 算子瓶颈？](../questions/Q-5599.md) · [在线阅读](https://mianstack.com/question/q-5599) · **已有答案**
 - [Q-5600 分布式训练的集合通信量如何估算，怎样实现计算通信重叠？](../questions/Q-5600.md) · [在线阅读](https://mianstack.com/question/q-5600)
 - [Q-5603 训练流水线并行的空泡如何形成，常见前后向调度如何减少它？](../questions/Q-5603.md) · [在线阅读](https://mianstack.com/question/q-5603)
 - [Q-5604 MoE 专家并行如何组织 Dispatch、专家计算与 Combine，并优化负载和通信？](../questions/Q-5604.md) · [在线阅读](https://mianstack.com/question/q-5604)
-- [Q-5605 CPU、GPU 与 NPU 的架构和训练推理适用条件有什么区别？](../questions/Q-5605.md) · [在线阅读](https://mianstack.com/question/q-5605)
+- [Q-5605 CPU、GPU 与 NPU 的架构和训练推理适用条件有什么区别？](../questions/Q-5605.md) · [在线阅读](https://mianstack.com/question/q-5605) · **已有答案**
 - [Q-5607 CUDA、Triton、CUTE 与 MLIR 位于哪些抽象层，如何选择算子开发路径？](../questions/Q-5607.md) · [在线阅读](https://mianstack.com/question/q-5607)
 - [Q-5608 训练与推理引擎的核心模块和运行时职责有什么区别？](../questions/Q-5608.md) · [在线阅读](https://mianstack.com/question/q-5608)
 - [Q-5610 GPU 异步执行中的同步错误和性能串行化应如何排查？](../questions/Q-5610.md) · [在线阅读](https://mianstack.com/question/q-5610)
@@ -1708,7 +1708,7 @@
 - [Q-6909 异构计算集群的设备 Profile 应描述哪些能力和测量信息？](../questions/Q-6909.md) · [在线阅读](https://mianstack.com/question/q-6909)
 - [Q-6910 如何围绕 AI 模型负载协同设计芯片、服务器与基础设施？](../questions/Q-6910.md) · [在线阅读](https://mianstack.com/question/q-6910)
 - [Q-7200 NVIDIA H100 与 B200 有哪些主要区别？](../questions/Q-7200.md) · [在线阅读](https://mianstack.com/question/q-7200)
-- [Q-7598 GPU 共享内存的 Bank Conflict 是什么，如何缓解？](../questions/Q-7598.md) · [在线阅读](https://mianstack.com/question/q-7598)
+- [Q-7598 GPU 共享内存的 Bank Conflict 是什么，如何缓解？](../questions/Q-7598.md) · [在线阅读](https://mianstack.com/question/q-7598) · **已有答案**
 - [Q-8093 如何管理和池化 GPU 资源，兼顾隔离与利用率？](../questions/Q-8093.md) · [在线阅读](https://mianstack.com/question/q-8093)
 - [Q-8747 CUDA 与 HIP 有什么区别，开发和迁移时如何选择？](../questions/Q-8747.md) · [在线阅读](https://mianstack.com/question/q-8747)
 - [Q-8749 Warp Divergence 是什么，如何影响 GPU 执行效率？](../questions/Q-8749.md) · [在线阅读](https://mianstack.com/question/q-8749)
@@ -1725,7 +1725,7 @@
 - [Q-0276 训练正常而离线评测骤降时，如何定位链路问题？](../questions/Q-0276.md) · [在线阅读](https://mianstack.com/question/q-0276)
 - [Q-0381 资源受限的微调中，如何判断学习率过高或过低？](../questions/Q-0381.md) · [在线阅读](https://mianstack.com/question/q-0381)
 - [Q-0509 如何处理梯度消失与梯度爆炸？](../questions/Q-0509.md) · [在线阅读](https://mianstack.com/question/q-0509) · **已有答案**
-- [Q-0626 如何理解模型训练中的过拟合和欠拟合？](../questions/Q-0626.md) · [在线阅读](https://mianstack.com/question/q-0626)
+- [Q-0626 如何理解模型训练中的过拟合和欠拟合？](../questions/Q-0626.md) · [在线阅读](https://mianstack.com/question/q-0626) · **已有答案**
 - [Q-0735 RL 训练中通常观察哪些参数和指标？](../questions/Q-0735.md) · [在线阅读](https://mianstack.com/question/q-0735)
 - [Q-10376 模型的输入 Shape 应如何定义，各维度对应什么含义？](../questions/Q-10376.md) · [在线阅读](https://mianstack.com/question/q-10376)
 - [Q-10380 MLIR 是什么，在机器学习编译中承担什么作用？](../questions/Q-10380.md) · [在线阅读](https://mianstack.com/question/q-10380)
@@ -1877,7 +1877,7 @@
 - [Q-41624 Adam 如何计算一阶、二阶矩估计，偏差修正怎样推导？](../questions/Q-41624.md) · [在线阅读](https://mianstack.com/question/q-41624)
 - [Q-4167 什么是训练推理一致性，如何发现并缩小两阶段差异？](../questions/Q-4167.md) · [在线阅读](https://mianstack.com/question/q-4167)
 - [Q-41688 torch.contiguous() 有什么用途，推理为什么关心张量连续性？](../questions/Q-41688.md) · [在线阅读](https://mianstack.com/question/q-41688)
-- [Q-4171 交叉熵与 KL 散度有什么联系和区别，分别适用于哪些任务？](../questions/Q-4171.md) · [在线阅读](https://mianstack.com/question/q-4171)
+- [Q-4171 交叉熵与 KL 散度有什么联系和区别，分别适用于哪些任务？](../questions/Q-4171.md) · [在线阅读](https://mianstack.com/question/q-4171) · **已有答案**
 - [Q-41804 TRL 和 verl 分别适用于哪些训练工作？](../questions/Q-41804.md) · [在线阅读](https://mianstack.com/question/q-41804)
 - [Q-41805 你在什么工作中使用 Transformers 和 PyTorch？](../questions/Q-41805.md) · [在线阅读](https://mianstack.com/question/q-41805)
 - [Q-41836 你在 GRPO 训练中遇到了什么问题，怎样解决？](../questions/Q-41836.md) · [在线阅读](https://mianstack.com/question/q-41836)
@@ -1926,7 +1926,7 @@
 - [Q-46389 推荐系统可以怎样使用 Transformer 建模用户行为？](../questions/Q-46389.md) · [在线阅读](https://mianstack.com/question/q-46389)
 - [Q-46533 项目的多个中间件有哪些依赖，运行或调用顺序如何组织？](../questions/Q-46533.md) · [在线阅读](https://mianstack.com/question/q-46533)
 - [Q-46604 注意力中的固定缩放和可学习缩放怎样影响训练稳定性与表达？](../questions/Q-46604.md) · [在线阅读](https://mianstack.com/question/q-46604)
-- [Q-4673 大模型训练常用哪些优化器，AdamW 与 Adam 有什么区别？](../questions/Q-4673.md) · [在线阅读](https://mianstack.com/question/q-4673)
+- [Q-4673 大模型训练常用哪些优化器，AdamW 与 Adam 有什么区别？](../questions/Q-4673.md) · [在线阅读](https://mianstack.com/question/q-4673) · **已有答案**
 - [Q-4679 GRPO 训练 MoE 模型时可能出现哪些问题，应如何定位和改进？](../questions/Q-4679.md) · [在线阅读](https://mianstack.com/question/q-4679)
 - [Q-4688 大模型训练为什么需要 Warmup，应如何设置预热步数或比例？](../questions/Q-4688.md) · [在线阅读](https://mianstack.com/question/q-4688)
 - [Q-46881 Hopper 的 Warp Specialization 如何实现，怎样划分搬运与计算？](../questions/Q-46881.md) · [在线阅读](https://mianstack.com/question/q-46881)
@@ -2075,7 +2075,7 @@
 - [Q-7435 Dropout 为什么在训练时按保留概率缩放，推理时怎样处理？](../questions/Q-7435.md) · [在线阅读](https://mianstack.com/question/q-7435)
 - [Q-7480 项目中的样本动态加权与梯度解耦缩放如何实现？](../questions/Q-7480.md) · [在线阅读](https://mianstack.com/question/q-7480)
 - [Q-7599 是否学习或使用过 Triton，能介绍相关实践吗？](../questions/Q-7599.md) · [在线阅读](https://mianstack.com/question/q-7599)
-- [Q-7712 神经网络从前向传播、反向传播到参数更新的完整训练流程是什么？](../questions/Q-7712.md) · [在线阅读](https://mianstack.com/question/q-7712)
+- [Q-7712 神经网络从前向传播、反向传播到参数更新的完整训练流程是什么？](../questions/Q-7712.md) · [在线阅读](https://mianstack.com/question/q-7712) · **已有答案**
 - [Q-8377 用 8 张 A100 对 7B 视觉语言模型进行 GRPO 训练时，如何加速训练与推理？](../questions/Q-8377.md) · [在线阅读](https://mianstack.com/question/q-8377)
 - [Q-8378 模型训练有哪些常见加速方法，如何选择？](../questions/Q-8378.md) · [在线阅读](https://mianstack.com/question/q-8378)
 - [Q-8379 verl 等大模型强化学习框架如何提高训练与采样效率？](../questions/Q-8379.md) · [在线阅读](https://mianstack.com/question/q-8379)

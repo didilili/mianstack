@@ -32,7 +32,7 @@
 - [Q-12042 Transformer 的注意力头数与显存占用有什么关系？](../questions/Q-12042.md) · [在线阅读](https://mianstack.com/question/q-12042)
 - [Q-13894 Attention 的 Q、K、V 投影权重怎样初始化，并通过训练得到？](../questions/Q-13894.md) · [在线阅读](https://mianstack.com/question/q-13894)
 - [Q-14025 降低自注意力计算复杂度有哪些常见方法？](../questions/Q-14025.md) · [在线阅读](https://mianstack.com/question/q-14025)
-- [Q-14271 MHA、MQA、GQA 与 MLA 的结构和计算方式有哪些差异？](../questions/Q-14271.md) · [在线阅读](https://mianstack.com/question/q-14271)
+- [Q-14271 MHA、MQA、GQA 与 MLA 的结构和计算方式有哪些差异？](../questions/Q-14271.md) · [在线阅读](https://mianstack.com/question/q-14271) · **已有答案**
 - [Q-14303 Self-Attention 中用 Q 替换 K，形成 QQV 是否可行，会有什么变化？](../questions/Q-14303.md) · [在线阅读](https://mianstack.com/question/q-14303)
 - [Q-15893 Transformer 相比普通 MLP 有哪些优势？](../questions/Q-15893.md) · [在线阅读](https://mianstack.com/question/q-15893)
 - [Q-15924 FlashAttention 中各矩阵的形状和计算过程如何推导？](../questions/Q-15924.md) · [在线阅读](https://mianstack.com/question/q-15924)
@@ -72,14 +72,14 @@
 - [Q-28538 Transformer 中 Softmax 在注意力计算中起什么作用？](../questions/Q-28538.md) · [在线阅读](https://mianstack.com/question/q-28538)
 - [Q-28815 Transformer 编码器与解码器的注意力计算有哪些区别？](../questions/Q-28815.md) · [在线阅读](https://mianstack.com/question/q-28815)
 - [Q-28816 Masked Attention 如何通过掩码限制可见位置？](../questions/Q-28816.md) · [在线阅读](https://mianstack.com/question/q-28816)
-- [Q-28817 Transformer 为什么需要位置编码，正弦和余弦编码如何表示位置？](../questions/Q-28817.md) · [在线阅读](https://mianstack.com/question/q-28817)
+- [Q-28817 Transformer 为什么需要位置编码，正弦和余弦编码如何表示位置？](../questions/Q-28817.md) · [在线阅读](https://mianstack.com/question/q-28817) · **已有答案**
 - [Q-28838 Transformer 架构怎样组织，自注意力在其中发挥什么作用？](../questions/Q-28838.md) · [在线阅读](https://mianstack.com/question/q-28838)
 - [Q-28962 你了解的 Transformer 架构有哪些主要组成？](../questions/Q-28962.md) · [在线阅读](https://mianstack.com/question/q-28962)
 - [Q-2898 多轮 Agent 对话中 Attention 有哪些局限？](../questions/Q-2898.md) · [在线阅读](https://mianstack.com/question/q-2898)
 - [Q-29380 项目为什么选择 Transformer，没有选择 LSTM？](../questions/Q-29380.md) · [在线阅读](https://mianstack.com/question/q-29380)
 - [Q-29382 注意力机制在你的项目中用在哪个环节？](../questions/Q-29382.md) · [在线阅读](https://mianstack.com/question/q-29382)
 - [Q-2964 Transformer Decoder 的结构和机制是什么？](../questions/Q-2964.md) · [在线阅读](https://mianstack.com/question/q-2964)
-- [Q-2965 为什么使用多头注意力而不换成单头？](../questions/Q-2965.md) · [在线阅读](https://mianstack.com/question/q-2965)
+- [Q-2965 为什么使用多头注意力而不换成单头？](../questions/Q-2965.md) · [在线阅读](https://mianstack.com/question/q-2965) · **已有答案**
 - [Q-31488 Transformer 的编码器和解码器有什么区别，文本与视觉怎样编码？](../questions/Q-31488.md) · [在线阅读](https://mianstack.com/question/q-31488)
 - [Q-31773 MHA、MQA 和 GQA 分别怎样组织查询头及键值头？](../questions/Q-31773.md) · [在线阅读](https://mianstack.com/question/q-31773)
 - [Q-31813 Cross-Attention 和 Self-Attention 的区别是什么？](../questions/Q-31813.md) · [在线阅读](https://mianstack.com/question/q-31813)
@@ -138,7 +138,7 @@
 - [Q-35803 推理过程为什么需要 KV Cache，如何估算其显存占用？](../questions/Q-35803.md) · [在线阅读](https://mianstack.com/question/q-35803)
 - [Q-3646 Attention 的 Q、K、V 如何由输入变换得到？](../questions/Q-3646.md) · [在线阅读](https://mianstack.com/question/q-3646)
 - [Q-3647 Attention 为什么除以根号 d_k，不这样缩放还有什么替代方案？](../questions/Q-3647.md) · [在线阅读](https://mianstack.com/question/q-3647)
-- [Q-3656 Self-Attention 的时间复杂度是多少，如何推导？](../questions/Q-3656.md) · [在线阅读](https://mianstack.com/question/q-3656)
+- [Q-3656 Self-Attention 的时间复杂度是多少，如何推导？](../questions/Q-3656.md) · [在线阅读](https://mianstack.com/question/q-3656) · **已有答案**
 - [Q-3657 GQA 的原理是什么，如何在效果、速度和显存之间折中？](../questions/Q-3657.md) · [在线阅读](https://mianstack.com/question/q-3657) · **已有答案**
 - [Q-36887 Transformer 和自注意力的原理是什么？](../questions/Q-36887.md) · [在线阅读](https://mianstack.com/question/q-36887)
 - [Q-3701 Transformer 编码器与解码器中的注意力机制有什么区别？](../questions/Q-3701.md) · [在线阅读](https://mianstack.com/question/q-3701)
@@ -285,7 +285,7 @@
 - [Q-6099 实现基于核特征和结合律的 Linear Attention。](../questions/Q-6099.md) · [在线阅读](https://mianstack.com/question/q-6099)
 - [Q-6227 从零实现 Transformer Encoder。](../questions/Q-6227.md) · [在线阅读](https://mianstack.com/question/q-6227)
 - [Q-6232 实现 DeepNorm 的残差缩放与归一化结构。](../questions/Q-6232.md) · [在线阅读](https://mianstack.com/question/q-6232)
-- [Q-7192 Pre-Norm 与 Post-Norm 有什么区别？](../questions/Q-7192.md) · [在线阅读](https://mianstack.com/question/q-7192)
+- [Q-7192 Pre-Norm 与 Post-Norm 有什么区别？](../questions/Q-7192.md) · [在线阅读](https://mianstack.com/question/q-7192) · **已有答案**
 - [Q-7707 Transformer 的计算与空间复杂度如何分析，有哪些优化方向？](../questions/Q-7707.md) · [在线阅读](https://mianstack.com/question/q-7707)
 - [Q-7708 DeepSeek 与 Qwen 采用哪些注意力方案，各有什么特点？](../questions/Q-7708.md) · [在线阅读](https://mianstack.com/question/q-7708)
 - [Q-7709 Transformer 的 FFN 内部结构是什么，有哪些替代设计？](../questions/Q-7709.md) · [在线阅读](https://mianstack.com/question/q-7709)
@@ -294,7 +294,7 @@
 ## 模型架构与表示
 
 - [Q-0208 Chat Template、System Prompt 和训练形成的行为先验有什么关系？](../questions/Q-0208.md) · [在线阅读](https://mianstack.com/question/q-0208)
-- [Q-0279 MoE 负载均衡损失与专家路由塌缩有什么关系，如何稳定路由？](../questions/Q-0279.md) · [在线阅读](https://mianstack.com/question/q-0279)
+- [Q-0279 MoE 负载均衡损失与专家路由塌缩有什么关系，如何稳定路由？](../questions/Q-0279.md) · [在线阅读](https://mianstack.com/question/q-0279) · **已有答案**
 - [Q-0511 熟悉哪些大模型，它们的结构有何不同？](../questions/Q-0511.md) · [在线阅读](https://mianstack.com/question/q-0511) · **已有答案**
 - [Q-0571 Qwen3 与 BGE 编码模型原理是什么，Qwen3 编码模型如何训练？](../questions/Q-0571.md) · [在线阅读](https://mianstack.com/question/q-0571) · **已有答案**
 - [Q-0601 12 层 BERT Base 的参数量如何计算？](../questions/Q-0601.md) · [在线阅读](https://mianstack.com/question/q-0601)
@@ -318,10 +318,10 @@
 - [Q-14648 Qwen3 怎样支持思考与非思考模式切换，还有哪些主要改进？](../questions/Q-14648.md) · [在线阅读](https://mianstack.com/question/q-14648)
 - [Q-14668 除了 Transformer，你还了解哪些神经网络架构？](../questions/Q-14668.md) · [在线阅读](https://mianstack.com/question/q-14668)
 - [Q-1526 大模型底层实现原理是什么？](../questions/Q-1526.md) · [在线阅读](https://mianstack.com/question/q-1526) · **已有答案**
-- [Q-15812 BatchNorm 与 LayerNorm 的原理和适用场景有什么区别？](../questions/Q-15812.md) · [在线阅读](https://mianstack.com/question/q-15812)
-- [Q-15813 深度学习中有哪些常见激活函数，各有什么特点？](../questions/Q-15813.md) · [在线阅读](https://mianstack.com/question/q-15813)
+- [Q-15812 BatchNorm 与 LayerNorm 的原理和适用场景有什么区别？](../questions/Q-15812.md) · [在线阅读](https://mianstack.com/question/q-15812) · **已有答案**
+- [Q-15813 深度学习中有哪些常见激活函数，各有什么特点？](../questions/Q-15813.md) · [在线阅读](https://mianstack.com/question/q-15813) · **已有答案**
 - [Q-15814 ReLU 的公式、用途和常见问题是什么？](../questions/Q-15814.md) · [在线阅读](https://mianstack.com/question/q-15814)
-- [Q-15909 Decoder-only 模型的架构是什么，如何完成自回归生成？](../questions/Q-15909.md) · [在线阅读](https://mianstack.com/question/q-15909)
+- [Q-15909 Decoder-only 模型的架构是什么，如何完成自回归生成？](../questions/Q-15909.md) · [在线阅读](https://mianstack.com/question/q-15909) · **已有答案**
 - [Q-15946 DeepSeek-V3 的参数量如何按模块计算？](../questions/Q-15946.md) · [在线阅读](https://mianstack.com/question/q-15946)
 - [Q-15956 DeepSeek-V3.2 有哪些主要创新？](../questions/Q-15956.md) · [在线阅读](https://mianstack.com/question/q-15956)
 - [Q-15967 Qwen3 的 MoE 结构如何组织专家与路由？](../questions/Q-15967.md) · [在线阅读](https://mianstack.com/question/q-15967)
@@ -370,7 +370,7 @@
 - [Q-2953 为什么现有大模型性能较强？](../questions/Q-2953.md) · [在线阅读](https://mianstack.com/question/q-2953)
 - [Q-29817 语言模型和大语言模型是什么，怎样理解其所用的神经网络？](../questions/Q-29817.md) · [在线阅读](https://mianstack.com/question/q-29817)
 - [Q-29818 神经网络在大语言模型中起什么作用？](../questions/Q-29818.md) · [在线阅读](https://mianstack.com/question/q-29818)
-- [Q-3013 实现 Softmax。](../questions/Q-3013.md) · [在线阅读](https://mianstack.com/question/q-3013)
+- [Q-3013 实现 Softmax。](../questions/Q-3013.md) · [在线阅读](https://mianstack.com/question/q-3013) · **已有答案**
 - [Q-30425 为什么选择 GRPO，你们对 GRPO 具体做过哪些改进？](../questions/Q-30425.md) · [在线阅读](https://mianstack.com/question/q-30425)
 - [Q-30426 MoE 架构是什么，怎样在 MoE 模型上做强化学习训练？](../questions/Q-30426.md) · [在线阅读](https://mianstack.com/question/q-30426)
 - [Q-30468 时间序列建模为何选 Transformer？与 CNN、LSTM 相比有什么优势？](../questions/Q-30468.md) · [在线阅读](https://mianstack.com/question/q-30468)
@@ -378,7 +378,7 @@
 - [Q-30571 Transformer 的编码器和解码器各怎样处理输入，两者有什么差别？](../questions/Q-30571.md) · [在线阅读](https://mianstack.com/question/q-30571)
 - [Q-31489 为什么文本生成模型常用 decoder-only 架构？](../questions/Q-31489.md) · [在线阅读](https://mianstack.com/question/q-31489)
 - [Q-3176 为什么 Q 与 K 点积可以表示关联程度？](../questions/Q-3176.md) · [在线阅读](https://mianstack.com/question/q-3176)
-- [Q-3177 RMSNorm 与 LayerNorm 有什么差异？](../questions/Q-3177.md) · [在线阅读](https://mianstack.com/question/q-3177)
+- [Q-3177 RMSNorm 与 LayerNorm 有什么差异？](../questions/Q-3177.md) · [在线阅读](https://mianstack.com/question/q-3177) · **已有答案**
 - [Q-32125 LayerNorm 与 BatchNorm 在训练中如何计算梯度，差异来自哪里？](../questions/Q-32125.md) · [在线阅读](https://mianstack.com/question/q-32125)
 - [Q-32141 MoE 训练一般有哪些损失项，各起什么作用？](../questions/Q-32141.md) · [在线阅读](https://mianstack.com/question/q-32141)
 - [Q-32151 梯度消失和梯度爆炸怎样产生，如何处理？](../questions/Q-32151.md) · [在线阅读](https://mianstack.com/question/q-32151)
@@ -577,7 +577,7 @@
 - [Q-4780 Qwen 1.0、2.0 与 2.5 的核心技术如何演进？](../questions/Q-4780.md) · [在线阅读](https://mianstack.com/question/q-4780)
 - [Q-47851 大模型项目中的冷启动数据怎样选择？](../questions/Q-47851.md) · [在线阅读](https://mianstack.com/question/q-47851)
 - [Q-4792 什么是基础模型，它如何改变 AI 应用的开发方式？](../questions/Q-4792.md) · [在线阅读](https://mianstack.com/question/q-4792)
-- [Q-4803 MoE 混合专家模型如何组织路由与专家计算？](../questions/Q-4803.md) · [在线阅读](https://mianstack.com/question/q-4803)
+- [Q-4803 MoE 混合专家模型如何组织路由与专家计算？](../questions/Q-4803.md) · [在线阅读](https://mianstack.com/question/q-4803) · **已有答案**
 - [Q-4804 DeepSeek-V4 的模型架构与工作机制是什么？](../questions/Q-4804.md) · [在线阅读](https://mianstack.com/question/q-4804)
 - [Q-4807 RMSNorm 如何进行归一化？](../questions/Q-4807.md) · [在线阅读](https://mianstack.com/question/q-4807)
 - [Q-48080 项目上线后可能遇到哪些问题，怎样提前验证或处理？](../questions/Q-48080.md) · [在线阅读](https://mianstack.com/question/q-48080)
@@ -687,7 +687,7 @@
 <a id="topic-3"></a>
 ## Tokenizer 与位置编码
 
-- [Q-0287 Token 与字符有什么区别？](../questions/Q-0287.md) · [在线阅读](https://mianstack.com/question/q-0287)
+- [Q-0287 Token 与字符有什么区别？](../questions/Q-0287.md) · [在线阅读](https://mianstack.com/question/q-0287) · **已有答案**
 - [Q-0508 位置编码的原理。](../questions/Q-0508.md) · [在线阅读](https://mianstack.com/question/q-0508) · **已有答案**
 - [Q-0512 大模型常见位置编码有哪些，各有什么优缺点？](../questions/Q-0512.md) · [在线阅读](https://mianstack.com/question/q-0512) · **已有答案**
 - [Q-11936 如何将大模型的上下文长度从 32K 扩展到 128K？](../questions/Q-11936.md) · [在线阅读](https://mianstack.com/question/q-11936)
@@ -707,7 +707,7 @@
 - [Q-32914 Tokenizer 如何工作，常见实现方式有哪些？](../questions/Q-32914.md) · [在线阅读](https://mianstack.com/question/q-32914)
 - [Q-33621 如何让大模型支持 128K 长上下文？](../questions/Q-33621.md) · [在线阅读](https://mianstack.com/question/q-33621)
 - [Q-3650 RoPE 是什么，解决什么问题？](../questions/Q-3650.md) · [在线阅读](https://mianstack.com/question/q-3650) · **已有答案**
-- [Q-3685 Tokenizer 的原理是什么，如何影响大模型训练与推理？](../questions/Q-3685.md) · [在线阅读](https://mianstack.com/question/q-3685)
+- [Q-3685 Tokenizer 的原理是什么，如何影响大模型训练与推理？](../questions/Q-3685.md) · [在线阅读](https://mianstack.com/question/q-3685) · **已有答案**
 - [Q-38153 如何仅用 PyTorch 基础语法实现一个 Tokenizer？](../questions/Q-38153.md) · [在线阅读](https://mianstack.com/question/q-38153)
 - [Q-38311 项目中的 Tokenizer 怎么实现？](../questions/Q-38311.md) · [在线阅读](https://mianstack.com/question/q-38311)
 - [Q-40703 常见分词方法怎样把文本映射到词表，如何处理特殊 token？](../questions/Q-40703.md) · [在线阅读](https://mianstack.com/question/q-40703)
@@ -739,7 +739,7 @@
 - [Q-4933 BERT 常见的 512 Token 输入限制由哪些配置和训练条件决定？](../questions/Q-4933.md) · [在线阅读](https://mianstack.com/question/q-4933)
 - [Q-50668 存储读请求最终汇总到一个机房时，接入流量调度还有哪些收益？](../questions/Q-50668.md) · [在线阅读](https://mianstack.com/question/q-50668)
 - [Q-50897 Web 应用里认证 Token 是什么？](../questions/Q-50897.md) · [在线阅读](https://mianstack.com/question/q-50897)
-- [Q-5209 位置内插、NTK-aware、YaRN 与 LongRoPE 如何扩展 RoPE 上下文？](../questions/Q-5209.md) · [在线阅读](https://mianstack.com/question/q-5209)
+- [Q-5209 位置内插、NTK-aware、YaRN 与 LongRoPE 如何扩展 RoPE 上下文？](../questions/Q-5209.md) · [在线阅读](https://mianstack.com/question/q-5209) · **已有答案**
 - [Q-53390 音频 Tokenizer 怎样实现，使用单码本或多码本，训练是否只有重构损失？](../questions/Q-53390.md) · [在线阅读](https://mianstack.com/question/q-53390)
 - [Q-55394 哪些相对位置编码方案支持长度外推，适用条件是什么？](../questions/Q-55394.md) · [在线阅读](https://mianstack.com/question/q-55394)
 - [Q-55513 Token 与文字数量怎样换算？](../questions/Q-55513.md) · [在线阅读](https://mianstack.com/question/q-55513)
@@ -776,7 +776,7 @@
 - [Q-27474 浮点计算何时会遇到数值上溢或下溢？](../questions/Q-27474.md) · [在线阅读](https://mianstack.com/question/q-27474)
 - [Q-2757 Temperature、Top-k 和 Top-p 怎样影响模型采样？](../questions/Q-2757.md) · [在线阅读](https://mianstack.com/question/q-2757) · **已有答案**
 - [Q-27602 推理模型生成中间推理步骤时，为什么在一些任务上能提高准确率？](../questions/Q-27602.md) · [在线阅读](https://mianstack.com/question/q-27602)
-- [Q-2917 投机解码的原理是什么？](../questions/Q-2917.md) · [在线阅读](https://mianstack.com/question/q-2917)
+- [Q-2917 投机解码的原理是什么？](../questions/Q-2917.md) · [在线阅读](https://mianstack.com/question/q-2917) · **已有答案**
 - [Q-31772 vLLM 在大模型推理服务中有哪些主要技术？](../questions/Q-31772.md) · [在线阅读](https://mianstack.com/question/q-31772)
 - [Q-31774 KV Cache 在自回归推理中起什么作用？](../questions/Q-31774.md) · [在线阅读](https://mianstack.com/question/q-31774)
 - [Q-31836 vLLM 收到请求后怎样完成调度、Prefill、Decode 并流式返回？](../questions/Q-31836.md) · [在线阅读](https://mianstack.com/question/q-31836)
@@ -852,7 +852,7 @@
 - [Q-0502 有哪些大模型推理加速技术？](../questions/Q-0502.md) · [在线阅读](https://mianstack.com/question/q-0502) · **已有答案**
 - [Q-0503 模型剪枝、GPTQ 与 AWQ 量化方法。](../questions/Q-0503.md) · [在线阅读](https://mianstack.com/question/q-0503) · **已有答案**
 - [Q-0505 如何优化长文本生成中的显存占用？](../questions/Q-0505.md) · [在线阅读](https://mianstack.com/question/q-0505) · **已有答案**
-- [Q-0516 模型如何实现超长上下文能力？](../questions/Q-0516.md) · [在线阅读](https://mianstack.com/question/q-0516)
+- [Q-0516 模型如何实现超长上下文能力？](../questions/Q-0516.md) · [在线阅读](https://mianstack.com/question/q-0516) · **已有答案**
 - [Q-0603 模型推理时 Batch Size 如何设置？](../questions/Q-0603.md) · [在线阅读](https://mianstack.com/question/q-0603)
 - [Q-0616 如何解决模型像复读机一样重复生成的问题？](../questions/Q-0616.md) · [在线阅读](https://mianstack.com/question/q-0616) · **已有答案**
 - [Q-0641 主流模型的上下文长度分别是多少？](../questions/Q-0641.md) · [在线阅读](https://mianstack.com/question/q-0641) · **已有答案**
@@ -922,7 +922,7 @@
 - [Q-16694 现有量化工具或 AWQ、GPTQ 等算法达不到交付要求时，怎样分析并改进？](../questions/Q-16694.md) · [在线阅读](https://mianstack.com/question/q-16694)
 - [Q-16695 推理框架中怎样配置 FP8 KV Cache，如何确认配置生效？](../questions/Q-16695.md) · [在线阅读](https://mianstack.com/question/q-16695)
 - [Q-16696 FP8 量化在 Prefill 阶段带来了多少性能收益，怎样验证？](../questions/Q-16696.md) · [在线阅读](https://mianstack.com/question/q-16696)
-- [Q-16800 vLLM 采用了哪些关键推理优化技术，各自解决什么问题？](../questions/Q-16800.md) · [在线阅读](https://mianstack.com/question/q-16800)
+- [Q-16800 vLLM 采用了哪些关键推理优化技术，各自解决什么问题？](../questions/Q-16800.md) · [在线阅读](https://mianstack.com/question/q-16800) · **已有答案**
 - [Q-16802 移动端 AI 模型优化有哪些具体思路，怎样验证真实设备上的收益？](../questions/Q-16802.md) · [在线阅读](https://mianstack.com/question/q-16802)
 - [Q-16833 MindIE 的定位、主要能力及与训练框架的关系是什么？](../questions/Q-16833.md) · [在线阅读](https://mianstack.com/question/q-16833)
 - [Q-16836 部署 Qwen2-Audio 等音频模型时，怎样选择 vLLM 或 MindIE 等框架？](../questions/Q-16836.md) · [在线阅读](https://mianstack.com/question/q-16836)
@@ -1003,7 +1003,7 @@
 - [Q-40272 项目中具体怎样优化 Qwen3-8B？](../questions/Q-40272.md) · [在线阅读](https://mianstack.com/question/q-40272)
 - [Q-40291 你了解 CUDA 吗？](../questions/Q-40291.md) · [在线阅读](https://mianstack.com/question/q-40291)
 - [Q-40616 怎样实现一个基本的 GEMM 运算？](../questions/Q-40616.md) · [在线阅读](https://mianstack.com/question/q-40616)
-- [Q-4108 如何提高大模型 Prefix/KV Cache 的命中率？](../questions/Q-4108.md) · [在线阅读](https://mianstack.com/question/q-4108)
+- [Q-4108 如何提高大模型 Prefix/KV Cache 的命中率？](../questions/Q-4108.md) · [在线阅读](https://mianstack.com/question/q-4108) · **已有答案**
 - [Q-41156 CUDA 的 thread、block 和 grid 分别表示什么？](../questions/Q-41156.md) · [在线阅读](https://mianstack.com/question/q-41156)
 - [Q-41157 CUDA 共享内存在哪个粒度上可见？](../questions/Q-41157.md) · [在线阅读](https://mianstack.com/question/q-41157)
 - [Q-41158 如何为 CUDA kernel 选共享内存大小和线程数？](../questions/Q-41158.md) · [在线阅读](https://mianstack.com/question/q-41158)
@@ -1066,7 +1066,7 @@
 - [Q-46022 嵌入式推理怎样权衡模型精度和设备功耗？](../questions/Q-46022.md) · [在线阅读](https://mianstack.com/question/q-46022)
 - [Q-46024 项目量化的是模型权重还是 KV Cache，scale 怎样选择，如何测精度损失？](../questions/Q-46024.md) · [在线阅读](https://mianstack.com/question/q-46024)
 - [Q-46029 LLM Decode 阶段受到计算还是访存限制，KV Cache 量化改善了什么？](../questions/Q-46029.md) · [在线阅读](https://mianstack.com/question/q-46029)
-- [Q-4614 什么是连续批处理，与静态批处理有什么区别？](../questions/Q-4614.md) · [在线阅读](https://mianstack.com/question/q-4614)
+- [Q-4614 什么是连续批处理，与静态批处理有什么区别？](../questions/Q-4614.md) · [在线阅读](https://mianstack.com/question/q-4614) · **已有答案**
 - [Q-4615 大模型推理为什么使用混合精度，它有哪些收益与限制？](../questions/Q-4615.md) · [在线阅读](https://mianstack.com/question/q-4615)
 - [Q-4617 现代 GPU 上的大模型推理流水线有哪些主要性能瓶颈？](../questions/Q-4617.md) · [在线阅读](https://mianstack.com/question/q-4617)
 - [Q-46329 怎样分析 vLLM 的显存占用，并用哪些监控指标指导优化？](../questions/Q-46329.md) · [在线阅读](https://mianstack.com/question/q-46329)
@@ -1160,7 +1160,7 @@
 - [Q-9295 端侧推理的预处理应放在 CPU 还是硬件加速器上，如何取舍？](../questions/Q-9295.md) · [在线阅读](https://mianstack.com/question/q-9295)
 - [Q-9296 端侧模型推理耗时如何分阶段统计，首次运行与预热后有什么差异？](../questions/Q-9296.md) · [在线阅读](https://mianstack.com/question/q-9296)
 - [Q-9298 模型权重与中间结果的内存由谁分配和释放，如何管理生命周期？](../questions/Q-9298.md) · [在线阅读](https://mianstack.com/question/q-9298)
-- [Q-9300 INT8 量化如何把浮点值映射为整数，scale 与 zero-point 各有什么作用？](../questions/Q-9300.md) · [在线阅读](https://mianstack.com/question/q-9300)
+- [Q-9300 INT8 量化如何把浮点值映射为整数，scale 与 zero-point 各有什么作用？](../questions/Q-9300.md) · [在线阅读](https://mianstack.com/question/q-9300) · **已有答案**
 - [Q-9301 对称与非对称量化、按张量与按通道量化有什么区别？](../questions/Q-9301.md) · [在线阅读](https://mianstack.com/question/q-9301)
 - [Q-9302 训练后量化 PTQ 与量化感知训练 QAT 有什么区别，各有什么代价？](../questions/Q-9302.md) · [在线阅读](https://mianstack.com/question/q-9302)
 - [Q-9303 模型在电脑上正常、部署到板子后结果异常时，如何排查？](../questions/Q-9303.md) · [在线阅读](https://mianstack.com/question/q-9303)
@@ -1175,7 +1175,7 @@
 ## 多模态与生成模型
 
 - [Q-0522 轨迹模型采用什么动作空间？](../questions/Q-0522.md) · [在线阅读](https://mianstack.com/question/q-0522)
-- [Q-0536 你了解哪些多模态大模型及其原理？](../questions/Q-0536.md) · [在线阅读](https://mianstack.com/question/q-0536)
+- [Q-0536 你了解哪些多模态大模型及其原理？](../questions/Q-0536.md) · [在线阅读](https://mianstack.com/question/q-0536) · **已有答案**
 - [Q-0777 视频帧是否作为图片文件直接输入多模态模型？](../questions/Q-0777.md) · [在线阅读](https://mianstack.com/question/q-0777)
 - [Q-0787 长视频为什么不能一次全部交给大模型？](../questions/Q-0787.md) · [在线阅读](https://mianstack.com/question/q-0787)
 - [Q-10379 三维重建项目的实现流程是什么，关键难点有哪些？](../questions/Q-10379.md) · [在线阅读](https://mianstack.com/question/q-10379)
@@ -1788,7 +1788,7 @@
 - [Q-9146 VLM 与 VLA 有什么区别？](../questions/Q-9146.md) · [在线阅读](https://mianstack.com/question/q-9146)
 - [Q-9267 Qwen2-VL 与 Qwen3.5-VL 对图片和视频输入的编码有何差异？](../questions/Q-9267.md) · [在线阅读](https://mianstack.com/question/q-9267)
 - [Q-9268 多模态模型处理高分辨率图片与长文档有哪些难点，如何压缩并组织文档结构？](../questions/Q-9268.md) · [在线阅读](https://mianstack.com/question/q-9268)
-- [Q-9618 ViT 如何从输入图像得到视觉特征？](../questions/Q-9618.md) · [在线阅读](https://mianstack.com/question/q-9618)
+- [Q-9618 ViT 如何从输入图像得到视觉特征？](../questions/Q-9618.md) · [在线阅读](https://mianstack.com/question/q-9618) · **已有答案**
 - [Q-9621 视觉语言模型的 Adapter 有哪些类型，Q-Former 如何工作？](../questions/Q-9621.md) · [在线阅读](https://mianstack.com/question/q-9621)
 - [Q-9622 图像生成模型有哪些主要技术架构，如何比较各自的迭代路线？](../questions/Q-9622.md) · [在线阅读](https://mianstack.com/question/q-9622)
 - [Q-9629 SAM、SAM 2 与 SAM 3 的模型架构和任务能力有什么区别？](../questions/Q-9629.md) · [在线阅读](https://mianstack.com/question/q-9629)
@@ -1797,7 +1797,7 @@
 <a id="topic-7"></a>
 ## 机器学习与推荐系统
 
-- [Q-0252 推荐系统冷启动有哪些处理思路？](../questions/Q-0252.md) · [在线阅读](https://mianstack.com/question/q-0252)
+- [Q-0252 推荐系统冷启动有哪些处理思路？](../questions/Q-0252.md) · [在线阅读](https://mianstack.com/question/q-0252) · **已有答案**
 - [Q-10210 将多层 SID 简化为单层表征会怎样改变模型输入输出，为什么这样设计？](../questions/Q-10210.md) · [在线阅读](https://mianstack.com/question/q-10210)
 - [Q-10211 推荐系统如何组织模型全量与增量更新，以及特征和结果的离线、实时计算？](../questions/Q-10211.md) · [在线阅读](https://mianstack.com/question/q-10211)
 - [Q-10212 介绍长序列召回模型的架构、核心特征与损失函数。](../questions/Q-10212.md) · [在线阅读](https://mianstack.com/question/q-10212)
@@ -1815,7 +1815,7 @@
 - [Q-10849 推荐模型如何处理长用户行为序列，并控制显存和计算开销？](../questions/Q-10849.md) · [在线阅读](https://mianstack.com/question/q-10849)
 - [Q-10850 推荐模型从训练到上线有哪些步骤，如何定位发布瓶颈？](../questions/Q-10850.md) · [在线阅读](https://mianstack.com/question/q-10850)
 - [Q-10851 将推荐模型扩大十倍时，如何评估并改造在线服务？](../questions/Q-10851.md) · [在线阅读](https://mianstack.com/question/q-10851)
-- [Q-10852 推荐模型迭代如何平衡离线指标和线上业务收益？](../questions/Q-10852.md) · [在线阅读](https://mianstack.com/question/q-10852)
+- [Q-10852 推荐模型迭代如何平衡离线指标和线上业务收益？](../questions/Q-10852.md) · [在线阅读](https://mianstack.com/question/q-10852) · **已有答案**
 - [Q-10853 A/B 实验主指标上涨但使用时长下降时，如何判断是否上线？](../questions/Q-10853.md) · [在线阅读](https://mianstack.com/question/q-10853)
 - [Q-11103 有了用户画像后，如何生成和排序推荐内容？](../questions/Q-11103.md) · [在线阅读](https://mianstack.com/question/q-11103)
 - [Q-11104 推荐系统如何将采纳、点踩等用户反馈回流到后续推荐？](../questions/Q-11104.md) · [在线阅读](https://mianstack.com/question/q-11104)
@@ -1828,7 +1828,7 @@
 - [Q-11849 如何利用大模型或 NLP 统一理解不同场景的商品，构建共享推荐系统？](../questions/Q-11849.md) · [在线阅读](https://mianstack.com/question/q-11849)
 - [Q-11903 电商中的“猜你想买”和“别人都在看”推荐机制有什么区别，如何使用 AI？](../questions/Q-11903.md) · [在线阅读](https://mianstack.com/question/q-11903)
 - [Q-11905 麻将 AI 的博弈树如何组织状态、动作和搜索决策？](../questions/Q-11905.md) · [在线阅读](https://mianstack.com/question/q-11905)
-- [Q-12040 视频推荐系统的完整链路是什么，各阶段承担什么职责？](../questions/Q-12040.md) · [在线阅读](https://mianstack.com/question/q-12040)
+- [Q-12040 视频推荐系统的完整链路是什么，各阶段承担什么职责？](../questions/Q-12040.md) · [在线阅读](https://mianstack.com/question/q-12040) · **已有答案**
 - [Q-12041 搜索、推荐与广告技术经历了哪些主要发展阶段？](../questions/Q-12041.md) · [在线阅读](https://mianstack.com/question/q-12041)
 - [Q-12140 推荐系统通常包含哪些模块，整体怎样工作？](../questions/Q-12140.md) · [在线阅读](https://mianstack.com/question/q-12140)
 - [Q-12156 将 DIN 激活单元改为双线性交互时，如何验证关键强特征没有被弱化？](../questions/Q-12156.md) · [在线阅读](https://mianstack.com/question/q-12156)
@@ -2028,7 +2028,7 @@
 - [Q-27556 怎样评估 RankMixer 的投入产出比？](../questions/Q-27556.md) · [在线阅读](https://mianstack.com/question/q-27556)
 - [Q-27557 怎样比较 OneRec 与 RankMixer 的投入产出比，收益差异可能来自哪里？](../questions/Q-27557.md) · [在线阅读](https://mianstack.com/question/q-27557)
 - [Q-27559 怎样评估生成式推荐的投入产出比？](../questions/Q-27559.md) · [在线阅读](https://mianstack.com/question/q-27559)
-- [Q-2764 生成式推荐与传统推荐有何区别和优势？](../questions/Q-2764.md) · [在线阅读](https://mianstack.com/question/q-2764)
+- [Q-2764 生成式推荐与传统推荐有何区别和优势？](../questions/Q-2764.md) · [在线阅读](https://mianstack.com/question/q-2764) · **已有答案**
 - [Q-2765 Transformer 与语义 ID 如何融入推荐系统？](../questions/Q-2765.md) · [在线阅读](https://mianstack.com/question/q-2765)
 - [Q-2766 生成式推荐应放在召回还是精排阶段？](../questions/Q-2766.md) · [在线阅读](https://mianstack.com/question/q-2766)
 - [Q-2767 生成式与传统推荐混合召回有何优势，单独作为召回通道又如何？](../questions/Q-2767.md) · [在线阅读](https://mianstack.com/question/q-2767)
@@ -2246,7 +2246,7 @@
 - [Q-41555 DCN v2 如何构造特征交叉？](../questions/Q-41555.md) · [在线阅读](https://mianstack.com/question/q-41555)
 - [Q-41556 除 SENet 和 DCN 外，还有哪些特征选择或交叉方法？](../questions/Q-41556.md) · [在线阅读](https://mianstack.com/question/q-41556)
 - [Q-41557 什么是对比损失，有哪些常见形式？](../questions/Q-41557.md) · [在线阅读](https://mianstack.com/question/q-41557)
-- [Q-41558 AUC 怎么计算，在推荐中有什么含义，和 GAUC 有什么区别？](../questions/Q-41558.md) · [在线阅读](https://mianstack.com/question/q-41558)
+- [Q-41558 AUC 怎么计算，在推荐中有什么含义，和 GAUC 有什么区别？](../questions/Q-41558.md) · [在线阅读](https://mianstack.com/question/q-41558) · **已有答案**
 - [Q-41560 多任务推荐中可以如何改进 MMoE？](../questions/Q-41560.md) · [在线阅读](https://mianstack.com/question/q-41560)
 - [Q-41564 你在实习中怎样使用 DIN，超长行为序列还可以怎样提取兴趣？](../questions/Q-41564.md) · [在线阅读](https://mianstack.com/question/q-41564)
 - [Q-41570 除 LHUC 外，还有哪些增强特征表达的方法？](../questions/Q-41570.md) · [在线阅读](https://mianstack.com/question/q-41570)
@@ -2441,7 +2441,7 @@
 - [Q-48933 你用 Fast DDS 做了什么，它和 ROS 话题通信有什么联系和区别？](../questions/Q-48933.md) · [在线阅读](https://mianstack.com/question/q-48933)
 - [Q-48987 在视频目标检测或关键点场景中，YOLO 与 MediaPipe 有何用途差异？](../questions/Q-48987.md) · [在线阅读](https://mianstack.com/question/q-48987)
 - [Q-49114 项目中怎样将散热器与芯片结合，并布置热沉？](../questions/Q-49114.md) · [在线阅读](https://mianstack.com/question/q-49114)
-- [Q-4915 什么是重要性采样，它如何修正不同分布下的期望估计？](../questions/Q-4915.md) · [在线阅读](https://mianstack.com/question/q-4915)
+- [Q-4915 什么是重要性采样，它如何修正不同分布下的期望估计？](../questions/Q-4915.md) · [在线阅读](https://mianstack.com/question/q-4915) · **已有答案**
 - [Q-49157 推荐系统的序列建模技术如何演进，有哪些代表性研究方向？](../questions/Q-49157.md) · [在线阅读](https://mianstack.com/question/q-49157)
 - [Q-49462 如何用大模型辅助需求分析并设计测试点？](../questions/Q-49462.md) · [在线阅读](https://mianstack.com/question/q-49462)
 - [Q-49505 图书推荐项目怎样处理训练或推荐所需的数据集？](../questions/Q-49505.md) · [在线阅读](https://mianstack.com/question/q-49505)
@@ -2509,10 +2509,10 @@
 - [Q-5324 树模型与树集成如何计算和解释特征重要性？](../questions/Q-5324.md) · [在线阅读](https://mianstack.com/question/q-5324)
 - [Q-5325 LightGBM 的核心原理与主要优化是什么？](../questions/Q-5325.md) · [在线阅读](https://mianstack.com/question/q-5325)
 - [Q-5326 GBDT 如何拟合负梯度并完成分类或回归？](../questions/Q-5326.md) · [在线阅读](https://mianstack.com/question/q-5326)
-- [Q-5327 随机森林如何训练和预测，随机性为何有助于泛化？](../questions/Q-5327.md) · [在线阅读](https://mianstack.com/question/q-5327)
+- [Q-5327 随机森林如何训练和预测，随机性为何有助于泛化？](../questions/Q-5327.md) · [在线阅读](https://mianstack.com/question/q-5327) · **已有答案**
 - [Q-5328 随机森林与 GBDT 的机制和适用条件有什么区别？](../questions/Q-5328.md) · [在线阅读](https://mianstack.com/question/q-5328)
 - [Q-5329 随机森林训练时如何选择主要超参数？](../questions/Q-5329.md) · [在线阅读](https://mianstack.com/question/q-5329)
-- [Q-5330 XGBoost 如何通过目标函数和梯度信息学习树模型？](../questions/Q-5330.md) · [在线阅读](https://mianstack.com/question/q-5330)
+- [Q-5330 XGBoost 如何通过目标函数和梯度信息学习树模型？](../questions/Q-5330.md) · [在线阅读](https://mianstack.com/question/q-5330) · **已有答案**
 - [Q-5331 XGBoost 如何加速分裂搜索并支持并行与大规模训练？](../questions/Q-5331.md) · [在线阅读](https://mianstack.com/question/q-5331)
 - [Q-5332 逻辑回归与 GBDT 有什么区别，什么场景适合各自使用？](../questions/Q-5332.md) · [在线阅读](https://mianstack.com/question/q-5332)
 - [Q-5333 决策树及树集成模型如何处理缺失特征？](../questions/Q-5333.md) · [在线阅读](https://mianstack.com/question/q-5333)
@@ -2759,7 +2759,7 @@
 - [Q-6262 Online Softmax 如何在流式或分块输入上保持数值稳定？](../questions/Q-6262.md) · [在线阅读](https://mianstack.com/question/q-6262)
 - [Q-6263 RankMixer 如何组织特征 Token 交互与逐 Token 前馈，与注意力路线有何取舍？](../questions/Q-6263.md) · [在线阅读](https://mianstack.com/question/q-6263)
 - [Q-6266 如何约束全连接变换得到近似正交的表示或子空间？](../questions/Q-6266.md) · [在线阅读](https://mianstack.com/question/q-6266)
-- [Q-6267 DIN 如何根据候选目标激活用户历史兴趣？](../questions/Q-6267.md) · [在线阅读](https://mianstack.com/question/q-6267)
+- [Q-6267 DIN 如何根据候选目标激活用户历史兴趣？](../questions/Q-6267.md) · [在线阅读](https://mianstack.com/question/q-6267) · **已有答案**
 - [Q-6268 多尺度注意力如何在不同分辨率或层级之间组织信息交互？](../questions/Q-6268.md) · [在线阅读](https://mianstack.com/question/q-6268)
 - [Q-6269 注意力权重过度集中时如何判断并缓解信息覆盖不足？](../questions/Q-6269.md) · [在线阅读](https://mianstack.com/question/q-6269)
 - [Q-6270 AdaLN 如何通过条件调制归一化特征，为什么适合时间条件注入？](../questions/Q-6270.md) · [在线阅读](https://mianstack.com/question/q-6270)
@@ -2788,7 +2788,7 @@
 - [Q-6822 语义 ID 如何生成，如何验证生成过程的优化？](../questions/Q-6822.md) · [在线阅读](https://mianstack.com/question/q-6822)
 - [Q-6842 什么是样本选择偏差，它如何影响模型与评估？](../questions/Q-6842.md) · [在线阅读](https://mianstack.com/question/q-6842)
 - [Q-6852 合成控制法如何构造反事实并评估干预效果？](../questions/Q-6852.md) · [在线阅读](https://mianstack.com/question/q-6852)
-- [Q-6967 推荐召回的双塔模型如何训练和上线，交互能力有哪些边界？](../questions/Q-6967.md) · [在线阅读](https://mianstack.com/question/q-6967)
+- [Q-6967 推荐召回的双塔模型如何训练和上线，交互能力有哪些边界？](../questions/Q-6967.md) · [在线阅读](https://mianstack.com/question/q-6967) · **已有答案**
 - [Q-6968 基于内容的推荐与协同过滤有何区别，如何选择和结合？](../questions/Q-6968.md) · [在线阅读](https://mianstack.com/question/q-6968)
 - [Q-6969 推荐召回有哪些常见路线，如何按信号、覆盖与成本选择？](../questions/Q-6969.md) · [在线阅读](https://mianstack.com/question/q-6969)
 - [Q-6970 Factorization Machine如何建模二阶特征交互，为什么能高效计算？](../questions/Q-6970.md) · [在线阅读](https://mianstack.com/question/q-6970)
@@ -2850,7 +2850,7 @@
 - [Q-0628 微调与 RAG 有什么区别，如何选择？](../questions/Q-0628.md) · [在线阅读](https://mianstack.com/question/q-0628) · **已有答案**
 - [Q-0866 多模态业务与纯文本模型业务有什么区别？](../questions/Q-0866.md) · [在线阅读](https://mianstack.com/question/q-0866)
 - [Q-1021 从大模型切换到小模型是为了响应速度吗，效果如何对比？](../questions/Q-1021.md) · [在线阅读](https://mianstack.com/question/q-1021)
-- [Q-1165 大模型 API 有哪些关键参数，temperature、message list 等作用是什么？](../questions/Q-1165.md) · [在线阅读](https://mianstack.com/question/q-1165)
+- [Q-1165 大模型 API 有哪些关键参数，temperature、message list 等作用是什么？](../questions/Q-1165.md) · [在线阅读](https://mianstack.com/question/q-1165) · **已有答案**
 - [Q-12102 你对 Claude 模型有哪些了解，包括版本和主要能力？](../questions/Q-12102.md) · [在线阅读](https://mianstack.com/question/q-12102)
 - [Q-12103 你了解 GPT 系列的哪些模型版本？](../questions/Q-12103.md) · [在线阅读](https://mianstack.com/question/q-12103)
 - [Q-12104 GPT-5.4 与 GPT-5.3 有什么区别？](../questions/Q-12104.md) · [在线阅读](https://mianstack.com/question/q-12104)
@@ -2994,7 +2994,7 @@
 - [Q-8162 你对人工智能技术有哪些了解？](../questions/Q-8162.md) · [在线阅读](https://mianstack.com/question/q-8162)
 - [Q-8767 垂直业务为什么选择通用 VLM，而不是领域专用模型？](../questions/Q-8767.md) · [在线阅读](https://mianstack.com/question/q-8767)
 - [Q-8808 使用 DeepSeek V3 与 V4 的实际体验有什么区别？](../questions/Q-8808.md) · [在线阅读](https://mianstack.com/question/q-8808)
-- [Q-8811 你如何理解 AIGC 及其应用？](../questions/Q-8811.md) · [在线阅读](https://mianstack.com/question/q-8811)
+- [Q-8811 你如何理解 AIGC 及其应用？](../questions/Q-8811.md) · [在线阅读](https://mianstack.com/question/q-8811) · **已有答案**
 - [Q-9217 你了解或使用过哪些 AI 厂商和模型，它们的能力特点是什么？](../questions/Q-9217.md) · [在线阅读](https://mianstack.com/question/q-9217)
 - [Q-9627 项目为什么没有选用当时的 SOTA 模型？](../questions/Q-9627.md) · [在线阅读](https://mianstack.com/question/q-9627)
 - [Q-9628 项目实验中是否尝试过大模型 API，如何比较结果？](../questions/Q-9628.md) · [在线阅读](https://mianstack.com/question/q-9628)

@@ -43,14 +43,14 @@
 - [Q-1542 实现多路归并并优化复杂度。](../questions/Q-1542.md) · [在线阅读](https://mianstack.com/question/q-1542)
 - [Q-1615 可重复选择数组两个数，使乘积的因子数最大。](../questions/Q-1615.md) · [在线阅读](https://mianstack.com/question/q-1615)
 - [Q-16497 实现一个跳表。](../questions/Q-16497.md) · [在线阅读](https://mianstack.com/question/q-16497)
-- [Q-1689 找出数组 Top-K 元素并优化复杂度。](../questions/Q-1689.md) · [在线阅读](https://mianstack.com/question/q-1689)
+- [Q-1689 找出数组 Top-K 元素并优化复杂度。](../questions/Q-1689.md) · [在线阅读](https://mianstack.com/question/q-1689) · **已有答案**
 - [Q-16934 你认为哪些较少见的算法设计精妙，为什么？](../questions/Q-16934.md) · [在线阅读](https://mianstack.com/question/q-16934)
 - [Q-18422 同一大对象需要被多个索引访问时，怎样避免重复存储？](../questions/Q-18422.md) · [在线阅读](https://mianstack.com/question/q-18422)
 - [Q-18559 常见的查找树有哪些，各适合什么访问场景？](../questions/Q-18559.md) · [在线阅读](https://mianstack.com/question/q-18559)
 - [Q-18858 单向链表与双向链表在插入、删除和存储开销上有什么区别？](../questions/Q-18858.md) · [在线阅读](https://mianstack.com/question/q-18858)
 - [Q-18921 常见队列类型有哪些，分别适用于什么场景？](../questions/Q-18921.md) · [在线阅读](https://mianstack.com/question/q-18921)
 - [Q-21248 矩阵乘法中 M、N、K 确定后，怎样计算运算量？](../questions/Q-21248.md) · [在线阅读](https://mianstack.com/question/q-21248)
-- [Q-2274 实现盛最多水的容器，并分析时间与空间复杂度。](../questions/Q-2274.md) · [在线阅读](https://mianstack.com/question/q-2274)
+- [Q-2274 实现盛最多水的容器，并分析时间与空间复杂度。](../questions/Q-2274.md) · [在线阅读](https://mianstack.com/question/q-2274) · **已有答案**
 - [Q-23288 持续输入数字且需要按数值区间查找时，应选择什么数据结构？](../questions/Q-23288.md) · [在线阅读](https://mianstack.com/question/q-23288)
 - [Q-23971 怎样理解算法的时间复杂度和空间复杂度？](../questions/Q-23971.md) · [在线阅读](https://mianstack.com/question/q-23971)
 - [Q-24088 Roaring Bitmap 与普通位图有什么区别？](../questions/Q-24088.md) · [在线阅读](https://mianstack.com/question/q-24088)
@@ -81,7 +81,7 @@
 - [Q-27950 怎样求最长严格递增子序列并输出一个具体序列？](../questions/Q-27950.md) · [在线阅读](https://mianstack.com/question/q-27950)
 - [Q-27954 布隆过滤器怎样判断元素是否可能存在？](../questions/Q-27954.md) · [在线阅读](https://mianstack.com/question/q-27954)
 - [Q-27994 数组、链表、栈和队列的主要区别是什么？](../questions/Q-27994.md) · [在线阅读](https://mianstack.com/question/q-27994)
-- [Q-2810 常见排序算法有哪些，复杂度及应用场景如何？](../questions/Q-2810.md) · [在线阅读](https://mianstack.com/question/q-2810)
+- [Q-2810 常见排序算法有哪些，复杂度及应用场景如何？](../questions/Q-2810.md) · [在线阅读](https://mianstack.com/question/q-2810) · **已有答案**
 - [Q-28191 哈希表在内存中如何组织并查找键？](../questions/Q-28191.md) · [在线阅读](https://mianstack.com/question/q-28191)
 - [Q-28215 堆与栈作为数据结构时有什么区别？](../questions/Q-28215.md) · [在线阅读](https://mianstack.com/question/q-28215)
 - [Q-28368 布隆过滤器的底层原理与适用场景是什么？](../questions/Q-28368.md) · [在线阅读](https://mianstack.com/question/q-28368)
@@ -114,7 +114,7 @@
 - [Q-29787 怎样得到 1 到 n 的字典序第 k 个排列？](../questions/Q-29787.md) · [在线阅读](https://mianstack.com/question/q-29787)
 - [Q-29794 怎样把有序数组转换成平衡二叉搜索树？](../questions/Q-29794.md) · [在线阅读](https://mianstack.com/question/q-29794)
 - [Q-29795 怎样把二叉搜索树转换成有序双向链表？](../questions/Q-29795.md) · [在线阅读](https://mianstack.com/question/q-29795)
-- [Q-29933 在 JavaScript 或 TypeScript 中，数组去重有哪些实现方式？](../questions/Q-29933.md) · [在线阅读](https://mianstack.com/question/q-29933)
+- [Q-29933 在 JavaScript 或 TypeScript 中，数组去重有哪些实现方式？](../questions/Q-29933.md) · [在线阅读](https://mianstack.com/question/q-29933) · **已有答案**
 - [Q-29935 算法是什么，主要在软件开发中解决什么问题？](../questions/Q-29935.md) · [在线阅读](https://mianstack.com/question/q-29935)
 - [Q-29941 如何用辗转相除法求两个整数的最大公约数？](../questions/Q-29941.md) · [在线阅读](https://mianstack.com/question/q-29941)
 - [Q-29964 冒泡排序如何工作，最多比较多少轮，时间复杂度是多少？](../questions/Q-29964.md) · [在线阅读](https://mianstack.com/question/q-29964)
@@ -274,7 +274,7 @@
 - [Q-36644 25 匹马每次最多 5 匹同场比赛，怎样安排比赛找出前三名？](../questions/Q-36644.md) · [在线阅读](https://mianstack.com/question/q-36644)
 - [Q-36651 用 Java 按商品类别计算价格平均值。](../questions/Q-36651.md) · [在线阅读](https://mianstack.com/question/q-36651)
 - [Q-3670 哈希表为什么通常能实现快速查找？](../questions/Q-3670.md) · [在线阅读](https://mianstack.com/question/q-3670)
-- [Q-3672 堆是什么数据结构，常用于哪些场景？](../questions/Q-3672.md) · [在线阅读](https://mianstack.com/question/q-3672)
+- [Q-3672 堆是什么数据结构，常用于哪些场景？](../questions/Q-3672.md) · [在线阅读](https://mianstack.com/question/q-3672) · **已有答案**
 - [Q-36770 如何求解 N 皇后问题？](../questions/Q-36770.md) · [在线阅读](https://mianstack.com/question/q-36770)
 - [Q-36800 怎样用二分查找找出数组中的峰值？](../questions/Q-36800.md) · [在线阅读](https://mianstack.com/question/q-36800)
 - [Q-36846 括号类型有优先级时，怎样判断括号匹配是否有效？](../questions/Q-36846.md) · [在线阅读](https://mianstack.com/question/q-36846)
@@ -336,7 +336,7 @@
 - [Q-41851 怎样求组合总和 II 的所有不重复组合？](../questions/Q-41851.md) · [在线阅读](https://mianstack.com/question/q-41851)
 - [Q-41870 有多条直达或转运路线时，怎样求最低物流报价？](../questions/Q-41870.md) · [在线阅读](https://mianstack.com/question/q-41870)
 - [Q-41909 股票交易卖出后有冷冻期时，怎样计算最大收益？](../questions/Q-41909.md) · [在线阅读](https://mianstack.com/question/q-41909)
-- [Q-41931 给定可重复使用的硬币面额，怎样用最少硬币凑出目标金额？](../questions/Q-41931.md) · [在线阅读](https://mianstack.com/question/q-41931)
+- [Q-41931 给定可重复使用的硬币面额，怎样用最少硬币凑出目标金额？](../questions/Q-41931.md) · [在线阅读](https://mianstack.com/question/q-41931) · **已有答案**
 - [Q-42105 最小路径和的二维动态规划怎样优化为一维空间？](../questions/Q-42105.md) · [在线阅读](https://mianstack.com/question/q-42105)
 - [Q-42127 如何计算一个整数的平方根，精度达到 0.01？](../questions/Q-42127.md) · [在线阅读](https://mianstack.com/question/q-42127)
 - [Q-42148 怎样手写冒泡排序？](../questions/Q-42148.md) · [在线阅读](https://mianstack.com/question/q-42148)
@@ -375,7 +375,7 @@
 - [Q-42977 给定含障碍和目标的二维网格，怎样找出能覆盖最多同行同列目标的位置？](../questions/Q-42977.md) · [在线阅读](https://mianstack.com/question/q-42977)
 - [Q-42978 怎样编程实现贪吃蛇游戏？](../questions/Q-42978.md) · [在线阅读](https://mianstack.com/question/q-42978)
 - [Q-42980 验证给定序列是否为某棵二叉搜索树的后序遍历。](../questions/Q-42980.md) · [在线阅读](https://mianstack.com/question/q-42980)
-- [Q-42981 返回出现频率最高的 K 个元素。](../questions/Q-42981.md) · [在线阅读](https://mianstack.com/question/q-42981)
+- [Q-42981 返回出现频率最高的 K 个元素。](../questions/Q-42981.md) · [在线阅读](https://mianstack.com/question/q-42981) · **已有答案**
 - [Q-43008 编写一个读取文件并分块的程序。](../questions/Q-43008.md) · [在线阅读](https://mianstack.com/question/q-43008)
 - [Q-43091 哈希冲突导致查询退化时怎样缓解？](../questions/Q-43091.md) · [在线阅读](https://mianstack.com/question/q-43091)
 - [Q-43138 在递增矩阵中查找指定数。](../questions/Q-43138.md) · [在线阅读](https://mianstack.com/question/q-43138)
@@ -722,7 +722,7 @@
 - [Q-6761 如何根据访问需求设计 Map 的键和值？](../questions/Q-6761.md) · [在线阅读](https://mianstack.com/question/q-6761)
 - [Q-6774 如何定位整数最低位的 1，并遍历稀疏置位？](../questions/Q-6774.md) · [在线阅读](https://mianstack.com/question/q-6774)
 - [Q-7141 什么是哈希冲突？](../questions/Q-7141.md) · [在线阅读](https://mianstack.com/question/q-7141)
-- [Q-8409 栈和队列有什么区别，各适合什么场景？](../questions/Q-8409.md) · [在线阅读](https://mianstack.com/question/q-8409)
+- [Q-8409 栈和队列有什么区别，各适合什么场景？](../questions/Q-8409.md) · [在线阅读](https://mianstack.com/question/q-8409) · **已有答案**
 
 <a id="topic-2"></a>
 ## 数组、字符串与哈希
@@ -730,7 +730,7 @@
 - [Q-0009 求数组的最大连续子数组和。](../questions/Q-0009.md) · [在线阅读](https://mianstack.com/question/q-0009) · **已有答案**
 - [Q-0043 用给定集合中的数字组成小于 n 的最大数，数字可以重复使用。](../questions/Q-0043.md) · [在线阅读](https://mianstack.com/question/q-0043) · **已有答案**
 - [Q-0091 求最长无重复字符子串的长度。](../questions/Q-0091.md) · [在线阅读](https://mianstack.com/question/q-0091) · **已有答案**
-- [Q-0142 合并重叠区间。](../questions/Q-0142.md) · [在线阅读](https://mianstack.com/question/q-0142)
+- [Q-0142 合并重叠区间。](../questions/Q-0142.md) · [在线阅读](https://mianstack.com/question/q-0142) · **已有答案**
 - [Q-0153 从多用户 JSON 字符串中筛选年龄不小于 30 岁的姓名。](../questions/Q-0153.md) · [在线阅读](https://mianstack.com/question/q-0153)
 - [Q-0154 求最长回文子串。](../questions/Q-0154.md) · [在线阅读](https://mianstack.com/question/q-0154) · **已有答案**
 - [Q-0293 HashMap 的原理是什么？](../questions/Q-0293.md) · [在线阅读](https://mianstack.com/question/q-0293) · **已有答案**
@@ -743,7 +743,7 @@
 - [Q-0969 布隆过滤器在项目中如何使用，判断存在或不存在时业务如何处理？](../questions/Q-0969.md) · [在线阅读](https://mianstack.com/question/q-0969) · **已有答案**
 - [Q-0985 统计数组中下标不同且元素和为 k 倍数的无序对数。](../questions/Q-0985.md) · [在线阅读](https://mianstack.com/question/q-0985)
 - [Q-10164 内存受限时，如何对 20 亿个 QQ 号快速去重？](../questions/Q-10164.md) · [在线阅读](https://mianstack.com/question/q-10164)
-- [Q-1081 求字符串数组最长公共前缀，处理空数组和无公共前缀情况。](../questions/Q-1081.md) · [在线阅读](https://mianstack.com/question/q-1081)
+- [Q-1081 求字符串数组最长公共前缀，处理空数组和无公共前缀情况。](../questions/Q-1081.md) · [在线阅读](https://mianstack.com/question/q-1081) · **已有答案**
 - [Q-10820 找出数组中两个只出现一次的数字，并给出两种解法。](../questions/Q-10820.md) · [在线阅读](https://mianstack.com/question/q-10820)
 - [Q-10948 如何实现按 Key 插入顺序迭代的哈希表？](../questions/Q-10948.md) · [在线阅读](https://mianstack.com/question/q-10948)
 - [Q-11802 求数组中相同数字连续出现的最大次数。](../questions/Q-11802.md) · [在线阅读](https://mianstack.com/question/q-11802)
@@ -811,7 +811,7 @@
 - [Q-1872 合并两个区间。](../questions/Q-1872.md) · [在线阅读](https://mianstack.com/question/q-1872)
 - [Q-18816 求多个数组的交集。](../questions/Q-18816.md) · [在线阅读](https://mianstack.com/question/q-18816)
 - [Q-19504 实现按句子边界切分文本的函数，使每块不超过给定最大长度。](../questions/Q-19504.md) · [在线阅读](https://mianstack.com/question/q-19504)
-- [Q-1967 按嵌套重复规则解码字符串，例如 3\[ab2\[c\]\]。](../questions/Q-1967.md) · [在线阅读](https://mianstack.com/question/q-1967)
+- [Q-1967 按嵌套重复规则解码字符串，例如 3\[ab2\[c\]\]。](../questions/Q-1967.md) · [在线阅读](https://mianstack.com/question/q-1967) · **已有答案**
 - [Q-20903 将数字整数部分按千分位添加逗号分隔符。](../questions/Q-20903.md) · [在线阅读](https://mianstack.com/question/q-20903)
 - [Q-2096 为包含小数的输入添加千位分隔符。](../questions/Q-2096.md) · [在线阅读](https://mianstack.com/question/q-2096)
 - [Q-21233 不使用临时变量交换两个整数，可以怎样实现，各有什么限制？](../questions/Q-21233.md) · [在线阅读](https://mianstack.com/question/q-21233)
@@ -829,7 +829,7 @@
 - [Q-24334 如何找出数组中相加等于目标值的两个下标？](../questions/Q-24334.md) · [在线阅读](https://mianstack.com/question/q-24334)
 - [Q-24347 怎样按顺时针螺旋顺序遍历二维数组？](../questions/Q-24347.md) · [在线阅读](https://mianstack.com/question/q-24347)
 - [Q-2446 求每个元素出现次数最多为 K 的最长子数组。](../questions/Q-2446.md) · [在线阅读](https://mianstack.com/question/q-2446)
-- [Q-2459 实现大数相加。](../questions/Q-2459.md) · [在线阅读](https://mianstack.com/question/q-2459)
+- [Q-2459 实现大数相加。](../questions/Q-2459.md) · [在线阅读](https://mianstack.com/question/q-2459) · **已有答案**
 - [Q-2460 实现大数乘法。](../questions/Q-2460.md) · [在线阅读](https://mianstack.com/question/q-2460)
 - [Q-25213 如何用二维前缀和实现不可变矩阵的子矩形求和？](../questions/Q-25213.md) · [在线阅读](https://mianstack.com/question/q-25213)
 - [Q-25215 允许最多翻转 K 个 0 时，如何求最长连续 1 的长度？](../questions/Q-25215.md) · [在线阅读](https://mianstack.com/question/q-25215)
@@ -848,7 +848,7 @@
 - [Q-26094 输出数组里出现至少两次的元素，每个重复元素只输出一次。](../questions/Q-26094.md) · [在线阅读](https://mianstack.com/question/q-26094)
 - [Q-26153 怎样从一组字符串中高效查找某个指定字符串？](../questions/Q-26153.md) · [在线阅读](https://mianstack.com/question/q-26153)
 - [Q-2622 统计字符串中连续相同字符。](../questions/Q-2622.md) · [在线阅读](https://mianstack.com/question/q-2622)
-- [Q-2623 将扁平评论数组整理成树形结构。](../questions/Q-2623.md) · [在线阅读](https://mianstack.com/question/q-2623)
+- [Q-2623 将扁平评论数组整理成树形结构。](../questions/Q-2623.md) · [在线阅读](https://mianstack.com/question/q-2623) · **已有答案**
 - [Q-26270 编写函数，统计给定字符串在文本中出现的次数。](../questions/Q-26270.md) · [在线阅读](https://mianstack.com/question/q-26270)
 - [Q-2629 合并有序数组。](../questions/Q-2629.md) · [在线阅读](https://mianstack.com/question/q-2629) · **已有答案**
 - [Q-26374 在全 0 方阵中用 1 填出一个内切圆。](../questions/Q-26374.md) · [在线阅读](https://mianstack.com/question/q-26374)
@@ -861,7 +861,7 @@
 - [Q-27320 怎样求整数数组中出现次数超过一半的元素？](../questions/Q-27320.md) · [在线阅读](https://mianstack.com/question/q-27320)
 - [Q-27886 如何判断一个字符串是否包含另一个字符串的任意排列？](../questions/Q-27886.md) · [在线阅读](https://mianstack.com/question/q-27886)
 - [Q-28023 接雨水问题如何分别用暴力法和双指针实现？](../questions/Q-28023.md) · [在线阅读](https://mianstack.com/question/q-28023)
-- [Q-2803 计算接雨水总量。](../questions/Q-2803.md) · [在线阅读](https://mianstack.com/question/q-2803)
+- [Q-2803 计算接雨水总量。](../questions/Q-2803.md) · [在线阅读](https://mianstack.com/question/q-2803) · **已有答案**
 - [Q-28259 如何按螺旋顺序遍历 N×N 矩阵？](../questions/Q-28259.md) · [在线阅读](https://mianstack.com/question/q-28259)
 - [Q-28359 怎样按螺旋顺序输出二维矩阵的所有元素？](../questions/Q-28359.md) · [在线阅读](https://mianstack.com/question/q-28359)
 - [Q-28471 如何用保持插入顺序的 Map 实现 O(1) 的 LRU 缓存？](../questions/Q-28471.md) · [在线阅读](https://mianstack.com/question/q-28471)
@@ -880,9 +880,9 @@
 - [Q-33814 如何求最长无重复字符子串的长度？](../questions/Q-33814.md) · [在线阅读](https://mianstack.com/question/q-33814)
 - [Q-33858 怎样用 C++ 求最长无重复字符子串的长度？](../questions/Q-33858.md) · [在线阅读](https://mianstack.com/question/q-33858)
 - [Q-34013 怎样求字符串数组的最长公共前缀？](../questions/Q-34013.md) · [在线阅读](https://mianstack.com/question/q-34013)
-- [Q-3625 求两数之和。](../questions/Q-3625.md) · [在线阅读](https://mianstack.com/question/q-3625)
+- [Q-3625 求两数之和。](../questions/Q-3625.md) · [在线阅读](https://mianstack.com/question/q-3625) · **已有答案**
 - [Q-3659 给定浮点数组，如何取整使总变化量最小？](../questions/Q-3659.md) · [在线阅读](https://mianstack.com/question/q-3659)
-- [Q-3671 发生哈希冲突时有哪些解决方法？](../questions/Q-3671.md) · [在线阅读](https://mianstack.com/question/q-3671)
+- [Q-3671 发生哈希冲突时有哪些解决方法？](../questions/Q-3671.md) · [在线阅读](https://mianstack.com/question/q-3671) · **已有答案**
 - [Q-3679 实现三数之和，并去除重复结果。](../questions/Q-3679.md) · [在线阅读](https://mianstack.com/question/q-3679)
 - [Q-36939 如何判断字符串能否由一个子串重复拼接得到？](../questions/Q-36939.md) · [在线阅读](https://mianstack.com/question/q-36939)
 - [Q-36978 怎样把字符串转换成带符号的整数？](../questions/Q-36978.md) · [在线阅读](https://mianstack.com/question/q-36978)
@@ -908,7 +908,7 @@
 - [Q-39201 怎样反转字符串？](../questions/Q-39201.md) · [在线阅读](https://mianstack.com/question/q-39201)
 - [Q-39374 数组中其余数字均出现 k 次，怎样找出只出现一次的数？](../questions/Q-39374.md) · [在线阅读](https://mianstack.com/question/q-39374)
 - [Q-39384 数组中其余元素出现两次，怎样找出只出现一次的数？](../questions/Q-39384.md) · [在线阅读](https://mianstack.com/question/q-39384)
-- [Q-3943 求和为 K 的连续子数组数量。](../questions/Q-3943.md) · [在线阅读](https://mianstack.com/question/q-3943)
+- [Q-3943 求和为 K 的连续子数组数量。](../questions/Q-3943.md) · [在线阅读](https://mianstack.com/question/q-3943) · **已有答案**
 - [Q-39511 原地删除数组中等于 val 的元素，将其余元素移到数组前部。](../questions/Q-39511.md) · [在线阅读](https://mianstack.com/question/q-39511)
 - [Q-39568 什么是哈希表？](../questions/Q-39568.md) · [在线阅读](https://mianstack.com/question/q-39568)
 - [Q-39633 怎样比较两个分段的版本号？](../questions/Q-39633.md) · [在线阅读](https://mianstack.com/question/q-39633)
@@ -937,7 +937,7 @@
 - [Q-4251 找出数组中出现次数超过三分之一的所有元素。](../questions/Q-4251.md) · [在线阅读](https://mianstack.com/question/q-4251)
 - [Q-42742 把整数转换为罗马数字（LeetCode 12）。](../questions/Q-42742.md) · [在线阅读](https://mianstack.com/question/q-42742)
 - [Q-4298 如何在 O(n) 时间内找到给定数字的下一个更大排列？](../questions/Q-4298.md) · [在线阅读](https://mianstack.com/question/q-4298)
-- [Q-4300 用滑动窗口求和至少为目标值的最短连续子数组。](../questions/Q-4300.md) · [在线阅读](https://mianstack.com/question/q-4300)
+- [Q-4300 用滑动窗口求和至少为目标值的最短连续子数组。](../questions/Q-4300.md) · [在线阅读](https://mianstack.com/question/q-4300) · **已有答案**
 - [Q-43064 一千万个插槽中，怎样快速查询某个插槽是否有值？](../questions/Q-43064.md) · [在线阅读](https://mianstack.com/question/q-43064)
 - [Q-43324 最长无重复字符子串解法中，滑动窗口左指针收缩表示什么？](../questions/Q-43324.md) · [在线阅读](https://mianstack.com/question/q-43324)
 - [Q-43739 有大量区间时，怎样高效查找包含指定值的区间？](../questions/Q-43739.md) · [在线阅读](https://mianstack.com/question/q-43739)
@@ -1069,7 +1069,7 @@
 - [Q-55536 允许修改原数组时，怎样在线性时间、常数空间下统计无序数组元素频率？](../questions/Q-55536.md) · [在线阅读](https://mianstack.com/question/q-55536)
 - [Q-6040 读取文本中的 3×3 井字棋棋盘，判断当前玩家是否获胜。](../questions/Q-6040.md) · [在线阅读](https://mianstack.com/question/q-6040)
 - [Q-6046 求两个有序列表的相同元素，并分析时间与空间复杂度。](../questions/Q-6046.md) · [在线阅读](https://mianstack.com/question/q-6046)
-- [Q-6197 求包含目标字符串全部字符的最小覆盖子串。](../questions/Q-6197.md) · [在线阅读](https://mianstack.com/question/q-6197)
+- [Q-6197 求包含目标字符串全部字符的最小覆盖子串。](../questions/Q-6197.md) · [在线阅读](https://mianstack.com/question/q-6197) · **已有答案**
 - [Q-6223 返回所有和为 K 的连续子数组区间。](../questions/Q-6223.md) · [在线阅读](https://mianstack.com/question/q-6223)
 - [Q-6304 求两幅图像差异区域的最小轴对齐包围矩形。](../questions/Q-6304.md) · [在线阅读](https://mianstack.com/question/q-6304)
 - [Q-6316 字符串如何表示字符或编码单元，索引与切片有哪些边界？](../questions/Q-6316.md) · [在线阅读](https://mianstack.com/question/q-6316)
@@ -1084,7 +1084,7 @@
 - [Q-6341 实现 KMP 字符串匹配。](../questions/Q-6341.md) · [在线阅读](https://mianstack.com/question/q-6341)
 - [Q-6637 实现大数减法。](../questions/Q-6637.md) · [在线阅读](https://mianstack.com/question/q-6637)
 - [Q-6678 统计数组中两数之和为目标值的配对数量。](../questions/Q-6678.md) · [在线阅读](https://mianstack.com/question/q-6678)
-- [Q-6679 反转字符串中单词的整体顺序。](../questions/Q-6679.md) · [在线阅读](https://mianstack.com/question/q-6679)
+- [Q-6679 反转字符串中单词的整体顺序。](../questions/Q-6679.md) · [在线阅读](https://mianstack.com/question/q-6679) · **已有答案**
 - [Q-6681 将字符串中的连续空格压缩为一个。](../questions/Q-6681.md) · [在线阅读](https://mianstack.com/question/q-6681)
 - [Q-6682 求两个数组的交集。](../questions/Q-6682.md) · [在线阅读](https://mianstack.com/question/q-6682)
 - [Q-6683 原地将数组向右旋转 K 位。](../questions/Q-6683.md) · [在线阅读](https://mianstack.com/question/q-6683)
@@ -1110,7 +1110,7 @@
 - [Q-6769 计算两个整数的汉明距离。](../questions/Q-6769.md) · [在线阅读](https://mianstack.com/question/q-6769)
 - [Q-6783 不用除法与取余实现整数商和余数。](../questions/Q-6783.md) · [在线阅读](https://mianstack.com/question/q-6783)
 - [Q-6801 判断多个矩形能否无重叠、无空隙地恰好覆盖一个矩形。](../questions/Q-6801.md) · [在线阅读](https://mianstack.com/question/q-6801)
-- [Q-7942 实现字符串反转，并处理空串、长度和边界情况。](../questions/Q-7942.md) · [在线阅读](https://mianstack.com/question/q-7942)
+- [Q-7942 实现字符串反转，并处理空串、长度和边界情况。](../questions/Q-7942.md) · [在线阅读](https://mianstack.com/question/q-7942) · **已有答案**
 - [Q-7949 求数组中的最大值。](../questions/Q-7949.md) · [在线阅读](https://mianstack.com/question/q-7949)
 - [Q-8419 输出字符串中所有长度最长的回文子串。](../questions/Q-8419.md) · [在线阅读](https://mianstack.com/question/q-8419)
 - [Q-8694 实现字符串转 long，处理加减符号、0x 前缀与溢出。](../questions/Q-8694.md) · [在线阅读](https://mianstack.com/question/q-8694)
@@ -1136,7 +1136,7 @@
 - [Q-10855 链表如何按条件或指定值查找数据？](../questions/Q-10855.md) · [在线阅读](https://mianstack.com/question/q-10855)
 - [Q-10951 给定括号字符串，最少补充多少个括号才能使其有效？](../questions/Q-10951.md) · [在线阅读](https://mianstack.com/question/q-10951)
 - [Q-10986 按规则删除字符串中的 B 和 AC，并返回处理后的字符串。](../questions/Q-10986.md) · [在线阅读](https://mianstack.com/question/q-10986)
-- [Q-1122 判断括号字符串是否有效。](../questions/Q-1122.md) · [在线阅读](https://mianstack.com/question/q-1122)
+- [Q-1122 判断括号字符串是否有效。](../questions/Q-1122.md) · [在线阅读](https://mianstack.com/question/q-1122) · **已有答案**
 - [Q-11679 单链表存在环时，如何在 O(1) 额外空间内求环长？](../questions/Q-11679.md) · [在线阅读](https://mianstack.com/question/q-11679)
 - [Q-1192 反转链表。](../questions/Q-1192.md) · [在线阅读](https://mianstack.com/question/q-1192) · **已有答案**
 - [Q-12491 每 K 个节点一组反转链表，最后不足 K 个节点也反转。](../questions/Q-12491.md) · [在线阅读](https://mianstack.com/question/q-12491)
@@ -1180,15 +1180,15 @@
 - [Q-25765 栈的访问规则是什么，底层可以用哪些结构实现？](../questions/Q-25765.md) · [在线阅读](https://mianstack.com/question/q-25765)
 - [Q-25766 如何使用归并排序对链表排序？](../questions/Q-25766.md) · [在线阅读](https://mianstack.com/question/q-25766)
 - [Q-26146 删除单链表的倒数第 N 个节点。](../questions/Q-26146.md) · [在线阅读](https://mianstack.com/question/q-26146)
-- [Q-2643 每 K 个节点一组翻转链表。](../questions/Q-2643.md) · [在线阅读](https://mianstack.com/question/q-2643)
+- [Q-2643 每 K 个节点一组翻转链表。](../questions/Q-2643.md) · [在线阅读](https://mianstack.com/question/q-2643) · **已有答案**
 - [Q-2724 找出两个链表的相交节点。](../questions/Q-2724.md) · [在线阅读](https://mianstack.com/question/q-2724)
-- [Q-2725 合并两个有序链表。](../questions/Q-2725.md) · [在线阅读](https://mianstack.com/question/q-2725)
+- [Q-2725 合并两个有序链表。](../questions/Q-2725.md) · [在线阅读](https://mianstack.com/question/q-2725) · **已有答案**
 - [Q-27326 怎样实现支持超时自动删除的 LRU 缓存？](../questions/Q-27326.md) · [在线阅读](https://mianstack.com/question/q-27326)
 - [Q-27339 如何删除有序链表中所有出现过重复值的节点？](../questions/Q-27339.md) · [在线阅读](https://mianstack.com/question/q-27339)
 - [Q-2758 如何实现 LRU 缓存，并保证查询与更新的效率？](../questions/Q-2758.md) · [在线阅读](https://mianstack.com/question/q-2758) · **已有答案**
 - [Q-27652 怎样合并有序链表？](../questions/Q-27652.md) · [在线阅读](https://mianstack.com/question/q-27652)
 - [Q-27961 怎样按每 K 个节点一组反转链表，最后不足 K 个的节点保持原序？](../questions/Q-27961.md) · [在线阅读](https://mianstack.com/question/q-27961)
-- [Q-2809 数组与链表有什么区别？](../questions/Q-2809.md) · [在线阅读](https://mianstack.com/question/q-2809)
+- [Q-2809 数组与链表有什么区别？](../questions/Q-2809.md) · [在线阅读](https://mianstack.com/question/q-2809) · **已有答案**
 - [Q-2821 计算每日温度中下一次更高温度的等待天数。](../questions/Q-2821.md) · [在线阅读](https://mianstack.com/question/q-2821)
 - [Q-32839 怎样在链表中找距离尾节点为 N 的节点？](../questions/Q-32839.md) · [在线阅读](https://mianstack.com/question/q-32839)
 - [Q-32907 用 Python 列表实现栈，完成入栈和出栈。](../questions/Q-32907.md) · [在线阅读](https://mianstack.com/question/q-32907)
@@ -1199,7 +1199,7 @@
 - [Q-33600 如何判断链表是否包含环？](../questions/Q-33600.md) · [在线阅读](https://mianstack.com/question/q-33600)
 - [Q-3366 使用双指针实现链表相加。](../questions/Q-3366.md) · [在线阅读](https://mianstack.com/question/q-3366)
 - [Q-3560 把两个无序链表合并为一个有序链表。](../questions/Q-3560.md) · [在线阅读](https://mianstack.com/question/q-3560)
-- [Q-3662 用链表实现两数相加。](../questions/Q-3662.md) · [在线阅读](https://mianstack.com/question/q-3662)
+- [Q-3662 用链表实现两数相加。](../questions/Q-3662.md) · [在线阅读](https://mianstack.com/question/q-3662) · **已有答案**
 - [Q-37313 给定两条数字链表，怎样求两数之和？](../questions/Q-37313.md) · [在线阅读](https://mianstack.com/question/q-37313)
 - [Q-38118 给定入栈与出栈序列，如何判断出栈序列是否合法？](../questions/Q-38118.md) · [在线阅读](https://mianstack.com/question/q-38118)
 - [Q-38204 怎样实现链表对折？](../questions/Q-38204.md) · [在线阅读](https://mianstack.com/question/q-38204)
@@ -1216,7 +1216,7 @@
 - [Q-39663 用 O(1) 额外空间合并两个有序链表。](../questions/Q-39663.md) · [在线阅读](https://mianstack.com/question/q-39663)
 - [Q-39664 手写一个 LRU 缓存。](../questions/Q-39664.md) · [在线阅读](https://mianstack.com/question/q-39664)
 - [Q-40181 怎样判断字符串中的括号组合是否合法？](../questions/Q-40181.md) · [在线阅读](https://mianstack.com/question/q-40181)
-- [Q-4021 如何为 LRU 缓存增加泛型支持和过期时间？](../questions/Q-4021.md) · [在线阅读](https://mianstack.com/question/q-4021)
+- [Q-4021 如何为 LRU 缓存增加泛型支持和过期时间？](../questions/Q-4021.md) · [在线阅读](https://mianstack.com/question/q-4021) · **已有答案**
 - [Q-40611 怎样化简含有点号、双点号及重复斜杠的 Linux 路径？](../questions/Q-40611.md) · [在线阅读](https://mianstack.com/question/q-40611)
 - [Q-40687 如何实现 LRU 缓存？](../questions/Q-40687.md) · [在线阅读](https://mianstack.com/question/q-40687)
 - [Q-41064 如何合并两条有序链表？](../questions/Q-41064.md) · [在线阅读](https://mianstack.com/question/q-41064)
@@ -1224,7 +1224,7 @@
 - [Q-4123 如何实现 LFU 缓存，并保证关键操作的复杂度？](../questions/Q-4123.md) · [在线阅读](https://mianstack.com/question/q-4123)
 - [Q-4137 将链表向右旋转 k 个位置。](../questions/Q-4137.md) · [在线阅读](https://mianstack.com/question/q-4137)
 - [Q-41377 常见链表类型有哪些，操作复杂度有什么差异？](../questions/Q-41377.md) · [在线阅读](https://mianstack.com/question/q-41377)
-- [Q-4170 合并 K 个升序链表。](../questions/Q-4170.md) · [在线阅读](https://mianstack.com/question/q-4170)
+- [Q-4170 合并 K 个升序链表。](../questions/Q-4170.md) · [在线阅读](https://mianstack.com/question/q-4170) · **已有答案**
 - [Q-43626 实现双向链表需要维护哪些结构？](../questions/Q-43626.md) · [在线阅读](https://mianstack.com/question/q-43626)
 - [Q-43627 双向链表插入和删除时，怎样保证指针更新正确？](../questions/Q-43627.md) · [在线阅读](https://mianstack.com/question/q-43627)
 - [Q-43696 栈和队列的删除操作复杂度怎样分析？](../questions/Q-43696.md) · [在线阅读](https://mianstack.com/question/q-43696)
@@ -1273,7 +1273,7 @@
 - [Q-55293 统计合法括号串中内部长度能被 k 整除的匹配括号对。](../questions/Q-55293.md) · [在线阅读](https://mianstack.com/question/q-55293)
 - [Q-55390 链表的头插法与尾插法有什么区别？](../questions/Q-55390.md) · [在线阅读](https://mianstack.com/question/q-55390)
 - [Q-6174 给定输入和输出字符串，判断栈、队列或两者能否产生该输出顺序。](../questions/Q-6174.md) · [在线阅读](https://mianstack.com/question/q-6174)
-- [Q-6188 求固定长度滑动窗口的最大值。](../questions/Q-6188.md) · [在线阅读](https://mianstack.com/question/q-6188)
+- [Q-6188 求固定长度滑动窗口的最大值。](../questions/Q-6188.md) · [在线阅读](https://mianstack.com/question/q-6188) · **已有答案**
 - [Q-6220 只给定单链表中的节点指针，如何删除该节点？](../questions/Q-6220.md) · [在线阅读](https://mianstack.com/question/q-6220)
 - [Q-6317 求单链表的中间节点。](../questions/Q-6317.md) · [在线阅读](https://mianstack.com/question/q-6317)
 - [Q-6318 循环队列如何利用环形下标复用有界空间？](../questions/Q-6318.md) · [在线阅读](https://mianstack.com/question/q-6318)
@@ -1292,14 +1292,14 @@
 - [Q-7762 反转单链表从第 n 到第 m 个节点的区间。](../questions/Q-7762.md) · [在线阅读](https://mianstack.com/question/q-7762)
 - [Q-7916 链表是什么，节点如何组织数据及前后关系？](../questions/Q-7916.md) · [在线阅读](https://mianstack.com/question/q-7916)
 - [Q-8102 删除排序链表中所有重复出现的值对应的节点。](../questions/Q-8102.md) · [在线阅读](https://mianstack.com/question/q-8102)
-- [Q-8359 将链表节点两两交换，并说明空链表和单节点的处理。](../questions/Q-8359.md) · [在线阅读](https://mianstack.com/question/q-8359)
+- [Q-8359 将链表节点两两交换，并说明空链表和单节点的处理。](../questions/Q-8359.md) · [在线阅读](https://mianstack.com/question/q-8359) · **已有答案**
 
 <a id="topic-4"></a>
 ## 树、图与遍历
 
 - [Q-0069 实现二叉树的层序遍历。](../questions/Q-0069.md) · [在线阅读](https://mianstack.com/question/q-0069) · **已有答案**
-- [Q-0216 翻转二叉树。](../questions/Q-0216.md) · [在线阅读](https://mianstack.com/question/q-0216)
-- [Q-0217 二叉树前序、中序、后序遍历有什么区别和应用场景？](../questions/Q-0217.md) · [在线阅读](https://mianstack.com/question/q-0217)
+- [Q-0216 翻转二叉树。](../questions/Q-0216.md) · [在线阅读](https://mianstack.com/question/q-0216) · **已有答案**
+- [Q-0217 二叉树前序、中序、后序遍历有什么区别和应用场景？](../questions/Q-0217.md) · [在线阅读](https://mianstack.com/question/q-0217) · **已有答案**
 - [Q-0461 求有向图的拓扑序。](../questions/Q-0461.md) · [在线阅读](https://mianstack.com/question/q-0461) · **已有答案**
 - [Q-0500 物流场景存在多条路径时，如何选择能在 48 小时内到达的路径？](../questions/Q-0500.md) · [在线阅读](https://mianstack.com/question/q-0500)
 - [Q-0553 在二叉搜索树中寻找第 k 小元素。](../questions/Q-0553.md) · [在线阅读](https://mianstack.com/question/q-0553)
@@ -1313,7 +1313,7 @@
 - [Q-11068 给定 0 可通行、1 为障碍的二维网格，求指定起点到终点的最短距离。](../questions/Q-11068.md) · [在线阅读](https://mianstack.com/question/q-11068)
 - [Q-11572 从 0 出发每步右跳 a 或左跳 b，避开负数和禁点，求到 x 的最少步数。](../questions/Q-11572.md) · [在线阅读](https://mianstack.com/question/q-11572)
 - [Q-11694 如何统计单入口、单出口 DAG 中从入口到出口的不同路径数？](../questions/Q-11694.md) · [在线阅读](https://mianstack.com/question/q-11694)
-- [Q-12139 求二叉树的最大宽度，计入每层首末节点之间的空位。](../questions/Q-12139.md) · [在线阅读](https://mianstack.com/question/q-12139)
+- [Q-12139 求二叉树的最大宽度，计入每层首末节点之间的空位。](../questions/Q-12139.md) · [在线阅读](https://mianstack.com/question/q-12139) · **已有答案**
 - [Q-12208 给定整数 n，按字典序返回 1 到 n 的全部整数。](../questions/Q-12208.md) · [在线阅读](https://mianstack.com/question/q-12208)
 - [Q-12555 给定二叉搜索树，返回任意两个不同节点值之间的最小绝对差。](../questions/Q-12555.md) · [在线阅读](https://mianstack.com/question/q-12555)
 - [Q-12600 给定带耗时的任务和依赖边，如何判环、求最短完成时间与关键路径，并输出可并行的拓扑批次？](../questions/Q-12600.md) · [在线阅读](https://mianstack.com/question/q-12600)
@@ -1323,7 +1323,7 @@
 - [Q-14547 统计子岛屿数量。](../questions/Q-14547.md) · [在线阅读](https://mianstack.com/question/q-14547)
 - [Q-14665 求二叉树中相邻节点值必须相同的最大节点和路径。](../questions/Q-14665.md) · [在线阅读](https://mianstack.com/question/q-14665)
 - [Q-14697 用层序遍历实现二叉树的左视图。](../questions/Q-14697.md) · [在线阅读](https://mianstack.com/question/q-14697)
-- [Q-15969 分别用递归和非递归方式实现二叉树中序遍历。](../questions/Q-15969.md) · [在线阅读](https://mianstack.com/question/q-15969)
+- [Q-15969 分别用递归和非递归方式实现二叉树中序遍历。](../questions/Q-15969.md) · [在线阅读](https://mianstack.com/question/q-15969) · **已有答案**
 - [Q-16076 给定 n 个矩形，求去除重叠后的总面积。](../questions/Q-16076.md) · [在线阅读](https://mianstack.com/question/q-16076)
 - [Q-16193 实现支持加、减、乘、除、指数和阶乘的表达式树。](../questions/Q-16193.md) · [在线阅读](https://mianstack.com/question/q-16193)
 - [Q-16196 如何统计复杂 JSON 叶子节点中满足指定字段条件的个数？](../questions/Q-16196.md) · [在线阅读](https://mianstack.com/question/q-16196)
@@ -1347,7 +1347,7 @@
 - [Q-20452 给定课程依赖关系，输出所有无法完成的课程节点。](../questions/Q-20452.md) · [在线阅读](https://mianstack.com/question/q-20452)
 - [Q-20908 不用递归，求二叉树中两个节点的最近公共祖先。](../questions/Q-20908.md) · [在线阅读](https://mianstack.com/question/q-20908)
 - [Q-21212 完全二叉树是什么，有哪些结构特点？](../questions/Q-21212.md) · [在线阅读](https://mianstack.com/question/q-21212)
-- [Q-2263 求二叉树的最近公共祖先。](../questions/Q-2263.md) · [在线阅读](https://mianstack.com/question/q-2263)
+- [Q-2263 求二叉树的最近公共祖先。](../questions/Q-2263.md) · [在线阅读](https://mianstack.com/question/q-2263) · **已有答案**
 - [Q-23552 二叉树的深度优先与广度优先遍历怎样实现？](../questions/Q-23552.md) · [在线阅读](https://mianstack.com/question/q-23552)
 - [Q-2390 实现二叉树前序遍历。](../questions/Q-2390.md) · [在线阅读](https://mianstack.com/question/q-2390)
 - [Q-2440 说明接雨水 II 的解题思路。](../questions/Q-2440.md) · [在线阅读](https://mianstack.com/question/q-2440)
@@ -1355,7 +1355,7 @@
 - [Q-2479 高度为 4 的平衡二叉树至少有多少节点？](../questions/Q-2479.md) · [在线阅读](https://mianstack.com/question/q-2479)
 - [Q-2484 最小生成树是什么，如何求解？](../questions/Q-2484.md) · [在线阅读](https://mianstack.com/question/q-2484)
 - [Q-25377 验证一棵二叉树是否为二叉搜索树。](../questions/Q-25377.md) · [在线阅读](https://mianstack.com/question/q-25377)
-- [Q-26105 求一棵二叉树中的最大路径和。](../questions/Q-26105.md) · [在线阅读](https://mianstack.com/question/q-26105)
+- [Q-26105 求一棵二叉树中的最大路径和。](../questions/Q-26105.md) · [在线阅读](https://mianstack.com/question/q-26105) · **已有答案**
 - [Q-26209 如何求无权二叉树中最长简单路径的长度？](../questions/Q-26209.md) · [在线阅读](https://mianstack.com/question/q-26209)
 - [Q-26273 图这种数据结构可以解决哪些问题？](../questions/Q-26273.md) · [在线阅读](https://mianstack.com/question/q-26273)
 - [Q-26282 红黑树是什么，它如何维持近似平衡？](../questions/Q-26282.md) · [在线阅读](https://mianstack.com/question/q-26282)
@@ -1371,17 +1371,17 @@
 - [Q-2882 判断二叉树中是否存在一条路径，节点值依次等于给定链表。](../questions/Q-2882.md) · [在线阅读](https://mianstack.com/question/q-2882)
 - [Q-2939 判断树 B 是否为树 A 的子树。](../questions/Q-2939.md) · [在线阅读](https://mianstack.com/question/q-2939)
 - [Q-2949 手写简单蒙特卡洛树搜索框架。](../questions/Q-2949.md) · [在线阅读](https://mianstack.com/question/q-2949)
-- [Q-2961 按螺旋顺序遍历矩阵。](../questions/Q-2961.md) · [在线阅读](https://mianstack.com/question/q-2961)
+- [Q-2961 按螺旋顺序遍历矩阵。](../questions/Q-2961.md) · [在线阅读](https://mianstack.com/question/q-2961) · **已有答案**
 - [Q-31578 什么是二叉搜索树，哪种遍历可以得到有序序列？](../questions/Q-31578.md) · [在线阅读](https://mianstack.com/question/q-31578)
 - [Q-31579 二叉搜索树的查找复杂度取决于什么？](../questions/Q-31579.md) · [在线阅读](https://mianstack.com/question/q-31579)
-- [Q-3158 根据前序和中序遍历重建二叉树。](../questions/Q-3158.md) · [在线阅读](https://mianstack.com/question/q-3158)
-- [Q-3197 红黑树是什么，如何保持平衡，其效率特点如何？](../questions/Q-3197.md) · [在线阅读](https://mianstack.com/question/q-3197)
+- [Q-3158 根据前序和中序遍历重建二叉树。](../questions/Q-3158.md) · [在线阅读](https://mianstack.com/question/q-3158) · **已有答案**
+- [Q-3197 红黑树是什么，如何保持平衡，其效率特点如何？](../questions/Q-3197.md) · [在线阅读](https://mianstack.com/question/q-3197) · **已有答案**
 - [Q-3201 用 DFS 输出 JSON 对象叶子节点的路径。](../questions/Q-3201.md) · [在线阅读](https://mianstack.com/question/q-3201)
 - [Q-32679 怎样查找二叉搜索树中的第 K 大节点？](../questions/Q-32679.md) · [在线阅读](https://mianstack.com/question/q-32679)
 - [Q-33238 求树上两点之间的最长路径。](../questions/Q-33238.md) · [在线阅读](https://mianstack.com/question/q-33238)
 - [Q-33446 生成 n 对括号的所有合法组合。](../questions/Q-33446.md) · [在线阅读](https://mianstack.com/question/q-33446)
 - [Q-33473 A*、RRT、人工势场法怎样进行路径规划，A* 和 Dijkstra 的差异在哪里？](../questions/Q-33473.md) · [在线阅读](https://mianstack.com/question/q-33473)
-- [Q-3362 实现二叉树的右视图。](../questions/Q-3362.md) · [在线阅读](https://mianstack.com/question/q-3362)
+- [Q-3362 实现二叉树的右视图。](../questions/Q-3362.md) · [在线阅读](https://mianstack.com/question/q-3362) · **已有答案**
 - [Q-34129 如何按锯齿形顺序遍历二叉树？](../questions/Q-34129.md) · [在线阅读](https://mianstack.com/question/q-34129)
 - [Q-37031 怎样遍历二叉树并列出所有根到叶的路径？](../questions/Q-37031.md) · [在线阅读](https://mianstack.com/question/q-37031)
 - [Q-37146 只知道树的先序和后序遍历，能确定中序吗？](../questions/Q-37146.md) · [在线阅读](https://mianstack.com/question/q-37146)
@@ -1463,7 +1463,7 @@
 - [Q-54372 怎样遍历一棵二叉树并输出所有节点的值？](../questions/Q-54372.md) · [在线阅读](https://mianstack.com/question/q-54372)
 - [Q-55191 怎样求出图中的最短路并输出具体路径？](../questions/Q-55191.md) · [在线阅读](https://mianstack.com/question/q-55191)
 - [Q-6045 判断二叉树 B 是否为二叉树 A 的子结构。](../questions/Q-6045.md) · [在线阅读](https://mianstack.com/question/q-6045)
-- [Q-6172 实现二叉树的锯齿形层序遍历。](../questions/Q-6172.md) · [在线阅读](https://mianstack.com/question/q-6172)
+- [Q-6172 实现二叉树的锯齿形层序遍历。](../questions/Q-6172.md) · [在线阅读](https://mianstack.com/question/q-6172) · **已有答案**
 - [Q-6176 在有向边输入次序和边权都严格递增的约束下，求最长可连接边序列。](../questions/Q-6176.md) · [在线阅读](https://mianstack.com/question/q-6176)
 - [Q-6221 判断八数码初始状态能否到达目标状态。](../questions/Q-6221.md) · [在线阅读](https://mianstack.com/question/q-6221)
 - [Q-6281 求二叉树所有根到叶路径表示的数字之和。](../questions/Q-6281.md) · [在线阅读](https://mianstack.com/question/q-6281)
@@ -1474,7 +1474,7 @@
 - [Q-6325 判断无向图是否为二分图。](../questions/Q-6325.md) · [在线阅读](https://mianstack.com/question/q-6325)
 - [Q-6340 用 Dijkstra 求非负权图的单源最短路径。](../questions/Q-6340.md) · [在线阅读](https://mianstack.com/question/q-6340)
 - [Q-6692 按对角线顺序遍历二维矩阵。](../questions/Q-6692.md) · [在线阅读](https://mianstack.com/question/q-6692)
-- [Q-6715 求二叉树的最大深度。](../questions/Q-6715.md) · [在线阅读](https://mianstack.com/question/q-6715)
+- [Q-6715 求二叉树的最大深度。](../questions/Q-6715.md) · [在线阅读](https://mianstack.com/question/q-6715) · **已有答案**
 - [Q-6716 在多叉树中查找指定值。](../questions/Q-6716.md) · [在线阅读](https://mianstack.com/question/q-6716)
 - [Q-6717 在二叉搜索树中查询指定值域内的节点。](../questions/Q-6717.md) · [在线阅读](https://mianstack.com/question/q-6717)
 - [Q-6718 将二叉树按前序顺序原地展开为链表。](../questions/Q-6718.md) · [在线阅读](https://mianstack.com/question/q-6718)
@@ -1500,7 +1500,7 @@
 <a id="topic-5"></a>
 ## 排序、查找与 Top-K
 
-- [Q-0198 跳表的结构和原理是什么？](../questions/Q-0198.md) · [在线阅读](https://mianstack.com/question/q-0198)
+- [Q-0198 跳表的结构和原理是什么？](../questions/Q-0198.md) · [在线阅读](https://mianstack.com/question/q-0198) · **已有答案**
 - [Q-0606 快速排序的分区、递归过程如何实现？](../questions/Q-0606.md) · [在线阅读](https://mianstack.com/question/q-0606) · **已有答案**
 - [Q-10456 从商品价格数组中选择恰好三件商品，使总价不超过预算且尽可能大。](../questions/Q-10456.md) · [在线阅读](https://mianstack.com/question/q-10456)
 - [Q-1073 冒泡排序如何工作？](../questions/Q-1073.md) · [在线阅读](https://mianstack.com/question/q-1073)
@@ -1546,10 +1546,10 @@
 - [Q-25512 如何从 100 个数中取最大的 5 个数？](../questions/Q-25512.md) · [在线阅读](https://mianstack.com/question/q-25512)
 - [Q-25719 如何在整数数据流中实时找出频率最高的 K 个元素？](../questions/Q-25719.md) · [在线阅读](https://mianstack.com/question/q-25719)
 - [Q-25949 归一化查询词后，按独立搜索用户数找出 Top K 查询词。](../questions/Q-25949.md) · [在线阅读](https://mianstack.com/question/q-25949)
-- [Q-2674 实现二分查找。](../questions/Q-2674.md) · [在线阅读](https://mianstack.com/question/q-2674)
+- [Q-2674 实现二分查找。](../questions/Q-2674.md) · [在线阅读](https://mianstack.com/question/q-2674) · **已有答案**
 - [Q-26808 如何找到由原数字各位构成的下一个更大整数（LeetCode 556）？](../questions/Q-26808.md) · [在线阅读](https://mianstack.com/question/q-26808)
 - [Q-27087 给定每行严格递增的矩阵，怎样找到第 K 大元素？](../questions/Q-27087.md) · [在线阅读](https://mianstack.com/question/q-27087)
-- [Q-2710 求数组中的第 k 大元素。](../questions/Q-2710.md) · [在线阅读](https://mianstack.com/question/q-2710)
+- [Q-2710 求数组中的第 k 大元素。](../questions/Q-2710.md) · [在线阅读](https://mianstack.com/question/q-2710) · **已有答案**
 - [Q-27142 怎样统计英文文本中频率最高的单词，忽略大小写和标点，并按字典序输出并列项？](../questions/Q-27142.md) · [在线阅读](https://mianstack.com/question/q-27142)
 - [Q-27558 快速排序的最好和最坏情况如何产生，时间复杂度分别是多少？](../questions/Q-27558.md) · [在线阅读](https://mianstack.com/question/q-27558)
 - [Q-27855 怎样维护整数数据流的实时中位数？](../questions/Q-27855.md) · [在线阅读](https://mianstack.com/question/q-27855)
@@ -1568,7 +1568,7 @@
 - [Q-33573 如何合并重叠的区间？](../questions/Q-33573.md) · [在线阅读](https://mianstack.com/question/q-33573)
 - [Q-34075 怎样手写堆排序？](../questions/Q-34075.md) · [在线阅读](https://mianstack.com/question/q-34075)
 - [Q-3591 求最短连续子数组，使排序它后整个数组有序。](../questions/Q-3591.md) · [在线阅读](https://mianstack.com/question/q-3591)
-- [Q-3629 统计数组逆序对数量，不能使用暴力算法。](../questions/Q-3629.md) · [在线阅读](https://mianstack.com/question/q-3629)
+- [Q-3629 统计数组逆序对数量，不能使用暴力算法。](../questions/Q-3629.md) · [在线阅读](https://mianstack.com/question/q-3629) · **已有答案**
 - [Q-37172 怎样在无重复元素的旋转升序数组中查找目标？](../questions/Q-37172.md) · [在线阅读](https://mianstack.com/question/q-37172)
 - [Q-37173 旋转数组含重复元素时还能用二分查找吗？](../questions/Q-37173.md) · [在线阅读](https://mianstack.com/question/q-37173)
 - [Q-37302 为超大数组选排序算法时要考虑什么？](../questions/Q-37302.md) · [在线阅读](https://mianstack.com/question/q-37302)
@@ -1671,18 +1671,18 @@
 - [Q-55558 怎样从每日百亿条查询日志中找出频次最高的 100 个搜索词？](../questions/Q-55558.md) · [在线阅读](https://mianstack.com/question/q-55558)
 - [Q-55572 什么是分治算法，哪些排序算法运用了分治？](../questions/Q-55572.md) · [在线阅读](https://mianstack.com/question/q-55572)
 - [Q-6050 将互动记录按加权热度降序排序、按内容去重并返回前 N 条。](../questions/Q-6050.md) · [在线阅读](https://mianstack.com/question/q-6050)
-- [Q-6184 查找两个有序数组的中位数。](../questions/Q-6184.md) · [在线阅读](https://mianstack.com/question/q-6184)
+- [Q-6184 查找两个有序数组的中位数。](../questions/Q-6184.md) · [在线阅读](https://mianstack.com/question/q-6184) · **已有答案**
 - [Q-6191 按有效性条件筛选记录，返回售价最低的前 K 条。](../questions/Q-6191.md) · [在线阅读](https://mianstack.com/question/q-6191)
 - [Q-6282 实现平方根计算并保留六位小数。](../questions/Q-6282.md) · [在线阅读](https://mianstack.com/question/q-6282)
 - [Q-6285 用二分查找判断整数是否为完全平方数。](../questions/Q-6285.md) · [在线阅读](https://mianstack.com/question/q-6285)
 - [Q-6301 插入排序如何维护有序前缀并原地实现？](../questions/Q-6301.md) · [在线阅读](https://mianstack.com/question/q-6301)
 - [Q-6321 实现归并排序并解释分治与合并过程。](../questions/Q-6321.md) · [在线阅读](https://mianstack.com/question/q-6321)
 - [Q-6322 二分答案如何利用单调可行性判断寻找最优阈值？](../questions/Q-6322.md) · [在线阅读](https://mianstack.com/question/q-6322)
-- [Q-6551 外排序如何在内存有限时排序超大数据？](../questions/Q-6551.md) · [在线阅读](https://mianstack.com/question/q-6551)
+- [Q-6551 外排序如何在内存有限时排序超大数据？](../questions/Q-6551.md) · [在线阅读](https://mianstack.com/question/q-6551) · **已有答案**
 - [Q-6641 合并多个有序数组。](../questions/Q-6641.md) · [在线阅读](https://mianstack.com/question/q-6641)
 - [Q-6662 给定会议发言时间段，找出无人发言的静默区间。](../questions/Q-6662.md) · [在线阅读](https://mianstack.com/question/q-6662)
 - [Q-6663 给定发言时间段，输出至少两人同时说话的区间。](../questions/Q-6663.md) · [在线阅读](https://mianstack.com/question/q-6663)
-- [Q-6694 在旋转有序数组中查找目标值。](../questions/Q-6694.md) · [在线阅读](https://mianstack.com/question/q-6694)
+- [Q-6694 在旋转有序数组中查找目标值。](../questions/Q-6694.md) · [在线阅读](https://mianstack.com/question/q-6694) · **已有答案**
 - [Q-6696 求旋转有序数组中的最小值。](../questions/Q-6696.md) · [在线阅读](https://mianstack.com/question/q-6696)
 - [Q-6705 求行列有序矩阵的第 K 小元素。](../questions/Q-6705.md) · [在线阅读](https://mianstack.com/question/q-6705)
 - [Q-6749 实现堆排序。](../questions/Q-6749.md) · [在线阅读](https://mianstack.com/question/q-6749)
@@ -1702,7 +1702,7 @@
 ## 动态规划、贪心与回溯
 
 - [Q-0020 求最长递增子序列。](../questions/Q-0020.md) · [在线阅读](https://mianstack.com/question/q-0020) · **已有答案**
-- [Q-0039 如何解决打家劫舍问题？](../questions/Q-0039.md) · [在线阅读](https://mianstack.com/question/q-0039)
+- [Q-0039 如何解决打家劫舍问题？](../questions/Q-0039.md) · [在线阅读](https://mianstack.com/question/q-0039) · **已有答案**
 - [Q-0092 如何计算两个字符串的编辑距离？](../questions/Q-0092.md) · [在线阅读](https://mianstack.com/question/q-0092) · **已有答案**
 - [Q-0106 如何解决买卖股票 II 问题？](../questions/Q-0106.md) · [在线阅读](https://mianstack.com/question/q-0106) · **已有答案**
 - [Q-0253 求凑出指定金额的最少硬币数，并比较 DFS 与动态规划。](../questions/Q-0253.md) · [在线阅读](https://mianstack.com/question/q-0253)
@@ -1710,7 +1710,7 @@
 - [Q-0518 买卖股票的最佳时机（仅一次交易）。](../questions/Q-0518.md) · [在线阅读](https://mianstack.com/question/q-0518) · **已有答案**
 - [Q-0519 买卖股票的最佳时机 III（最多两次交易）。](../questions/Q-0519.md) · [在线阅读](https://mianstack.com/question/q-0519)
 - [Q-0520 买卖股票的最佳时机 IV（最多 k 次交易）。](../questions/Q-0520.md) · [在线阅读](https://mianstack.com/question/q-0520)
-- [Q-0617 求两个序列的最长公共子序列。](../questions/Q-0617.md) · [在线阅读](https://mianstack.com/question/q-0617)
+- [Q-0617 求两个序列的最长公共子序列。](../questions/Q-0617.md) · [在线阅读](https://mianstack.com/question/q-0617) · **已有答案**
 - [Q-0771 数字 0–25 代表字母时，一串数字有多少种解码组合？](../questions/Q-0771.md) · [在线阅读](https://mianstack.com/question/q-0771)
 - [Q-0983 角色每秒先受伤后回血，可开启一段连续无敌且不能回血的技能，判断能否存活到战斗结束。](../questions/Q-0983.md) · [在线阅读](https://mianstack.com/question/q-0983) · **已有答案**
 - [Q-0984 机器人初始无钥匙，每开箱得一把，可反转传送带，判断能否开完并求最少反转次数。](../questions/Q-0984.md) · [在线阅读](https://mianstack.com/question/q-0984)
@@ -1727,7 +1727,7 @@
 - [Q-1237 给定金额和硬币种类，计算组成金额的方案数。](../questions/Q-1237.md) · [在线阅读](https://mianstack.com/question/q-1237)
 - [Q-12543 多把剑击杀怪兽后可获得新剑，如何求最多能击杀的怪兽数量？](../questions/Q-12543.md) · [在线阅读](https://mianstack.com/question/q-12543)
 - [Q-12820 买卖股票时每笔交易需要手续费，如何计算最大利润？](../questions/Q-12820.md) · [在线阅读](https://mianstack.com/question/q-12820)
-- [Q-1363 O(n) 求最长连续序列长度。](../questions/Q-1363.md) · [在线阅读](https://mianstack.com/question/q-1363)
+- [Q-1363 O(n) 求最长连续序列长度。](../questions/Q-1363.md) · [在线阅读](https://mianstack.com/question/q-1363) · **已有答案**
 - [Q-13802 打家劫舍 V 中，相邻同色房屋不能同时偷窃时，如何计算最大金额？](../questions/Q-13802.md) · [在线阅读](https://mianstack.com/question/q-13802)
 - [Q-13965 数组元素表示最大跳跃距离，求到达末尾所需的最少跳跃次数。](../questions/Q-13965.md) · [在线阅读](https://mianstack.com/question/q-13965)
 - [Q-14010 编程求解一个 9×9 数独。](../questions/Q-14010.md) · [在线阅读](https://mianstack.com/question/q-14010)
@@ -1736,7 +1736,7 @@
 - [Q-16295 从网格左上角走到右下角，只能向右或向下且部分格子有障碍，求不同路径数。](../questions/Q-16295.md) · [在线阅读](https://mianstack.com/question/q-16295)
 - [Q-16369 给定非负数组表示每个位置的最大跳跃长度，判断能否到达最后一个位置。](../questions/Q-16369.md) · [在线阅读](https://mianstack.com/question/q-16369)
 - [Q-16436 从含重复数的候选数组中找出和为目标值的所有不同组合，每个元素最多使用一次。](../questions/Q-16436.md) · [在线阅读](https://mianstack.com/question/q-16436)
-- [Q-1646 求全排列。](../questions/Q-1646.md) · [在线阅读](https://mianstack.com/question/q-1646)
+- [Q-1646 求全排列。](../questions/Q-1646.md) · [在线阅读](https://mianstack.com/question/q-1646) · **已有答案**
 - [Q-16553 每次可将字符串中的任意一个字符移到末尾，求变成目标字符串的最少次数，无法匹配时返回 -1。](../questions/Q-16553.md) · [在线阅读](https://mianstack.com/question/q-16553)
 - [Q-16639 有 K 个按钮，各自返回不同正态分布的奖励，怎样通过采样找出期望奖励最大的按钮？](../questions/Q-16639.md) · [在线阅读](https://mianstack.com/question/q-16639)
 - [Q-16795 允许数组含负数时，怎样判断能否分成两个元素和相等的子集？](../questions/Q-16795.md) · [在线阅读](https://mianstack.com/question/q-16795)
@@ -1778,15 +1778,15 @@
 - [Q-33040 求首尾相连的房屋中，在不能选相邻房屋时的最大收益。](../questions/Q-33040.md) · [在线阅读](https://mianstack.com/question/q-33040)
 - [Q-33055 求最长公共子序列并讨论解法的优化。](../questions/Q-33055.md) · [在线阅读](https://mianstack.com/question/q-33055)
 - [Q-33140 查找面积最大的正方形并返回左上角坐标。](../questions/Q-33140.md) · [在线阅读](https://mianstack.com/question/q-33140)
-- [Q-3433 解决爬楼梯问题。](../questions/Q-3433.md) · [在线阅读](https://mianstack.com/question/q-3433)
+- [Q-3433 解决爬楼梯问题。](../questions/Q-3433.md) · [在线阅读](https://mianstack.com/question/q-3433) · **已有答案**
 - [Q-3537 实现 0/1 背包。](../questions/Q-3537.md) · [在线阅读](https://mianstack.com/question/q-3537)
 - [Q-3538 0/1 背包同时受重量和体积约束时如何实现？](../questions/Q-3538.md) · [在线阅读](https://mianstack.com/question/q-3538)
 - [Q-3539 0/1 背包具有 n 个约束条件时如何实现？](../questions/Q-3539.md) · [在线阅读](https://mianstack.com/question/q-3539)
-- [Q-3680 实现电话号码的字母组合。](../questions/Q-3680.md) · [在线阅读](https://mianstack.com/question/q-3680)
+- [Q-3680 实现电话号码的字母组合。](../questions/Q-3680.md) · [在线阅读](https://mianstack.com/question/q-3680) · **已有答案**
 - [Q-37417 怎样判断字符串能否由字典中允许重复使用的单词拼接？](../questions/Q-37417.md) · [在线阅读](https://mianstack.com/question/q-37417)
 - [Q-37550 最长公共子串的动态规划解法怎样优化空间复杂度？](../questions/Q-37550.md) · [在线阅读](https://mianstack.com/question/q-37550)
 - [Q-37780 怎样求两个数组共有的最长连续子数组？](../questions/Q-37780.md) · [在线阅读](https://mianstack.com/question/q-37780)
-- [Q-38013 怎样判断字符串能否完全由字典中的单词拆分？](../questions/Q-38013.md) · [在线阅读](https://mianstack.com/question/q-38013)
+- [Q-38013 怎样判断字符串能否完全由字典中的单词拆分？](../questions/Q-38013.md) · [在线阅读](https://mianstack.com/question/q-38013) · **已有答案**
 - [Q-38024 怎样求一个整数数组的最大子数组和？](../questions/Q-38024.md) · [在线阅读](https://mianstack.com/question/q-38024)
 - [Q-38282 怎样求最长递增子序列？](../questions/Q-38282.md) · [在线阅读](https://mianstack.com/question/q-38282)
 - [Q-38529 递归与循环各有哪些特点？](../questions/Q-38529.md) · [在线阅读](https://mianstack.com/question/q-38529)
@@ -1798,7 +1798,7 @@
 - [Q-40232 怎样生成一组元素的全排列？](../questions/Q-40232.md) · [在线阅读](https://mianstack.com/question/q-40232)
 - [Q-40443 如何合并重叠区间？](../questions/Q-40443.md) · [在线阅读](https://mianstack.com/question/q-40443)
 - [Q-41004 不调用 next_permutation，怎样生成数组的全排列？](../questions/Q-41004.md) · [在线阅读](https://mianstack.com/question/q-41004)
-- [Q-4110 生成 n 对有效括号的所有组合。](../questions/Q-4110.md) · [在线阅读](https://mianstack.com/question/q-4110)
+- [Q-4110 生成 n 对有效括号的所有组合。](../questions/Q-4110.md) · [在线阅读](https://mianstack.com/question/q-4110) · **已有答案**
 - [Q-4133 什么是贪心算法，请举例说明其适用条件。](../questions/Q-4133.md) · [在线阅读](https://mianstack.com/question/q-4133)
 - [Q-42743 找出整数数组中所有不同的非递减子序列（LeetCode 491）。](../questions/Q-42743.md) · [在线阅读](https://mianstack.com/question/q-42743)
 - [Q-42749 计算同时掷出 n 个六面骰子后点数总和的概率分布。](../questions/Q-42749.md) · [在线阅读](https://mianstack.com/question/q-42749)
@@ -1896,7 +1896,7 @@
 - [Q-6334 分治与减治如何缩小问题，二分查找属于哪一类？](../questions/Q-6334.md) · [在线阅读](https://mianstack.com/question/q-6334)
 - [Q-6335 回溯如何维护搜索状态并通过剪枝枚举可行解？](../questions/Q-6335.md) · [在线阅读](https://mianstack.com/question/q-6335)
 - [Q-6336 动态规划如何设计状态、转移、初始化与计算顺序？](../questions/Q-6336.md) · [在线阅读](https://mianstack.com/question/q-6336)
-- [Q-6647 求两个字符串的最长公共子串。](../questions/Q-6647.md) · [在线阅读](https://mianstack.com/question/q-6647)
+- [Q-6647 求两个字符串的最长公共子串。](../questions/Q-6647.md) · [在线阅读](https://mianstack.com/question/q-6647) · **已有答案**
 - [Q-6689 将数字字符串切分为所有合法 IPv4 地址。](../questions/Q-6689.md) · [在线阅读](https://mianstack.com/question/q-6689)
 - [Q-6690 枚举数组中和为目标值的所有子序列。](../questions/Q-6690.md) · [在线阅读](https://mianstack.com/question/q-6690)
 - [Q-6701 求一对观光景点的最高得分。](../questions/Q-6701.md) · [在线阅读](https://mianstack.com/question/q-6701)
@@ -1951,7 +1951,7 @@
 - [Q-10963 实现带指数退避、抖动和幂等约束的有限重试器。](../questions/Q-10963.md) · [在线阅读](https://mianstack.com/question/q-10963)
 - [Q-10994 用 TypeScript 或 React 实现可递归展开收起的树形组件，并支持模糊搜索。](../questions/Q-10994.md) · [在线阅读](https://mianstack.com/question/q-10994)
 - [Q-11107 实现线程安全的定长 SSE 事件缓冲区。](../questions/Q-11107.md) · [在线阅读](https://mianstack.com/question/q-11107)
-- [Q-11164 实现 JavaScript 对象的深拷贝。](../questions/Q-11164.md) · [在线阅读](https://mianstack.com/question/q-11164)
+- [Q-11164 实现 JavaScript 对象的深拷贝。](../questions/Q-11164.md) · [在线阅读](https://mianstack.com/question/q-11164) · **已有答案**
 - [Q-11399 实现带工具依赖、并发配额、环检测与失败传播的调度器。](../questions/Q-11399.md) · [在线阅读](https://mianstack.com/question/q-11399)
 - [Q-11850 手写一个三层神经网络。](../questions/Q-11850.md) · [在线阅读](https://mianstack.com/question/q-11850)
 - [Q-11887 实现 MinMax 与 Percentile 量化校准。](../questions/Q-11887.md) · [在线阅读](https://mianstack.com/question/q-11887)
@@ -1985,7 +1985,7 @@
 - [Q-15911 用 CUDA 实现矩阵逐行 Top-1，并说明 Shared Memory 归约与多行优化。](../questions/Q-15911.md) · [在线阅读](https://mianstack.com/question/q-15911)
 - [Q-15930 用 CUDA 实现二维矩阵转置，并逐步优化性能。](../questions/Q-15930.md) · [在线阅读](https://mianstack.com/question/q-15930)
 - [Q-15944 实现线性注意力，并说明计算过程。](../questions/Q-15944.md) · [在线阅读](https://mianstack.com/question/q-15944)
-- [Q-15948 实现 Reduce 归约操作，并说明优化思路。](../questions/Q-15948.md) · [在线阅读](https://mianstack.com/question/q-15948)
+- [Q-15948 实现 Reduce 归约操作，并说明优化思路。](../questions/Q-15948.md) · [在线阅读](https://mianstack.com/question/q-15948) · **已有答案**
 - [Q-15970 用 Triton 或 CUDA 实现 LayerNorm。](../questions/Q-15970.md) · [在线阅读](https://mianstack.com/question/q-15970)
 - [Q-15971 用 C++ 实现支持类似 new Foo\[\] 与 delete\[\] 的内存池。](../questions/Q-15971.md) · [在线阅读](https://mianstack.com/question/q-15971)
 - [Q-15973 用 CUDA 实现支持 PyTorch 广播规则的四维张量逐元素乘法。](../questions/Q-15973.md) · [在线阅读](https://mianstack.com/question/q-15973)
@@ -1993,7 +1993,7 @@
 - [Q-15975 给定百万个 0～999 的 ID 和对应权重，如何用 CUDA 按 ID 累加为 1000 个结果？](../questions/Q-15975.md) · [在线阅读](https://mianstack.com/question/q-15975)
 - [Q-16042 几十 TB 用户 ID 数据、4GB 内存，如何找出频率最高的 10 个 ID？](../questions/Q-16042.md) · [在线阅读](https://mianstack.com/question/q-16042)
 - [Q-16063 实现统一 TTL 的 LRU Cache，容量不足时先淘汰过期项，再淘汰最久未用项。](../questions/Q-16063.md) · [在线阅读](https://mianstack.com/question/q-16063)
-- [Q-16067 启动三个线程分别打印 1、2、3，使它们循环输出 123123123…。](../questions/Q-16067.md) · [在线阅读](https://mianstack.com/question/q-16067)
+- [Q-16067 启动三个线程分别打印 1、2、3，使它们循环输出 123123123…。](../questions/Q-16067.md) · [在线阅读](https://mianstack.com/question/q-16067) · **已有答案**
 - [Q-16070 实现某个 Key 在 X 秒内未被访问就过期的 LRU Cache。](../questions/Q-16070.md) · [在线阅读](https://mianstack.com/question/q-16070)
 - [Q-16164 实现一个线程池，包含任务队列与 Worker，无需拒绝策略。](../questions/Q-16164.md) · [在线阅读](https://mianstack.com/question/q-16164)
 - [Q-16197 JSON 文件极大且内存受限时，如何统计或检索其中的叶子数据？](../questions/Q-16197.md) · [在线阅读](https://mianstack.com/question/q-16197)
@@ -2053,7 +2053,7 @@
 - [Q-28190 不用 Spark 怎样用 Python 多核并行统计百万级文件大小？](../questions/Q-28190.md) · [在线阅读](https://mianstack.com/question/q-28190)
 - [Q-28365 实现滑动窗口限流器时，需要在结构体内维护哪些字段？](../questions/Q-28365.md) · [在线阅读](https://mianstack.com/question/q-28365)
 - [Q-3164 100 个请求最多并发 6 个，如何实现并保证结果顺序？](../questions/Q-3164.md) · [在线阅读](https://mianstack.com/question/q-3164)
-- [Q-3165 实现 Promise.all 的原生逻辑。](../questions/Q-3165.md) · [在线阅读](https://mianstack.com/question/q-3165)
+- [Q-3165 实现 Promise.all 的原生逻辑。](../questions/Q-3165.md) · [在线阅读](https://mianstack.com/question/q-3165) · **已有答案**
 - [Q-3182 输入合法 cd 命令数组，返回最终 pwd 路径。](../questions/Q-3182.md) · [在线阅读](https://mianstack.com/question/q-3182)
 - [Q-3186 两个文件各有 5000 万 UUID 字符串且内存放不下一个文件，如何输出交集？](../questions/Q-3186.md) · [在线阅读](https://mianstack.com/question/q-3186)
 - [Q-33039 如何对一亿行整数文件排序？](../questions/Q-33039.md) · [在线阅读](https://mianstack.com/question/q-33039)

@@ -83,7 +83,7 @@
 - [Q-24494 数字芯片从设计到验证、实现和流片经历哪些环节？](../questions/Q-24494.md) · [在线阅读](https://mianstack.com/question/q-24494)
 - [Q-24495 如何设计异步 FIFO 的验证场景？](../questions/Q-24495.md) · [在线阅读](https://mianstack.com/question/q-24495)
 - [Q-24529 什么是 GPIO，常见模式有哪些，如何进行配置？](../questions/Q-24529.md) · [在线阅读](https://mianstack.com/question/q-24529)
-- [Q-24530 外设使用 DMA 时，如何配置，传输流程是怎样的？](../questions/Q-24530.md) · [在线阅读](https://mianstack.com/question/q-24530)
+- [Q-24530 外设使用 DMA 时，如何配置，传输流程是怎样的？](../questions/Q-24530.md) · [在线阅读](https://mianstack.com/question/q-24530) · **已有答案**
 - [Q-24532 为什么 AXI 写事务有三个通道而读事务有两个通道？](../questions/Q-24532.md) · [在线阅读](https://mianstack.com/question/q-24532)
 - [Q-24533 AXI 总线在什么情况下出现反压，反压怎样传递？](../questions/Q-24533.md) · [在线阅读](https://mianstack.com/question/q-24533)
 - [Q-24534 AXI 由 64 字节宽度转换到 32 字节时，怎样验证传输正确？](../questions/Q-24534.md) · [在线阅读](https://mianstack.com/question/q-24534)

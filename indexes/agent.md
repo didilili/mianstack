@@ -377,7 +377,7 @@
 - [Q-55461 多个 Agent 怎样按依赖顺序读取共享内存并推进任务？](../questions/Q-55461.md) · [在线阅读](https://mianstack.com/question/q-55461)
 - [Q-5711 什么是具身智能，感知、行动与环境反馈如何形成闭环？](../questions/Q-5711.md) · [在线阅读](https://mianstack.com/question/q-5711)
 - [Q-7096 为什么 ReAct 提出后，Agent 应用到较晚阶段才广泛流行？](../questions/Q-7096.md) · [在线阅读](https://mianstack.com/question/q-7096)
-- [Q-9493 Agent 开发与传统前后端开发有哪些区别？](../questions/Q-9493.md) · [在线阅读](https://mianstack.com/question/q-9493)
+- [Q-9493 Agent 开发与传统前后端开发有哪些区别？](../questions/Q-9493.md) · [在线阅读](https://mianstack.com/question/q-9493) · **已有答案**
 
 <a id="topic-2"></a>
 ## Agent 应用架构与场景设计
@@ -628,7 +628,7 @@
 - [Q-3552 智能运维助手中的“运维”具体指什么？](../questions/Q-3552.md) · [在线阅读](https://mianstack.com/question/q-3552)
 - [Q-3606 如何设计分析监控日志并返回结果的 Agent 及其工具？](../questions/Q-3606.md) · [在线阅读](https://mianstack.com/question/q-3606)
 - [Q-3764 设计一个能自主完成代码审查的 Agent 系统，接入公司的 GitHub 仓库，PR 提交后自动触发，团队规模 50 人，日均 PR 量约 80 个。](../questions/Q-3764.md) · [在线阅读](https://mianstack.com/question/q-3764)
-- [Q-3768 如何设计一个运维排障 Agent（AIOps）？](../questions/Q-3768.md) · [在线阅读](https://mianstack.com/question/q-3768)
+- [Q-3768 如何设计一个运维排障 Agent（AIOps）？](../questions/Q-3768.md) · [在线阅读](https://mianstack.com/question/q-3768) · **已有答案**
 - [Q-3769 如何设计一个推荐或电商 Agent？](../questions/Q-3769.md) · [在线阅读](https://mianstack.com/question/q-3769)
 - [Q-3770 Agent 在真实生产环境中的主要挑战是什么？](../questions/Q-3770.md) · [在线阅读](https://mianstack.com/question/q-3770)
 - [Q-3771 当前 Agent 技术发展的主要瓶颈是什么？](../questions/Q-3771.md) · [在线阅读](https://mianstack.com/question/q-3771)
@@ -656,7 +656,7 @@
 - [Q-3921 Agent 相比普通大模型聊天增加了哪些执行步骤和能力？](../questions/Q-3921.md) · [在线阅读](https://mianstack.com/question/q-3921)
 - [Q-39211 项目的 Agent 系统用的是什么框架？](../questions/Q-39211.md) · [在线阅读](https://mianstack.com/question/q-39211)
 - [Q-3931 Agent 系统如何接入大模型，模型适配层应放在哪一层？](../questions/Q-3931.md) · [在线阅读](https://mianstack.com/question/q-3931)
-- [Q-3939 AI 项目使用了哪些模型能力，分别实现什么功能？](../questions/Q-3939.md) · [在线阅读](https://mianstack.com/question/q-3939)
+- [Q-3939 AI 项目使用了哪些模型能力，分别实现什么功能？](../questions/Q-3939.md) · [在线阅读](https://mianstack.com/question/q-3939) · **已有答案**
 - [Q-3972 AI Agent 有哪些常用设计模式，分别适合解决什么问题？](../questions/Q-3972.md) · [在线阅读](https://mianstack.com/question/q-3972) · **已有答案**
 - [Q-3984 团队建设的 Agent 基础设施是否面向其他业务复用？](../questions/Q-3984.md) · [在线阅读](https://mianstack.com/question/q-3984)
 - [Q-40058 请介绍你做过的医疗 Agent 系统。](../questions/Q-40058.md) · [在线阅读](https://mianstack.com/question/q-40058)
@@ -885,7 +885,7 @@
 - [Q-2345 Agent Runtime 如何实现和维护？](../questions/Q-2345.md) · [在线阅读](https://mianstack.com/question/q-2345) · **已有答案**
 - [Q-2399 自动建单 Agent 中 ReAct 与 Plan and Solve 分别负责什么？](../questions/Q-2399.md) · [在线阅读](https://mianstack.com/question/q-2399)
 - [Q-2405 ReAct 执行发生偏移时如何纠正？](../questions/Q-2405.md) · [在线阅读](https://mianstack.com/question/q-2405)
-- [Q-2424 Agent 任务耗时很长、用户不愿继续等待时，如何取消？](../questions/Q-2424.md) · [在线阅读](https://mianstack.com/question/q-2424)
+- [Q-2424 Agent 任务耗时很长、用户不愿继续等待时，如何取消？](../questions/Q-2424.md) · [在线阅读](https://mianstack.com/question/q-2424) · **已有答案**
 - [Q-2425 项目的取消机制是否实际验证过？](../questions/Q-2425.md) · [在线阅读](https://mianstack.com/question/q-2425)
 - [Q-2506 ReAct 与普通单次 LLM 调用有什么区别？](../questions/Q-2506.md) · [在线阅读](https://mianstack.com/question/q-2506)
 - [Q-2507 ReAct 有哪些常见问题？](../questions/Q-2507.md) · [在线阅读](https://mianstack.com/question/q-2507)
@@ -911,7 +911,7 @@
 - [Q-3347 Agent 的规划、执行、反思闭环如何实现？](../questions/Q-3347.md) · [在线阅读](https://mianstack.com/question/q-3347)
 - [Q-3551 用户意图模糊、指代不清时，如何识别和澄清需求？](../questions/Q-3551.md) · [在线阅读](https://mianstack.com/question/q-3551) · **已有答案**
 - [Q-3607 Agent 如何在多轮对话中根据用户反馈调整行为？](../questions/Q-3607.md) · [在线阅读](https://mianstack.com/question/q-3607)
-- [Q-3691 复杂任务如何拆分为可执行子任务，怎样评估拆分质量？](../questions/Q-3691.md) · [在线阅读](https://mianstack.com/question/q-3691)
+- [Q-3691 复杂任务如何拆分为可执行子任务，怎样评估拆分质量？](../questions/Q-3691.md) · [在线阅读](https://mianstack.com/question/q-3691) · **已有答案**
 - [Q-3698 如何让 LLM 形成可执行、可校验的任务规划？](../questions/Q-3698.md) · [在线阅读](https://mianstack.com/question/q-3698)
 - [Q-37311 基础模型在你的任务里规划能力较弱，可能有哪些原因？](../questions/Q-37311.md) · [在线阅读](https://mianstack.com/question/q-37311)
 - [Q-3821 Agent 的规划器与执行器应如何解耦？](../questions/Q-3821.md) · [在线阅读](https://mianstack.com/question/q-3821)
@@ -1299,7 +1299,7 @@
 - [Q-18547 Agent 应怎样自动判断何时生成经验总结或沉淀 Skill？](../questions/Q-18547.md) · [在线阅读](https://mianstack.com/question/q-18547)
 - [Q-18663 只提取用户消息而忽略助手回复时，记忆会出现什么错误，怎样识别用户的最终确认？](../questions/Q-18663.md) · [在线阅读](https://mianstack.com/question/q-18663)
 - [Q-18842 长期记忆越来越多导致检索不准确时，怎样优化？](../questions/Q-18842.md) · [在线阅读](https://mianstack.com/question/q-18842)
-- [Q-1887 Claude Code 如何管理记忆？](../questions/Q-1887.md) · [在线阅读](https://mianstack.com/question/q-1887)
+- [Q-1887 Claude Code 如何管理记忆？](../questions/Q-1887.md) · [在线阅读](https://mianstack.com/question/q-1887) · **已有答案**
 - [Q-1907 如何对记忆进行分类、索引和召回？](../questions/Q-1907.md) · [在线阅读](https://mianstack.com/question/q-1907) · **已有答案**
 - [Q-19912 现场调研成熟 Agent 产品的记忆机制，并说明实现依据。](../questions/Q-19912.md) · [在线阅读](https://mianstack.com/question/q-19912)
 - [Q-2007 Agent Memory 是什么？](../questions/Q-2007.md) · [在线阅读](https://mianstack.com/question/q-2007) · **已有答案**
@@ -1323,7 +1323,7 @@
 - [Q-25940 多轮对话中长期积累的用户偏好标签怎样管理？](../questions/Q-25940.md) · [在线阅读](https://mianstack.com/question/q-25940)
 - [Q-2660 持久化记忆持续膨胀时，如何选择压缩时机、方法与目标比例？](../questions/Q-2660.md) · [在线阅读](https://mianstack.com/question/q-2660)
 - [Q-2661 如何实现跨会话记忆召回并注入个性化 Prompt？](../questions/Q-2661.md) · [在线阅读](https://mianstack.com/question/q-2661)
-- [Q-2669 记忆召回按哪些维度评分，如何评估检索质量？](../questions/Q-2669.md) · [在线阅读](https://mianstack.com/question/q-2669)
+- [Q-2669 记忆召回按哪些维度评分，如何评估检索质量？](../questions/Q-2669.md) · [在线阅读](https://mianstack.com/question/q-2669) · **已有答案**
 - [Q-2670 短期和长期记忆在何时写入、保存，采用同步还是异步方式？](../questions/Q-2670.md) · [在线阅读](https://mianstack.com/question/q-2670) · **已有答案**
 - [Q-2676 Memory 与 RAG 有什么区别，各适合什么场景？](../questions/Q-2676.md) · [在线阅读](https://mianstack.com/question/q-2676)
 - [Q-2691 静态长期记忆和动态长期记忆有什么区别，为什么需要分别设计？](../questions/Q-2691.md) · [在线阅读](https://mianstack.com/question/q-2691)
@@ -1353,7 +1353,7 @@
 - [Q-32607 怎样保障长期记忆召回的准确率？](../questions/Q-32607.md) · [在线阅读](https://mianstack.com/question/q-32607)
 - [Q-32775 长期记忆没有检索到预期内容时，怎样排查和改进？](../questions/Q-32775.md) · [在线阅读](https://mianstack.com/question/q-32775)
 - [Q-33065 情感陪伴机器人怎样减少长对话中的记忆退化？](../questions/Q-33065.md) · [在线阅读](https://mianstack.com/question/q-33065)
-- [Q-33137 项目 Agent 怎样做上下文压缩和记忆管理？](../questions/Q-33137.md) · [在线阅读](https://mianstack.com/question/q-33137)
+- [Q-33137 项目 Agent 怎样做上下文压缩和记忆管理？](../questions/Q-33137.md) · [在线阅读](https://mianstack.com/question/q-33137) · **已有答案**
 - [Q-33186 项目为什么用 Redis 存储对话记忆？](../questions/Q-33186.md) · [在线阅读](https://mianstack.com/question/q-33186)
 - [Q-33202 助手的短期记忆是怎样实现的？](../questions/Q-33202.md) · [在线阅读](https://mianstack.com/question/q-33202)
 - [Q-33223 如何设计 Agent 记忆系统？](../questions/Q-33223.md) · [在线阅读](https://mianstack.com/question/q-33223)
@@ -1583,9 +1583,9 @@
 - [Q-2089 Agent 异步并发工具调用时，如何匹配乱序请求与响应？](../questions/Q-2089.md) · [在线阅读](https://mianstack.com/question/q-2089)
 - [Q-2090 并行工具结果什么时候需要排序，什么时候不需要，踩过哪些坑？](../questions/Q-2090.md) · [在线阅读](https://mianstack.com/question/q-2090)
 - [Q-2091 批量并行调用时如何确认任务全部返回，单工具超时不响应怎样容错？](../questions/Q-2091.md) · [在线阅读](https://mianstack.com/question/q-2091)
-- [Q-21228 Agent 工具调用怎样衔接参数、权限校验、沙箱执行和结果回灌？](../questions/Q-21228.md) · [在线阅读](https://mianstack.com/question/q-21228)
+- [Q-21228 Agent 工具调用怎样衔接参数、权限校验、沙箱执行和结果回灌？](../questions/Q-21228.md) · [在线阅读](https://mianstack.com/question/q-21228) · **已有答案**
 - [Q-21297 意图分类、槽位抽取与工具选择有什么关系，前两项正确时为什么仍可能选错工具？](../questions/Q-21297.md) · [在线阅读](https://mianstack.com/question/q-21297)
-- [Q-2141 工具返回结果的消息结构如何设计，为什么单独使用 Tool Message？](../questions/Q-2141.md) · [在线阅读](https://mianstack.com/question/q-2141)
+- [Q-2141 工具返回结果的消息结构如何设计，为什么单独使用 Tool Message？](../questions/Q-2141.md) · [在线阅读](https://mianstack.com/question/q-2141) · **已有答案**
 - [Q-21650 Agent 的工具校验在什么时机执行，如何实现实时校验？](../questions/Q-21650.md) · [在线阅读](https://mianstack.com/question/q-21650)
 - [Q-2196 Agent 输出有哪些格式要求，后端如何校验？](../questions/Q-2196.md) · [在线阅读](https://mianstack.com/question/q-2196)
 - [Q-2197 Agent 输出格式校验失败时，是否应重新执行整个任务？](../questions/Q-2197.md) · [在线阅读](https://mianstack.com/question/q-2197)
@@ -1641,7 +1641,7 @@
 - [Q-40631 Agent 得到 OCR 结果后怎样填写前端表单？](../questions/Q-40631.md) · [在线阅读](https://mianstack.com/question/q-40631)
 - [Q-41320 哪些工作应封装为脚本工具，哪些适合由模型动态生成？](../questions/Q-41320.md) · [在线阅读](https://mianstack.com/question/q-41320)
 - [Q-41880 如何为现有 Agent 加入文生图或文生视频工具？](../questions/Q-41880.md) · [在线阅读](https://mianstack.com/question/q-41880)
-- [Q-4200 Agent 项目中定义了哪些工具，各自的能力边界是什么？](../questions/Q-4200.md) · [在线阅读](https://mianstack.com/question/q-4200)
+- [Q-4200 Agent 项目中定义了哪些工具，各自的能力边界是什么？](../questions/Q-4200.md) · [在线阅读](https://mianstack.com/question/q-4200) · **已有答案**
 - [Q-42512 在 Agent 应用中 MCP 提供什么能力？](../questions/Q-42512.md) · [在线阅读](https://mianstack.com/question/q-42512)
 - [Q-43831 AI 在研发工作中能带来什么价值？](../questions/Q-43831.md) · [在线阅读](https://mianstack.com/question/q-43831)
 - [Q-43840 你怎样实现过 Prompt 的自动优化？](../questions/Q-43840.md) · [在线阅读](https://mianstack.com/question/q-43840)
@@ -1874,7 +1874,7 @@
 - [Q-7036 如何保障 MCP 服务的访问与调用安全？](../questions/Q-7036.md) · [在线阅读](https://mianstack.com/question/q-7036)
 - [Q-7073 Function Calling、Skill 与 MCP 分别解决什么问题，如何组合使用？](../questions/Q-7073.md) · [在线阅读](https://mianstack.com/question/q-7073) · **已有答案**
 - [Q-7074 在 Spring AI 框架中如何集成 MCP？](../questions/Q-7074.md) · [在线阅读](https://mianstack.com/question/q-7074)
-- [Q-7075 A2A 协议的核心架构和主要组件有哪些，如何协作？](../questions/Q-7075.md) · [在线阅读](https://mianstack.com/question/q-7075)
+- [Q-7075 A2A 协议的核心架构和主要组件有哪些，如何协作？](../questions/Q-7075.md) · [在线阅读](https://mianstack.com/question/q-7075) · **已有答案**
 - [Q-7076 A2A 协议发布时提出的五项设计原则是什么？](../questions/Q-7076.md) · [在线阅读](https://mianstack.com/question/q-7076)
 - [Q-7077 ACP 协议在 AI 领域有哪些不同指代，应如何区分？](../questions/Q-7077.md) · [在线阅读](https://mianstack.com/question/q-7077)
 - [Q-7080 多个 MCP Server 提供功能重叠的工具时，应如何选择和路由？](../questions/Q-7080.md) · [在线阅读](https://mianstack.com/question/q-7080)
@@ -2047,7 +2047,7 @@
 - [Q-41593 你编写的 Skill 在生活中解决了什么问题？](../questions/Q-41593.md) · [在线阅读](https://mianstack.com/question/q-41593)
 - [Q-41971 Skills 怎样发现和加载？](../questions/Q-41971.md) · [在线阅读](https://mianstack.com/question/q-41971)
 - [Q-4238 如何设计可在本机执行文件写入和删除的 Skill？](../questions/Q-4238.md) · [在线阅读](https://mianstack.com/question/q-4238)
-- [Q-4269 Skill 误路由有哪些原因，Skill 数量增长后如何做大规模路由优化？](../questions/Q-4269.md) · [在线阅读](https://mianstack.com/question/q-4269)
+- [Q-4269 Skill 误路由有哪些原因，Skill 数量增长后如何做大规模路由优化？](../questions/Q-4269.md) · [在线阅读](https://mianstack.com/question/q-4269) · **已有答案**
 - [Q-43405 为什么 Agent 不适合加载过多 Skills？](../questions/Q-43405.md) · [在线阅读](https://mianstack.com/question/q-43405)
 - [Q-43406 产品确实需要很多 Agent Skills 时怎样组织？](../questions/Q-43406.md) · [在线阅读](https://mianstack.com/question/q-43406)
 - [Q-43410 Agent 中的 Tool 和 Skill 有什么区别？](../questions/Q-43410.md) · [在线阅读](https://mianstack.com/question/q-43410)
@@ -2288,7 +2288,7 @@
 - [Q-4463 外层任务循环与单次任务内部的 Agent Loop 如何划分并交接状态和验证结果？](../questions/Q-4463.md) · [在线阅读](https://mianstack.com/question/q-4463)
 - [Q-4464 图工作流中的条件边与动态路由有什么区别？](../questions/Q-4464.md) · [在线阅读](https://mianstack.com/question/q-4464)
 - [Q-4485 大规模 Agent 系统如何在多线程和多进程下进行资源调度？](../questions/Q-4485.md) · [在线阅读](https://mianstack.com/question/q-4485)
-- [Q-4491 多轮对话如何管理上下文状态，并保证高并发下的一致性？](../questions/Q-4491.md) · [在线阅读](https://mianstack.com/question/q-4491)
+- [Q-4491 多轮对话如何管理上下文状态，并保证高并发下的一致性？](../questions/Q-4491.md) · [在线阅读](https://mianstack.com/question/q-4491) · **已有答案**
 - [Q-44918 Linux 执行系统调用与普通函数调用时，执行路径和用到的栈分别是什么？](../questions/Q-44918.md) · [在线阅读](https://mianstack.com/question/q-44918)
 - [Q-4495 Agent 如何回溯决策依据，并向用户解释推荐理由？](../questions/Q-4495.md) · [在线阅读](https://mianstack.com/question/q-4495)
 - [Q-45034 RAG 有哪些常见召回方式，分别适合什么输入？](../questions/Q-45034.md) · [在线阅读](https://mianstack.com/question/q-45034)
@@ -2349,9 +2349,9 @@
 - [Q-8112 Agent 路由后，如何保证业务流程按预期执行？](../questions/Q-8112.md) · [在线阅读](https://mianstack.com/question/q-8112)
 - [Q-8113 跨请求的 Agent 长流程如何设计状态流转、恢复与撤销？](../questions/Q-8113.md) · [在线阅读](https://mianstack.com/question/q-8113)
 - [Q-8129 对话页面刷新后，如何恢复 Agent 的会话和执行状态？](../questions/Q-8129.md) · [在线阅读](https://mianstack.com/question/q-8129)
-- [Q-8440 Agentic Workflow 中哪些环节使用 LLM，哪些适合确定性程序？](../questions/Q-8440.md) · [在线阅读](https://mianstack.com/question/q-8440)
+- [Q-8440 Agentic Workflow 中哪些环节使用 LLM，哪些适合确定性程序？](../questions/Q-8440.md) · [在线阅读](https://mianstack.com/question/q-8440) · **已有答案**
 - [Q-8710 项目工作流怎样划分步骤，并组织输入、状态与输出？](../questions/Q-8710.md) · [在线阅读](https://mianstack.com/question/q-8710) · **已有答案**
-- [Q-8789 多 Agent 执行失败后，怎样设计自动修复与中断恢复？](../questions/Q-8789.md) · [在线阅读](https://mianstack.com/question/q-8789)
+- [Q-8789 多 Agent 执行失败后，怎样设计自动修复与中断恢复？](../questions/Q-8789.md) · [在线阅读](https://mianstack.com/question/q-8789) · **已有答案**
 - [Q-8842 连续消息与工具调用并发时，怎样避免 Agent 响应互相冲突？](../questions/Q-8842.md) · [在线阅读](https://mianstack.com/question/q-8842)
 - [Q-8947 Agent 业务链路为什么缓存任务状态，怎样与执行流程配合？](../questions/Q-8947.md) · [在线阅读](https://mianstack.com/question/q-8947)
 - [Q-9531 PPT 生成为什么选择状态机或工作流，如何定义执行状态？](../questions/Q-9531.md) · [在线阅读](https://mianstack.com/question/q-9531)
@@ -2408,7 +2408,7 @@
 - [Q-1610 如何让多个 Agent 看到一致的共享事实？](../questions/Q-1610.md) · [在线阅读](https://mianstack.com/question/q-1610)
 - [Q-16186 多 Agent 任务路由采用 LLM 还是固定规则，各有什么优缺点？](../questions/Q-16186.md) · [在线阅读](https://mianstack.com/question/q-16186)
 - [Q-16243 多 Agent 团队协作协议应如何实现？](../questions/Q-16243.md) · [在线阅读](https://mianstack.com/question/q-16243)
-- [Q-1633 多个 Agent 并行修改同一文件发生冲突如何处理，文件锁如何应用？](../questions/Q-1633.md) · [在线阅读](https://mianstack.com/question/q-1633)
+- [Q-1633 多个 Agent 并行修改同一文件发生冲突如何处理，文件锁如何应用？](../questions/Q-1633.md) · [在线阅读](https://mianstack.com/question/q-1633) · **已有答案**
 - [Q-1636 多个模型输出如何衔接？](../questions/Q-1636.md) · [在线阅读](https://mianstack.com/question/q-1636)
 - [Q-16429 多个 Agent 同时操作数据库或文件时，怎样保持状态一致？](../questions/Q-16429.md) · [在线阅读](https://mianstack.com/question/q-16429)
 - [Q-18020 多 Agent 协作中，同进程交互与网络通信怎样取舍？](../questions/Q-18020.md) · [在线阅读](https://mianstack.com/question/q-18020)
@@ -2577,7 +2577,7 @@
 - [Q-7911 子 Agent 执行子任务时，应选择多线程还是多进程，为什么？](../questions/Q-7911.md) · [在线阅读](https://mianstack.com/question/q-7911)
 - [Q-7924 Agent 的任务哈希标识如何保存，并在执行单元之间共享状态？](../questions/Q-7924.md) · [在线阅读](https://mianstack.com/question/q-7924)
 - [Q-8100 分类标准不清楚时，增加多个 Agent 和裁决器能否解决问题？](../questions/Q-8100.md) · [在线阅读](https://mianstack.com/question/q-8100)
-- [Q-8385 如何设计支持多用户、多 Agent 协作的平台，处理租户隔离、通信与权限？](../questions/Q-8385.md) · [在线阅读](https://mianstack.com/question/q-8385)
+- [Q-8385 如何设计支持多用户、多 Agent 协作的平台，处理租户隔离、通信与权限？](../questions/Q-8385.md) · [在线阅读](https://mianstack.com/question/q-8385) · **已有答案**
 - [Q-8795 怎样避免多 Agent 协作放大幻觉和错误？](../questions/Q-8795.md) · [在线阅读](https://mianstack.com/question/q-8795)
 - [Q-8916 为什么将读写文件任务交给 Sub-Agent，如何权衡上下文隔离与交付成本？](../questions/Q-8916.md) · [在线阅读](https://mianstack.com/question/q-8916)
 - [Q-8954 Planner、Executor 与 Critic 三个 Agent 如何分工和协作？](../questions/Q-8954.md) · [在线阅读](https://mianstack.com/question/q-8954)
@@ -2622,7 +2622,7 @@
 - [Q-11198 Coding Agent 的 apply_patch 与字符串替换式 edit 有什么区别？](../questions/Q-11198.md) · [在线阅读](https://mianstack.com/question/q-11198)
 - [Q-11199 Codex 如何保存会话并恢复执行状态？](../questions/Q-11199.md) · [在线阅读](https://mianstack.com/question/q-11199)
 - [Q-11200 字符串替换工具命中同一文件多处内容时，应该怎样处理？](../questions/Q-11200.md) · [在线阅读](https://mianstack.com/question/q-11200)
-- [Q-1123 项目如何集成 Spring AI？](../questions/Q-1123.md) · [在线阅读](https://mianstack.com/question/q-1123)
+- [Q-1123 项目如何集成 Spring AI？](../questions/Q-1123.md) · [在线阅读](https://mianstack.com/question/q-1123) · **已有答案**
 - [Q-1124 Ollama 如何对接，接了哪个模型？](../questions/Q-1124.md) · [在线阅读](https://mianstack.com/question/q-1124)
 - [Q-11334 命令行编程助手项目的整体流程和核心组件如何工作？](../questions/Q-11334.md) · [在线阅读](https://mianstack.com/question/q-11334)
 - [Q-11685 云端或桌面 Agent Harness 迁移到车端、手机等端侧时，会遇到哪些难点？](../questions/Q-11685.md) · [在线阅读](https://mianstack.com/question/q-11685)
@@ -2774,7 +2774,7 @@
 - [Q-3796 用 Python 调用 Dify 或 Coze 工作流时，应关注哪些工程细节？](../questions/Q-3796.md) · [在线阅读](https://mianstack.com/question/q-3796) · **已有答案**
 - [Q-3797 如何设计供 Agent 使用的 Python 代码解释器？](../questions/Q-3797.md) · [在线阅读](https://mianstack.com/question/q-3797)
 - [Q-38199 OpenClaw 的架构和上下文工程如何组织？](../questions/Q-38199.md) · [在线阅读](https://mianstack.com/question/q-38199)
-- [Q-3833 为什么在 Java 项目中选择 Spring AI Alibaba 或 Spring AI 开发智能体？](../questions/Q-3833.md) · [在线阅读](https://mianstack.com/question/q-3833)
+- [Q-3833 为什么在 Java 项目中选择 Spring AI Alibaba 或 Spring AI 开发智能体？](../questions/Q-3833.md) · [在线阅读](https://mianstack.com/question/q-3833) · **已有答案**
 - [Q-38416 Agno 和其他 Agent 框架有什么区别？](../questions/Q-38416.md) · [在线阅读](https://mianstack.com/question/q-38416)
 - [Q-38417 你怎样理解 Agent Harness 工程？](../questions/Q-38417.md) · [在线阅读](https://mianstack.com/question/q-38417)
 - [Q-3845 Spring AI 为开发 Agent 提供了哪些核心设计和能力？](../questions/Q-3845.md) · [在线阅读](https://mianstack.com/question/q-3845) · **已有答案**
@@ -2905,7 +2905,7 @@
 - [Q-9123 Agent 项目是在 SDK 外管理上下文，还是修改了 SDK 内部架构？](../questions/Q-9123.md) · [在线阅读](https://mianstack.com/question/q-9123)
 - [Q-9135 pi-agent 的核心架构和模块分工是什么？](../questions/Q-9135.md) · [在线阅读](https://mianstack.com/question/q-9135)
 - [Q-9236 Text2SQL 项目中的 LangGraph 节点、条件边与状态流转如何设计？](../questions/Q-9236.md) · [在线阅读](https://mianstack.com/question/q-9236)
-- [Q-9714 Claude Code 的整体架构与运行链路是什么？](../questions/Q-9714.md) · [在线阅读](https://mianstack.com/question/q-9714)
+- [Q-9714 Claude Code 的整体架构与运行链路是什么？](../questions/Q-9714.md) · [在线阅读](https://mianstack.com/question/q-9714) · **已有答案**
 - [Q-9845 LangChain 怎样管理上下文、工具、记忆与状态流转？](../questions/Q-9845.md) · [在线阅读](https://mianstack.com/question/q-9845)
 
 <a id="topic-12"></a>
