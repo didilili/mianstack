@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,014 道题，分为 9 个专题。
+共 2,028 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -290,6 +290,8 @@
 - [Q-5472 为 RNN 组织时间序列数据时，应如何预处理与划分？](../questions/Q-5472.md) · [在线阅读](https://mianstack.com/question/q-5472)
 - [Q-5536 如何设计模型预标注、置信度分流与人工复核的标注闭环？](../questions/Q-5536.md) · [在线阅读](https://mianstack.com/question/q-5536)
 - [Q-5537 训练数据应如何选择标注粒度，权衡成本、信息与泛化？](../questions/Q-5537.md) · [在线阅读](https://mianstack.com/question/q-5537)
+- [Q-55399 你的离线训练数据怎样处理，接入要满足哪些规范？](../questions/Q-55399.md) · [在线阅读](https://mianstack.com/question/q-55399)
+- [Q-55400 项目是否将失败样本回流，怎样接入后续训练与验证？](../questions/Q-55400.md) · [在线阅读](https://mianstack.com/question/q-55400)
 - [Q-5542 如何从 UI 操作流合成多轮对话 SFT 数据？](../questions/Q-5542.md) · [在线阅读](https://mianstack.com/question/q-5542)
 - [Q-5544 决策与预测任务应如何定义标签和监督信号？](../questions/Q-5544.md) · [在线阅读](https://mianstack.com/question/q-5544)
 - [Q-5563 长短推理链训练数据应如何按任务选择和配比？](../questions/Q-5563.md) · [在线阅读](https://mianstack.com/question/q-5563)
@@ -503,7 +505,9 @@
 - [Q-52818 数据库表不断增长、查询接口变慢，怎样定位并改进？](../questions/Q-52818.md) · [在线阅读](https://mianstack.com/question/q-52818)
 - [Q-53697 不升级 App 版本的情况下，哪些经授权的配置或资源可以更新？](../questions/Q-53697.md) · [在线阅读](https://mianstack.com/question/q-53697)
 - [Q-54079 从零定制工业视觉平台，如何设计上传、标注、训练和推理？](../questions/Q-54079.md) · [在线阅读](https://mianstack.com/question/q-54079)
+- [Q-54242 为什么你的项目需要对模型做后训练？](../questions/Q-54242.md) · [在线阅读](https://mianstack.com/question/q-54242)
 - [Q-5463 实现预训练骨干的冻结、解冻与优化参数配置。](../questions/Q-5463.md) · [在线阅读](https://mianstack.com/question/q-5463)
+- [Q-55347 大语言模型通常有哪些训练阶段？](../questions/Q-55347.md) · [在线阅读](https://mianstack.com/question/q-55347)
 - [Q-5541 AI Coding Agent 如何选择端到端或分阶段训练？](../questions/Q-5541.md) · [在线阅读](https://mianstack.com/question/q-5541)
 - [Q-5661 视觉语言模型的分阶段训练如何协调模态对齐、能力学习与指令跟随？](../questions/Q-5661.md) · [在线阅读](https://mianstack.com/question/q-5661)
 - [Q-5665 InternVL 的渐进式缩放如何先训练视觉编码器再迁移到更大语言模型？](../questions/Q-5665.md) · [在线阅读](https://mianstack.com/question/q-5665)
@@ -636,6 +640,8 @@
 - [Q-5220 Adapter、Prefix Tuning、Prompt Tuning、P-Tuning 与 LoRA 如何比较和选择？](../questions/Q-5220.md) · [在线阅读](https://mianstack.com/question/q-5220)
 - [Q-52613 项目里有没有做过性能优化？](../questions/Q-52613.md) · [在线阅读](https://mianstack.com/question/q-52613)
 - [Q-53231 你常用哪些大模型，具体使用了哪些版本？](../questions/Q-53231.md) · [在线阅读](https://mianstack.com/question/q-53231)
+- [Q-54983 在你的模型微调实验中，是否比较过 LoRA 与全量微调的性能？](../questions/Q-54983.md) · [在线阅读](https://mianstack.com/question/q-54983)
+- [Q-55325 当前 Agent 项目是否考虑用 SFT 或强化学习改善效果？](../questions/Q-55325.md) · [在线阅读](https://mianstack.com/question/q-55325)
 - [Q-5827 LoHa 如何用低秩 Hadamard 乘积参数化权重更新？](../questions/Q-5827.md) · [在线阅读](https://mianstack.com/question/q-5827)
 - [Q-5828 B-LoRA 如何利用不同生成块分离图像内容与风格？](../questions/Q-5828.md) · [在线阅读](https://mianstack.com/question/q-5828)
 - [Q-5830 Textual Inversion 如何通过学习词嵌入表示新的视觉概念？](../questions/Q-5830.md) · [在线阅读](https://mianstack.com/question/q-5830)
@@ -754,7 +760,10 @@
 - [Q-5308 如何把停留时长等隐式行为反馈转为可靠的 DPO 偏好数据？](../questions/Q-5308.md) · [在线阅读](https://mianstack.com/question/q-5308)
 - [Q-53156 各意图走的流程有何不同，分类用什么模型，Agent 是一次查询吗？](../questions/Q-53156.md) · [在线阅读](https://mianstack.com/question/q-53156)
 - [Q-53443 项目为什么选择 DCU 平台做性能优化？](../questions/Q-53443.md) · [在线阅读](https://mianstack.com/question/q-53443)
+- [Q-54181 GSPO、GRPO、DAPO 与 OPD 在优化目标和适用场景上有何差异？](../questions/Q-54181.md) · [在线阅读](https://mianstack.com/question/q-54181)
 - [Q-5430 实现数值稳定的 DPO 偏好损失。](../questions/Q-5430.md) · [在线阅读](https://mianstack.com/question/q-5430)
+- [Q-54506 KL 散度衡量什么，在大模型偏好对齐时起什么作用？](../questions/Q-54506.md) · [在线阅读](https://mianstack.com/question/q-54506)
+- [Q-54512 什么业务条件适合引入 RLHF 或 DPO 做偏好对齐？](../questions/Q-54512.md) · [在线阅读](https://mianstack.com/question/q-54512)
 - [Q-5826 图像生成模型如何通过数据与偏好后训练改善审美并保持多样性？](../questions/Q-5826.md) · [在线阅读](https://mianstack.com/question/q-5826)
 - [Q-6084 实现 Bradley–Terry 成对奖励模型损失。](../questions/Q-6084.md) · [在线阅读](https://mianstack.com/question/q-6084)
 - [Q-6238 实现奖励模型的打分与训练。](../questions/Q-6238.md) · [在线阅读](https://mianstack.com/question/q-6238)
@@ -1171,6 +1180,9 @@
 - [Q-53454 如何定位并缓解机械臂运动中的抖振？](../questions/Q-53454.md) · [在线阅读](https://mianstack.com/question/q-53454)
 - [Q-53861 你在项目中怎样训练模型？](../questions/Q-53861.md) · [在线阅读](https://mianstack.com/question/q-53861)
 - [Q-54097 C++ 模板特化是什么，适合在什么情况下使用？](../questions/Q-54097.md) · [在线阅读](https://mianstack.com/question/q-54097)
+- [Q-54984 RLHF 中常用哪些强化学习算法，如何写出对应的优化目标？](../questions/Q-54984.md) · [在线阅读](https://mianstack.com/question/q-54984)
+- [Q-55392 TD3 的基本原理是什么？](../questions/Q-55392.md) · [在线阅读](https://mianstack.com/question/q-55392)
+- [Q-55393 为什么 TD3 的 Actor 输出确定性动作，训练时的探索随机性怎样引入？](../questions/Q-55393.md) · [在线阅读](https://mianstack.com/question/q-55393)
 - [Q-5546 多轮 Agent 强化学习中如何设计和验证用户模拟器，防止策略过拟合？](../questions/Q-5546.md) · [在线阅读](https://mianstack.com/question/q-5546)
 - [Q-5565 SAC 如何学习最大熵策略，有哪些优势和适用条件？](../questions/Q-5565.md) · [在线阅读](https://mianstack.com/question/q-5565)
 - [Q-5663 多模态级联强化学习如何衔接离线优化与在线策略优化？](../questions/Q-5663.md) · [在线阅读](https://mianstack.com/question/q-5663)
@@ -2003,6 +2015,8 @@
 - [Q-5483 如何兼顾张量代码的可读性与向量化性能？](../questions/Q-5483.md) · [在线阅读](https://mianstack.com/question/q-5483)
 - [Q-5484 训练循环应记录哪些配置、状态与指标？](../questions/Q-5484.md) · [在线阅读](https://mianstack.com/question/q-5484)
 - [Q-5485 研究 Notebook 迁移为生产 ML 工程前需要完成哪些工作？](../questions/Q-5485.md) · [在线阅读](https://mianstack.com/question/q-5485)
+- [Q-55314 PyTorch 中常用的张量维度变换函数有哪些？](../questions/Q-55314.md) · [在线阅读](https://mianstack.com/question/q-55314)
+- [Q-55401 训练中断后怎样从断点恢复？](../questions/Q-55401.md) · [在线阅读](https://mianstack.com/question/q-55401)
 - [Q-5543 如何规范化训练配置并生成可复现的实验身份？](../questions/Q-5543.md) · [在线阅读](https://mianstack.com/question/q-5543)
 - [Q-5548 LLaMA-Factory 与 TRL 等训练工具如何比较和选型？](../questions/Q-5548.md) · [在线阅读](https://mianstack.com/question/q-5548)
 - [Q-5564 Adam 与 Muon 的更新机制和适用参数有什么区别？](../questions/Q-5564.md) · [在线阅读](https://mianstack.com/question/q-5564)
