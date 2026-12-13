@@ -37,15 +37,27 @@ jobs:
 
       - name: Publish the content revision
         env:
+          SEND_SOURCE: ${{ vars.MIANSTACK_SEND_RELEASE_SOURCE }}
           GH_TOKEN: ${{ secrets.MIANSTACK_WEB_ACTIONS_TOKEN }}
         run: |
           if [ -z "$GH_TOKEN" ]; then
             echo "::error::Repository secret MIANSTACK_WEB_ACTIONS_TOKEN is not configured."
             exit 1
           fi
+          args=()
+          if [[ "$SEND_SOURCE" == 'true' ]]; then
+            source_label=content-push
+            if [[ "$GITHUB_EVENT_NAME" != 'push' ]]; then
+              source_label=content-manual
+            elif [[ "$GITHUB_RUN_ATTEMPT" != '1' ]]; then
+              source_label=content-retry
+            fi
+            args=(-f "release_source=$source_label")
+          fi
           gh workflow run deploy.yml \
             --repo "${GITHUB_REPOSITORY_OWNER}/mianstack-web" \
             --ref main \
             -f "content_ref=${GITHUB_SHA}" \
+            "${args[@]}" \
             >/dev/null
           echo "Submitted content revision ${GITHUB_SHA} for publishing."
