@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 2,338 道题，分为 9 个专题。
+共 2,349 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -713,6 +713,7 @@
 - [Q-55388 编程求非负整数 n 的阶乘。](../questions/Q-55388.md) · [在线阅读](https://mianstack.com/question/q-55388)
 - [Q-55439 布隆过滤器有哪些局限？](../questions/Q-55439.md) · [在线阅读](https://mianstack.com/question/q-55439)
 - [Q-55505 Cuckoo Filter 怎样支持元素计数？](../questions/Q-55505.md) · [在线阅读](https://mianstack.com/question/q-55505)
+- [Q-55788 树这种数据结构是什么，适合哪些应用场景？](../questions/Q-55788.md) · [在线阅读](https://mianstack.com/question/q-55788)
 - [Q-5769 什么是二维数据的蛇形或 Zigzag 访问顺序？](../questions/Q-5769.md) · [在线阅读](https://mianstack.com/question/q-5769)
 - [Q-6038 BFS 与 DFS 如何组织遍历，各有什么复杂度和适用边界？](../questions/Q-6038.md) · [在线阅读](https://mianstack.com/question/q-6038)
 - [Q-6289 满、完美、完全、搜索与平衡二叉树有哪些定义和节点高度性质？](../questions/Q-6289.md) · [在线阅读](https://mianstack.com/question/q-6289)
@@ -1067,6 +1068,8 @@
 - [Q-55226 怎样把 IPv4 地址转成 32 位整数，判断它是否属于给定 CIDR 网段？](../questions/Q-55226.md) · [在线阅读](https://mianstack.com/question/q-55226)
 - [Q-55294 对每个 k 计算以数组下标模 k 为权重的加权总和。](../questions/Q-55294.md) · [在线阅读](https://mianstack.com/question/q-55294)
 - [Q-55536 允许修改原数组时，怎样在线性时间、常数空间下统计无序数组元素频率？](../questions/Q-55536.md) · [在线阅读](https://mianstack.com/question/q-55536)
+- [Q-55634 把苹果分成两堆，使两堆重量的异或值相等，另一方按正常加法得到的总重量最大。](../questions/Q-55634.md) · [在线阅读](https://mianstack.com/question/q-55634)
+- [Q-55635 实现仅包含加减号、数字和空格的表达式计算器。](../questions/Q-55635.md) · [在线阅读](https://mianstack.com/question/q-55635)
 - [Q-6040 读取文本中的 3×3 井字棋棋盘，判断当前玩家是否获胜。](../questions/Q-6040.md) · [在线阅读](https://mianstack.com/question/q-6040)
 - [Q-6046 求两个有序列表的相同元素，并分析时间与空间复杂度。](../questions/Q-6046.md) · [在线阅读](https://mianstack.com/question/q-6046)
 - [Q-6197 求包含目标字符串全部字符的最小覆盖子串。](../questions/Q-6197.md) · [在线阅读](https://mianstack.com/question/q-6197) · **已有答案**
@@ -1878,6 +1881,7 @@
 - [Q-53900 给定两个等形矩阵，沿左上到右下的路径逐格交换分配，怎样使两组总和差最小？](../questions/Q-53900.md) · [在线阅读](https://mianstack.com/question/q-53900)
 - [Q-54172 验证已填满的 9×9 数独矩阵，检查每行、列和 3×3 宫是否都是 1 至 9。](../questions/Q-54172.md) · [在线阅读](https://mianstack.com/question/q-54172)
 - [Q-55243 怎样分发饼干以满足最多的孩子？](../questions/Q-55243.md) · [在线阅读](https://mianstack.com/question/q-55243)
+- [Q-55959 实现 x 的 n/m 次方运算。](../questions/Q-55959.md) · [在线阅读](https://mianstack.com/question/q-55959)
 - [Q-6173 统计满足非递减顺序、上界及异或为零的三角形三元组数量。](../questions/Q-6173.md) · [在线阅读](https://mianstack.com/question/q-6173)
 - [Q-6175 从带开始结束时间和收益的任务中，选择不重叠任务使总收益最大。](../questions/Q-6175.md) · [在线阅读](https://mianstack.com/question/q-6175)
 - [Q-6187 求最大连续子数组乘积，并将额外空间压缩到 O(1)。](../questions/Q-6187.md) · [在线阅读](https://mianstack.com/question/q-6187)
@@ -2121,6 +2125,11 @@
 - [Q-54241 怎样在线程池中执行 100 次随机数生成任务，并确认结果完整收集？](../questions/Q-54241.md) · [在线阅读](https://mianstack.com/question/q-54241)
 - [Q-5438 实现支持保留或丢弃尾部不足批次的分批函数。](../questions/Q-5438.md) · [在线阅读](https://mianstack.com/question/q-5438)
 - [Q-5440 实现嵌套字典的可逆展平。](../questions/Q-5440.md) · [在线阅读](https://mianstack.com/question/q-5440)
+- [Q-55679 使用 AI 编程工具实现视频关键帧选取。](../questions/Q-55679.md) · [在线阅读](https://mianstack.com/question/q-55679)
+- [Q-55728 使用 AI IDE 制作网页小工具，计算一个集装箱能装多少家具。](../questions/Q-55728.md) · [在线阅读](https://mianstack.com/question/q-55728)
+- [Q-55735 实现一个五子棋游戏。](../questions/Q-55735.md) · [在线阅读](https://mianstack.com/question/q-55735)
+- [Q-55952 十分钟内手写一个高可用消息队列。](../questions/Q-55952.md) · [在线阅读](https://mianstack.com/question/q-55952)
+- [Q-55969 实现一个程序，每天整理 GitHub 上热门 AI 开源项目并输出列表或 Markdown 报告。](../questions/Q-55969.md) · [在线阅读](https://mianstack.com/question/q-55969)
 - [Q-6047 两个无限序列如何持续求交集，分批处理需要保留哪些状态？](../questions/Q-6047.md) · [在线阅读](https://mianstack.com/question/q-6047)
 - [Q-6105 编写潜空间条件生成模型的高层训练循环。](../questions/Q-6105.md) · [在线阅读](https://mianstack.com/question/q-6105)
 - [Q-6193 用 AI 编码实现整理工作周报并发送邮件的系统。](../questions/Q-6193.md) · [在线阅读](https://mianstack.com/question/q-6193)
@@ -2284,6 +2293,7 @@
 - [Q-53678 怎样用 SQL 从省市人口记录中查出总人口超过 5000 万的省？](../questions/Q-53678.md) · [在线阅读](https://mianstack.com/question/q-53678)
 - [Q-55389 怎样用 SQL 查询课程平均值，并按平均值和课程号排序？](../questions/Q-55389.md) · [在线阅读](https://mianstack.com/question/q-55389)
 - [Q-55576 怎样用 SQL 查询指定日期有操作记录的用户及其详情？](../questions/Q-55576.md) · [在线阅读](https://mianstack.com/question/q-55576)
+- [Q-55947 用 SQL 统计最近一周每天的任务处理总数、成功数与失败数，并生成汇总。](../questions/Q-55947.md) · [在线阅读](https://mianstack.com/question/q-55947)
 - [Q-6793 编写 SQL 查询 Employee 表中第 N 高的薪资。](../questions/Q-6793.md) · [在线阅读](https://mianstack.com/question/q-6793)
 - [Q-8159 给定 orders 和 refunds 表，统计每个城市的总收款、总退款和付款用户数。](../questions/Q-8159.md) · [在线阅读](https://mianstack.com/question/q-8159)
 - [Q-9512 关联班级和学生表，统计每班总人数及男女生人数。](../questions/Q-9512.md) · [在线阅读](https://mianstack.com/question/q-9512)
@@ -2366,6 +2376,7 @@
 - [Q-52768 36 匹马用 6 条赛道比赛，且没有计时器，最少比多少轮能找出前三匹？](../questions/Q-52768.md) · [在线阅读](https://mianstack.com/question/q-52768)
 - [Q-53086 怎样枚举四则运算判断一组数能否组成目标点数？](../questions/Q-53086.md) · [在线阅读](https://mianstack.com/question/q-53086)
 - [Q-55574 怎样在圆上均匀生成随机点？](../questions/Q-55574.md) · [在线阅读](https://mianstack.com/question/q-55574)
+- [Q-55956 8 个球中有一个已知更重，用无刻度天平最少称几次能找出它？](../questions/Q-55956.md) · [在线阅读](https://mianstack.com/question/q-55956)
 - [Q-6137 在单位圆盘内均匀随机取点，到圆心距离的期望如何计算？](../questions/Q-6137.md) · [在线阅读](https://mianstack.com/question/q-6137)
 - [Q-6138 独立重复抽取如何计算集齐所有种类的等待次数期望？](../questions/Q-6138.md) · [在线阅读](https://mianstack.com/question/q-6138)
 - [Q-6139 不同物体放入不同容器且每个非空，如何计算分配方案数？](../questions/Q-6139.md) · [在线阅读](https://mianstack.com/question/q-6139)

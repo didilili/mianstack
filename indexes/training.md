@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,028 道题，分为 9 个专题。
+共 2,033 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -509,6 +509,7 @@
 - [Q-5463 实现预训练骨干的冻结、解冻与优化参数配置。](../questions/Q-5463.md) · [在线阅读](https://mianstack.com/question/q-5463)
 - [Q-55347 大语言模型通常有哪些训练阶段？](../questions/Q-55347.md) · [在线阅读](https://mianstack.com/question/q-55347)
 - [Q-5541 AI Coding Agent 如何选择端到端或分阶段训练？](../questions/Q-5541.md) · [在线阅读](https://mianstack.com/question/q-5541)
+- [Q-55663 大模型预训练、SFT 与强化学习各阶段的损失函数和优化逻辑有什么区别？](../questions/Q-55663.md) · [在线阅读](https://mianstack.com/question/q-55663)
 - [Q-5661 视觉语言模型的分阶段训练如何协调模态对齐、能力学习与指令跟随？](../questions/Q-5661.md) · [在线阅读](https://mianstack.com/question/q-5661)
 - [Q-5665 InternVL 的渐进式缩放如何先训练视觉编码器再迁移到更大语言模型？](../questions/Q-5665.md) · [在线阅读](https://mianstack.com/question/q-5665)
 - [Q-5691 多模态预训练常用哪些任务和损失，分别学习什么能力？](../questions/Q-5691.md) · [在线阅读](https://mianstack.com/question/q-5691)
@@ -764,6 +765,7 @@
 - [Q-5430 实现数值稳定的 DPO 偏好损失。](../questions/Q-5430.md) · [在线阅读](https://mianstack.com/question/q-5430)
 - [Q-54506 KL 散度衡量什么，在大模型偏好对齐时起什么作用？](../questions/Q-54506.md) · [在线阅读](https://mianstack.com/question/q-54506)
 - [Q-54512 什么业务条件适合引入 RLHF 或 DPO 做偏好对齐？](../questions/Q-54512.md) · [在线阅读](https://mianstack.com/question/q-54512)
+- [Q-55741 DPO 的负样本并非来自当前策略，训练后 chosen reward 下降时，原因是什么，NLL 怎样缓解？](../questions/Q-55741.md) · [在线阅读](https://mianstack.com/question/q-55741)
 - [Q-5826 图像生成模型如何通过数据与偏好后训练改善审美并保持多样性？](../questions/Q-5826.md) · [在线阅读](https://mianstack.com/question/q-5826)
 - [Q-6084 实现 Bradley–Terry 成对奖励模型损失。](../questions/Q-6084.md) · [在线阅读](https://mianstack.com/question/q-6084)
 - [Q-6238 实现奖励模型的打分与训练。](../questions/Q-6238.md) · [在线阅读](https://mianstack.com/question/q-6238)
@@ -1185,6 +1187,9 @@
 - [Q-55393 为什么 TD3 的 Actor 输出确定性动作，训练时的探索随机性怎样引入？](../questions/Q-55393.md) · [在线阅读](https://mianstack.com/question/q-55393)
 - [Q-5546 多轮 Agent 强化学习中如何设计和验证用户模拟器，防止策略过拟合？](../questions/Q-5546.md) · [在线阅读](https://mianstack.com/question/q-5546)
 - [Q-5565 SAC 如何学习最大熵策略，有哪些优势和适用条件？](../questions/Q-5565.md) · [在线阅读](https://mianstack.com/question/q-5565)
+- [Q-55740 Agentic RL 的逐步奖励分配与 GIGPO 有何区别，同一状态下怎样比较不同候选动作？](../questions/Q-55740.md) · [在线阅读](https://mianstack.com/question/q-55740)
+- [Q-55742 GRPO 怎样加速，什么条件下可把 Reward Model 在线 Rollout 计算改为离线查表？](../questions/Q-55742.md) · [在线阅读](https://mianstack.com/question/q-55742)
+- [Q-55743 项目中的 Agentic RL 相比标准 GRPO 改动了哪些环节？](../questions/Q-55743.md) · [在线阅读](https://mianstack.com/question/q-55743)
 - [Q-5663 多模态级联强化学习如何衔接离线优化与在线策略优化？](../questions/Q-5663.md) · [在线阅读](https://mianstack.com/question/q-5663)
 - [Q-5741 候选筛选、Best-of-N 与奖励驱动的策略训练有什么联系和区别？](../questions/Q-5741.md) · [在线阅读](https://mianstack.com/question/q-5741)
 - [Q-6039 离线与在线策略学习在数据来源、更新和验证上有什么区别？](../questions/Q-6039.md) · [在线阅读](https://mianstack.com/question/q-6039)

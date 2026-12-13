@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 2,950 道题，分为 8 个专题。
+共 2,955 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -641,7 +641,9 @@
 - [Q-5475 用 PyTorch 实现前馈分类网络。](../questions/Q-5475.md) · [在线阅读](https://mianstack.com/question/q-5475)
 - [Q-5551 机器学习、深度学习、LSTM 与大语言模型是什么关系？](../questions/Q-5551.md) · [在线阅读](https://mianstack.com/question/q-5551)
 - [Q-5566 Llama 1、2、3 的架构、训练和能力如何演进？](../questions/Q-5566.md) · [在线阅读](https://mianstack.com/question/q-5566)
+- [Q-55662 如果从零设计大语言模型，怎样选择架构、训练范式和优化策略？](../questions/Q-55662.md) · [在线阅读](https://mianstack.com/question/q-55662)
 - [Q-5571 Softmax 如何利用平移不变性进行数值稳定计算？](../questions/Q-5571.md) · [在线阅读](https://mianstack.com/question/q-5571)
+- [Q-55964 大模型的工作原理与人脑相同吗，有哪些相似与不同？](../questions/Q-55964.md) · [在线阅读](https://mianstack.com/question/q-55964)
 - [Q-5744 常见轻量化 CNN 如何设计，部署时有哪些取舍？](../questions/Q-5744.md) · [在线阅读](https://mianstack.com/question/q-5744)
 - [Q-5884 全连接层有哪些结构变体，各自改变什么计算与表示能力？](../questions/Q-5884.md) · [在线阅读](https://mianstack.com/question/q-5884)
 - [Q-5953 T5 如何用文本到文本框架与去噪预训练统一不同任务？](../questions/Q-5953.md) · [在线阅读](https://mianstack.com/question/q-5953)
@@ -1562,6 +1564,8 @@
 - [Q-5547 语音如何编码为离散 Token，怎样权衡语义、音色和码率？](../questions/Q-5547.md) · [在线阅读](https://mianstack.com/question/q-5547)
 - [Q-5556 多段 TTS 或数字人音频如何保持音色一致？](../questions/Q-5556.md) · [在线阅读](https://mianstack.com/question/q-5556)
 - [Q-5557 视觉模型如何利用深度信息，收益和风险如何验证？](../questions/Q-5557.md) · [在线阅读](https://mianstack.com/question/q-5557)
+- [Q-55626 图像与视频算法任务有哪些差异，为什么选择做图像而不是视频？](../questions/Q-55626.md) · [在线阅读](https://mianstack.com/question/q-55626)
+- [Q-55630 图像或视频压缩任务怎样设置损失函数和优化目标，如何权衡不同方案？](../questions/Q-55630.md) · [在线阅读](https://mianstack.com/question/q-55630)
 - [Q-5568 如何将 VLA 策略可靠接入真实机器人控制闭环？](../questions/Q-5568.md) · [在线阅读](https://mianstack.com/question/q-5568)
 - [Q-5569 Action Chunking 如何预测和执行动作片段，有哪些时序取舍？](../questions/Q-5569.md) · [在线阅读](https://mianstack.com/question/q-5569)
 - [Q-5635 AI 常见数据模态有哪些，它们的结构和处理要求有何差异？](../questions/Q-5635.md) · [在线阅读](https://mianstack.com/question/q-5635)
@@ -2639,6 +2643,7 @@
 - [Q-5562 随机傅里叶特征如何近似核函数，有哪些误差与成本取舍？](../questions/Q-5562.md) · [在线阅读](https://mianstack.com/question/q-5562)
 - [Q-5570 分布偏移有哪些类型，如何诊断影响并选择应对方法？](../questions/Q-5570.md) · [在线阅读](https://mianstack.com/question/q-5570)
 - [Q-5584 如何预测车辆未来一段时间的网络质量？](../questions/Q-5584.md) · [在线阅读](https://mianstack.com/question/q-5584)
+- [Q-55945 YOLO11 中的 Top-K 与负样本处理有什么关系？](../questions/Q-55945.md) · [在线阅读](https://mianstack.com/question/q-55945)
 - [Q-5615 Gram 矩阵如何表示向量间关系，在视觉学习中有什么用途？](../questions/Q-5615.md) · [在线阅读](https://mianstack.com/question/q-5615)
 - [Q-5617 JS 散度如何构造，与 KL 散度有什么联系和区别？](../questions/Q-5617.md) · [在线阅读](https://mianstack.com/question/q-5617)
 - [Q-5618 目标函数、代价函数与损失函数有什么联系和区别？](../questions/Q-5618.md) · [在线阅读](https://mianstack.com/question/q-5618)

@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 9,485 道题，分为 9 个专题。
+共 9,502 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -238,6 +238,13 @@
 - [Q-55598 你在大数据专业的学习更偏向软件开发吗？](../questions/Q-55598.md) · [在线阅读](https://mianstack.com/question/q-55598)
 - [Q-55619 你怎么介绍自己的学校背景？](../questions/Q-55619.md) · [在线阅读](https://mianstack.com/question/q-55619)
 - [Q-55620 你怎么看大学和高中学习经历的差异？](../questions/Q-55620.md) · [在线阅读](https://mianstack.com/question/q-55620)
+- [Q-55814 班级整体的绩点分布大致怎样，你的成绩处于什么位置？](../questions/Q-55814.md) · [在线阅读](https://mianstack.com/question/q-55814)
+- [Q-55972 请介绍一部让你印象最深刻的电影。](../questions/Q-55972.md) · [在线阅读](https://mianstack.com/question/q-55972)
+- [Q-56026 你的政治面貌是什么？](../questions/Q-56026.md) · [在线阅读](https://mianstack.com/question/q-56026)
+- [Q-56027 你是否有宗教信仰？](../questions/Q-56027.md) · [在线阅读](https://mianstack.com/question/q-56027)
+- [Q-56028 你的身体健康状况如何？](../questions/Q-56028.md) · [在线阅读](https://mianstack.com/question/q-56028)
+- [Q-56030 你的高考地点是哪里？](../questions/Q-56030.md) · [在线阅读](https://mianstack.com/question/q-56030)
+- [Q-56032 你在校期间是否参加过培训？](../questions/Q-56032.md) · [在线阅读](https://mianstack.com/question/q-56032)
 - [Q-6592 为什么选择继续读研，而非本科毕业后就业？](../questions/Q-6592.md) · [在线阅读](https://mianstack.com/question/q-6592)
 - [Q-6593 本科与研究生之间为什么出现间隔期？](../questions/Q-6593.md) · [在线阅读](https://mianstack.com/question/q-6593)
 - [Q-6598 你的日常消费和订阅支出是怎样的？](../questions/Q-6598.md) · [在线阅读](https://mianstack.com/question/q-6598)
@@ -3547,6 +3554,9 @@
 - [Q-55589 介绍毕设或项目时，怎样交代技术栈和前后端的实现？](../questions/Q-55589.md) · [在线阅读](https://mianstack.com/question/q-55589)
 - [Q-55593 问卷系统由个人还是小组实现，你测试时发现了哪些缺陷？](../questions/Q-55593.md) · [在线阅读](https://mianstack.com/question/q-55593)
 - [Q-55594 你负责独立实现实习中的 Web 系统吗？](../questions/Q-55594.md) · [在线阅读](https://mianstack.com/question/q-55594)
+- [Q-55670 项目所在业务平台已经运行多久，你在什么阶段接手相关模块？](../questions/Q-55670.md) · [在线阅读](https://mianstack.com/question/q-55670)
+- [Q-55772 Agent 项目中的记忆、RAG、MCP 等能力是你主动提出，还是由 Coding Agent 建议加入的？](../questions/Q-55772.md) · [在线阅读](https://mianstack.com/question/q-55772)
+- [Q-56031 项目中的数据推送采用什么方式，如何实现？](../questions/Q-56031.md) · [在线阅读](https://mianstack.com/question/q-56031)
 - [Q-7007 是否参与过数据清洗或模型训练工作？](../questions/Q-7007.md) · [在线阅读](https://mianstack.com/question/q-7007)
 - [Q-7465 做项目时参考过哪些外部资料，如何使用和验证？](../questions/Q-7465.md) · [在线阅读](https://mianstack.com/question/q-7465)
 - [Q-7619 请介绍 SRC 漏洞挖掘或攻防演练的实际经历。](../questions/Q-7619.md) · [在线阅读](https://mianstack.com/question/q-7619)
@@ -4910,6 +4920,7 @@
 - [Q-55344 你负责带学生做项目时，团队发生分歧是怎样解决的？](../questions/Q-55344.md) · [在线阅读](https://mianstack.com/question/q-55344)
 - [Q-55602 你在课题组里有哪些合作经历？](../questions/Q-55602.md) · [在线阅读](https://mianstack.com/question/q-55602)
 - [Q-55616 过去工作中哪件事给你的压力最大？](../questions/Q-55616.md) · [在线阅读](https://mianstack.com/question/q-55616)
+- [Q-55815 实习单位属于甲方还是乙方，你承担了哪些沟通协调工作？](../questions/Q-55815.md) · [在线阅读](https://mianstack.com/question/q-55815)
 - [Q-5812 如何识别跨团队协作中的目标、利益与责任差异？](../questions/Q-5812.md) · [在线阅读](https://mianstack.com/question/q-5812)
 - [Q-6595 作为技术负责人，如何判断团队需要的人才与能力组合？](../questions/Q-6595.md) · [在线阅读](https://mianstack.com/question/q-6595)
 - [Q-6596 如何指导缺少经验的同事掌握新技术与研发流程？](../questions/Q-6596.md) · [在线阅读](https://mianstack.com/question/q-6596)
@@ -5342,6 +5353,8 @@
 - [Q-5501 如何识别并修正自己确信但错误的判断？](../questions/Q-5501.md) · [在线阅读](https://mianstack.com/question/q-5501)
 - [Q-5512 面试结束前，如何准备并提出有价值的反问？](../questions/Q-5512.md) · [在线阅读](https://mianstack.com/question/q-5512)
 - [Q-55387 你学习技术的主要动力是什么？](../questions/Q-55387.md) · [在线阅读](https://mianstack.com/question/q-55387)
+- [Q-55818 Java 后端技术中，你最擅长哪些领域？](../questions/Q-55818.md) · [在线阅读](https://mianstack.com/question/q-55818)
+- [Q-55970 新技术的官方文档与实际预期不一致时，怎样设计实验进行核对？](../questions/Q-55970.md) · [在线阅读](https://mianstack.com/question/q-55970)
 - [Q-5738 不同 AI 岗位应如何规划数学基础与模型推导的准备？](../questions/Q-5738.md) · [在线阅读](https://mianstack.com/question/q-5738)
 - [Q-5798 如何通过可验证成果建立 AI 技术影响力？](../questions/Q-5798.md) · [在线阅读](https://mianstack.com/question/q-5798)
 - [Q-5807 算法工程师如何沉淀可迁移的技术、工程与业务能力？](../questions/Q-5807.md) · [在线阅读](https://mianstack.com/question/q-5807)
@@ -8492,6 +8505,9 @@
 - [Q-55623 说说你在上一段实习中的收获。](../questions/Q-55623.md) · [在线阅读](https://mianstack.com/question/q-55623)
 - [Q-55624 你当初为什么选择这个岗位？](../questions/Q-55624.md) · [在线阅读](https://mianstack.com/question/q-55624)
 - [Q-55625 你个人更偏好哪个技术方向？](../questions/Q-55625.md) · [在线阅读](https://mianstack.com/question/q-55625)
+- [Q-55636 考研复试结束较长时间后仍没有拿到 Offer，原因是什么？](../questions/Q-55636.md) · [在线阅读](https://mianstack.com/question/q-55636)
+- [Q-55638 为什么改变原来的研究或技术方向？](../questions/Q-55638.md) · [在线阅读](https://mianstack.com/question/q-55638)
+- [Q-56029 你的人事档案目前存放在哪里？](../questions/Q-56029.md) · [在线阅读](https://mianstack.com/question/q-56029)
 - [Q-6030 你过往实习或工作的日常工作时间与出勤安排是怎样的？](../questions/Q-6030.md) · [在线阅读](https://mianstack.com/question/q-6030)
 - [Q-6594 你了解目标公司的新人培养方式吗，有哪些期待？](../questions/Q-6594.md) · [在线阅读](https://mianstack.com/question/q-6594)
 - [Q-6635 求职前是否向同学或从业者了解过岗位和市场情况？](../questions/Q-6635.md) · [在线阅读](https://mianstack.com/question/q-6635)
@@ -9509,6 +9525,7 @@
 - [Q-55506 怎样询问团队是否有 Agent 开发工作？](../questions/Q-55506.md) · [在线阅读](https://mianstack.com/question/q-55506)
 - [Q-55575 团队希望游戏开发实习生具备哪些能力？](../questions/Q-55575.md) · [在线阅读](https://mianstack.com/question/q-55575)
 - [Q-55591 如何向面试官了解部门的人员构成？](../questions/Q-55591.md) · [在线阅读](https://mianstack.com/question/q-55591)
+- [Q-55946 在算法部署岗位实习期间，有机会参与感知算法的学习与开发吗？](../questions/Q-55946.md) · [在线阅读](https://mianstack.com/question/q-55946)
 - [Q-6055 如何向团队了解模型迭代、评测基础设施与算法工程协作？](../questions/Q-6055.md) · [在线阅读](https://mianstack.com/question/q-6055)
 - [Q-6117 这个岗位的成长路径与前任同事的发展情况如何？](../questions/Q-6117.md) · [在线阅读](https://mianstack.com/question/q-6117)
 - [Q-6118 岗位的薪资结构和绩效规则是怎样的？](../questions/Q-6118.md) · [在线阅读](https://mianstack.com/question/q-6118)

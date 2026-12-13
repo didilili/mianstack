@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 5,511 道题，分为 10 个专题。
+共 5,519 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -1673,6 +1673,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-55421 怎样把模型评估指标落实到工程测试中？](../questions/Q-55421.md) · [在线阅读](https://mianstack.com/question/q-55421)
 - [Q-55422 怎样用大模型作为自动评分器，如何处理评分偏差？](../questions/Q-55422.md) · [在线阅读](https://mianstack.com/question/q-55422)
 - [Q-55493 在 Oncall Agent 项目里，哪些指标能反映业务增长或处理效果？](../questions/Q-55493.md) · [在线阅读](https://mianstack.com/question/q-55493)
+- [Q-55739 消融实验怎样控制不同领域的样本占比，排除领域差异对结论的影响？](../questions/Q-55739.md) · [在线阅读](https://mianstack.com/question/q-55739)
+- [Q-55746 项目工具调用准确率的最终数值是初始水平还是优化结果，怎样说明改进过程？](../questions/Q-55746.md) · [在线阅读](https://mianstack.com/question/q-55746)
 - [Q-5576 Coding Agent 评测为什么要隔离 worktree，如何避免实验状态污染？](../questions/Q-5576.md) · [在线阅读](https://mianstack.com/question/q-5576)
 - [Q-5577 HumanEval、MBPP 和 APPS 如何组织编码任务并评测生成程序？](../questions/Q-5577.md) · [在线阅读](https://mianstack.com/question/q-5577)
 - [Q-5684 如何理解基于 KL 散度的 Agent 智力度量，其假设和实际调整边界是什么？](../questions/Q-5684.md) · [在线阅读](https://mianstack.com/question/q-5684)
@@ -2085,6 +2087,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-53497 Agent 调用外部接口时项目里是否硬编码接口，怎样管理配置？](../questions/Q-53497.md) · [在线阅读](https://mianstack.com/question/q-53497)
 - [Q-53873 项目文件如何在单件导入和批量导入之间选择？](../questions/Q-53873.md) · [在线阅读](https://mianstack.com/question/q-53873)
 - [Q-55364 面向消费者上线 AI 应用时，怎样过滤敏感词与违规内容？](../questions/Q-55364.md) · [在线阅读](https://mianstack.com/question/q-55364)
+- [Q-55769 把隐私数据输入模型时，怎样确保数据安全？](../questions/Q-55769.md) · [在线阅读](https://mianstack.com/question/q-55769)
 - [Q-5580 内容审核如何区分有害内容的引用与立场表达？](../questions/Q-5580.md) · [在线阅读](https://mianstack.com/question/q-5580)
 - [Q-5583 如何安全改写风险内容并验证合法语义保持？](../questions/Q-5583.md) · [在线阅读](https://mianstack.com/question/q-5583)
 - [Q-5614 如何为 Agent 设计安全的 Shell 命令执行工具？](../questions/Q-5614.md) · [在线阅读](https://mianstack.com/question/q-5614)
@@ -2910,6 +2913,9 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-54048 浏览器同源 SSE 连接数受哪些因素限制？](../questions/Q-54048.md) · [在线阅读](https://mianstack.com/question/q-54048)
 - [Q-54559 视频处理系统支持多大的单个视频，怎样确定上限？](../questions/Q-54559.md) · [在线阅读](https://mianstack.com/question/q-54559)
 - [Q-54562 长视频问答项目目前的性能瓶颈在哪，准备怎样优化？](../questions/Q-54562.md) · [在线阅读](https://mianstack.com/question/q-54562)
+- [Q-55749 前端在低性能设备上运行约 10MB 的 ONNX 模型时，怎样设计降级方案？](../questions/Q-55749.md) · [在线阅读](https://mianstack.com/question/q-55749)
+- [Q-55773 怎样分析并优化 AI 应用的性能？](../questions/Q-55773.md) · [在线阅读](https://mianstack.com/question/q-55773)
+- [Q-55777 长视频生成怎样权衡并发度、质量与成本？](../questions/Q-55777.md) · [在线阅读](https://mianstack.com/question/q-55777)
 - [Q-5668 视觉压缩与视觉语言解耦部署如何协同提高多模态推理效率？](../questions/Q-5668.md) · [在线阅读](https://mianstack.com/question/q-5668)
 - [Q-6369 LLM 服务中的 Goodput 如何定义和测量？](../questions/Q-6369.md) · [在线阅读](https://mianstack.com/question/q-6369)
 - [Q-6612 如何设计大模型 API 的输入、输出与上下文计费方案？](../questions/Q-6612.md) · [在线阅读](https://mianstack.com/question/q-6612)
@@ -4300,6 +4306,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-55590 你怎么看 AI 在软件开发中的应用和未来发展？](../questions/Q-55590.md) · [在线阅读](https://mianstack.com/question/q-55590)
 - [Q-5572 如何用 AI 交付多来源账单分析应用，并验证分析结果可信？](../questions/Q-5572.md) · [在线阅读](https://mianstack.com/question/q-5572)
 - [Q-5573 如何评估 AI Code Reviewer 的准确性并控制误报与漏报？](../questions/Q-5573.md) · [在线阅读](https://mianstack.com/question/q-5573)
+- [Q-55768 使用 AI 生成代码时，是否应该独立理解并重写每一行代码？](../questions/Q-55768.md) · [在线阅读](https://mianstack.com/question/q-55768)
 - [Q-5662 多模态模型如何根据界面设计生成代码并支持视觉反馈编辑？](../questions/Q-5662.md) · [在线阅读](https://mianstack.com/question/q-5662)
 - [Q-6057 如何在 CI/CD 中运行 Coding Agent 任务？](../questions/Q-6057.md) · [在线阅读](https://mianstack.com/question/q-6057)
 - [Q-6103 Coding Agent 如何保护用户已有的未提交改动？](../questions/Q-6103.md) · [在线阅读](https://mianstack.com/question/q-6103)
@@ -5556,6 +5563,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-55175 选一个你关注的近期热点，分析它为何传播起来。](../questions/Q-55175.md) · [在线阅读](https://mianstack.com/question/q-55175)
 - [Q-55187 一款 AI 产品如何从零开始做用户增长？](../questions/Q-55187.md) · [在线阅读](https://mianstack.com/question/q-55187)
 - [Q-55188 你怎样看待用友和金蝶的 ERP 产品？](../questions/Q-55188.md) · [在线阅读](https://mianstack.com/question/q-55188)
+- [Q-55727 Agent 算出的报价会导致商家亏损时，应该直接发给客户吗，怎样处理？](../questions/Q-55727.md) · [在线阅读](https://mianstack.com/question/q-55727)
 - [Q-5587 手动界面与 Agent Chat 如何划分操作和交互职责？](../questions/Q-5587.md) · [在线阅读](https://mianstack.com/question/q-5587)
 - [Q-6127 如何比较 Agent 框架能力与领域知识积累的长期价值？](../questions/Q-6127.md) · [在线阅读](https://mianstack.com/question/q-6127)
 - [Q-6132 垂直社区的 Agentic Search 如何形成相对通用 AI 搜索的差异化？](../questions/Q-6132.md) · [在线阅读](https://mianstack.com/question/q-6132)
