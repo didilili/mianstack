@@ -8787,7 +8787,7 @@
 - [Q-25775 新设岗位主要服务哪些业务，将承担哪些职责？](../questions/Q-25775.md) · [在线阅读](https://mianstack.com/question/q-25775)
 - [Q-2584 团队有多少人？](../questions/Q-2584.md) · [在线阅读](https://mianstack.com/question/q-2584) · **已有答案**
 - [Q-2585 岗位是今年新设还是一直存在？](../questions/Q-2585.md) · [在线阅读](https://mianstack.com/question/q-2585)
-- [Q-25898 AI 解决方案团队主要服务集团内部工厂还是外部客户？](../questions/Q-25898.md) · [在线阅读](https://mianstack.com/question/q-25898)
+- [Q-25898 团队的工业 AI 项目主要用于内部提效，还是服务外部客户？](../questions/Q-25898.md) · [在线阅读](https://mianstack.com/question/q-25898)
 - [Q-25899 团队的售前支持与项目交付分别占多少工作量？](../questions/Q-25899.md) · [在线阅读](https://mianstack.com/question/q-25899)
 - [Q-26394 学生缺少真实业务经历时，怎样选择能展现能力的项目？](../questions/Q-26394.md) · [在线阅读](https://mianstack.com/question/q-26394)
 - [Q-26395 准备云原生岗位时，应投入多少精力学习 Agent？](../questions/Q-26395.md) · [在线阅读](https://mianstack.com/question/q-26395)
