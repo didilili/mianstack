@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 5,519 道题，分为 10 个专题。
+共 5,535 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -1677,6 +1677,14 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-55746 项目工具调用准确率的最终数值是初始水平还是优化结果，怎样说明改进过程？](../questions/Q-55746.md) · [在线阅读](https://mianstack.com/question/q-55746)
 - [Q-5576 Coding Agent 评测为什么要隔离 worktree，如何避免实验状态污染？](../questions/Q-5576.md) · [在线阅读](https://mianstack.com/question/q-5576)
 - [Q-5577 HumanEval、MBPP 和 APPS 如何组织编码任务并评测生成程序？](../questions/Q-5577.md) · [在线阅读](https://mianstack.com/question/q-5577)
+- [Q-56038 如何评判金融业务问答结果是否正确？](../questions/Q-56038.md) · [在线阅读](https://mianstack.com/question/q-56038)
+- [Q-56043 项目中 Agent 选对工具的准确率是多少？](../questions/Q-56043.md) · [在线阅读](https://mianstack.com/question/q-56043)
+- [Q-56048 安全告警自动研判的准确度如何评估和提升？](../questions/Q-56048.md) · [在线阅读](https://mianstack.com/question/q-56048)
+- [Q-56064 智能客服上线后如何评测召回率和准确率？](../questions/Q-56064.md) · [在线阅读](https://mianstack.com/question/q-56064)
+- [Q-56067 做好 Agent 评测需要具备哪些能力？](../questions/Q-56067.md) · [在线阅读](https://mianstack.com/question/q-56067)
+- [Q-56068 测试 Coding Agent 是否需要类似 Dify 的平台？](../questions/Q-56068.md) · [在线阅读](https://mianstack.com/question/q-56068)
+- [Q-56069 Coding Agent 适合怎样的系统测试，如何组织测试任务体系？](../questions/Q-56069.md) · [在线阅读](https://mianstack.com/question/q-56069)
+- [Q-56071 你接触过哪些 Coding Agent 的基准测试？](../questions/Q-56071.md) · [在线阅读](https://mianstack.com/question/q-56071)
 - [Q-5684 如何理解基于 KL 散度的 Agent 智力度量，其假设和实际调整边界是什么？](../questions/Q-5684.md) · [在线阅读](https://mianstack.com/question/q-5684)
 - [Q-5688 Modality Integration Rate（MIR）如何度量模态融合并用于训练数据选择？](../questions/Q-5688.md) · [在线阅读](https://mianstack.com/question/q-5688)
 - [Q-5718 具身智能系统应如何评估闭环任务能力与真实部署可靠性？](../questions/Q-5718.md) · [在线阅读](https://mianstack.com/question/q-5718)
@@ -2090,6 +2098,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-55769 把隐私数据输入模型时，怎样确保数据安全？](../questions/Q-55769.md) · [在线阅读](https://mianstack.com/question/q-55769)
 - [Q-5580 内容审核如何区分有害内容的引用与立场表达？](../questions/Q-5580.md) · [在线阅读](https://mianstack.com/question/q-5580)
 - [Q-5583 如何安全改写风险内容并验证合法语义保持？](../questions/Q-5583.md) · [在线阅读](https://mianstack.com/question/q-5583)
+- [Q-56055 自动化安全测试 Agent 项目自身有哪些风险？](../questions/Q-56055.md) · [在线阅读](https://mianstack.com/question/q-56055)
+- [Q-56121 ARTEX 是开源的吗？](../questions/Q-56121.md) · [在线阅读](https://mianstack.com/question/q-56121)
 - [Q-5614 如何为 Agent 设计安全的 Shell 命令执行工具？](../questions/Q-5614.md) · [在线阅读](https://mianstack.com/question/q-5614)
 - [Q-5804 如何评价 AI 安全技术在生产应用中的价值与演进方向？](../questions/Q-5804.md) · [在线阅读](https://mianstack.com/question/q-5804)
 - [Q-5934 人物身份合成系统如何管理授权、来源标识与反滥用？](../questions/Q-5934.md) · [在线阅读](https://mianstack.com/question/q-5934)
@@ -4307,6 +4317,9 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-5572 如何用 AI 交付多来源账单分析应用，并验证分析结果可信？](../questions/Q-5572.md) · [在线阅读](https://mianstack.com/question/q-5572)
 - [Q-5573 如何评估 AI Code Reviewer 的准确性并控制误报与漏报？](../questions/Q-5573.md) · [在线阅读](https://mianstack.com/question/q-5573)
 - [Q-55768 使用 AI 生成代码时，是否应该独立理解并重写每一行代码？](../questions/Q-55768.md) · [在线阅读](https://mianstack.com/question/q-55768)
+- [Q-56070 Coding Agent 能完成哪些开发任务？](../questions/Q-56070.md) · [在线阅读](https://mianstack.com/question/q-56070)
+- [Q-56072 现阶段 Coding Agent 可以替代哪些人工开发工作？](../questions/Q-56072.md) · [在线阅读](https://mianstack.com/question/q-56072)
+- [Q-56122 市面上有哪些 Coding Agent 产品？](../questions/Q-56122.md) · [在线阅读](https://mianstack.com/question/q-56122)
 - [Q-5662 多模态模型如何根据界面设计生成代码并支持视觉反馈编辑？](../questions/Q-5662.md) · [在线阅读](https://mianstack.com/question/q-5662)
 - [Q-6057 如何在 CI/CD 中运行 Coding Agent 任务？](../questions/Q-6057.md) · [在线阅读](https://mianstack.com/question/q-6057)
 - [Q-6103 Coding Agent 如何保护用户已有的未提交改动？](../questions/Q-6103.md) · [在线阅读](https://mianstack.com/question/q-6103)
@@ -5565,6 +5578,9 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-55188 你怎样看待用友和金蝶的 ERP 产品？](../questions/Q-55188.md) · [在线阅读](https://mianstack.com/question/q-55188)
 - [Q-55727 Agent 算出的报价会导致商家亏损时，应该直接发给客户吗，怎样处理？](../questions/Q-55727.md) · [在线阅读](https://mianstack.com/question/q-55727)
 - [Q-5587 手动界面与 Agent Chat 如何划分操作和交互职责？](../questions/Q-5587.md) · [在线阅读](https://mianstack.com/question/q-5587)
+- [Q-56047 实习中是否参与过 SOC 的 AI 自动化运营，落地效果如何？](../questions/Q-56047.md) · [在线阅读](https://mianstack.com/question/q-56047)
+- [Q-56062 项目中为提升智能客服处理比例做了哪些建设，覆盖了哪些场景？](../questions/Q-56062.md) · [在线阅读](https://mianstack.com/question/q-56062)
+- [Q-56063 智能客服针对不同类型的问题分别采用了什么解决方案，如何落地？](../questions/Q-56063.md) · [在线阅读](https://mianstack.com/question/q-56063)
 - [Q-6127 如何比较 Agent 框架能力与领域知识积累的长期价值？](../questions/Q-6127.md) · [在线阅读](https://mianstack.com/question/q-6127)
 - [Q-6132 垂直社区的 Agentic Search 如何形成相对通用 AI 搜索的差异化？](../questions/Q-6132.md) · [在线阅读](https://mianstack.com/question/q-6132)
 - [Q-6309 从判别分类到生成对话与 Agent，研发任务和系统约束有哪些变化？](../questions/Q-6309.md) · [在线阅读](https://mianstack.com/question/q-6309)

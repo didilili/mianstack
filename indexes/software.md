@@ -6,7 +6,7 @@
 
 语言、框架、前后端、操作系统、网络、存储、并发与分布式系统。
 
-共 18,828 道题，分为 20 个专题。
+共 18,851 道题，分为 20 个专题。
 
 ## 页内导航
 
@@ -214,6 +214,7 @@
 - [Q-55119 Python 协程之间有哪些通信方式？](../questions/Q-55119.md) · [在线阅读](https://mianstack.com/question/q-55119)
 - [Q-55396 Python 中调用 print(*args) 会怎样展开参数和输出？](../questions/Q-55396.md) · [在线阅读](https://mianstack.com/question/q-55396)
 - [Q-55397 Python 中的 @ 运算符在 PyTorch 张量上表示什么？](../questions/Q-55397.md) · [在线阅读](https://mianstack.com/question/q-55397)
+- [Q-56060 FastAPI 中的异步请求处理是如何实现的？](../questions/Q-56060.md) · [在线阅读](https://mianstack.com/question/q-56060)
 - [Q-6194 FastAPI 服务如何组织数据库接入、会话与事务边界？](../questions/Q-6194.md) · [在线阅读](https://mianstack.com/question/q-6194)
 - [Q-6470 Python 如何通过扩展模块、ctypes 或 C API 调用本地库？](../questions/Q-6470.md) · [在线阅读](https://mianstack.com/question/q-6470)
 - [Q-6484 Python multiprocessing 与 ProcessPoolExecutor 如何提交任务、传递数据并回收进程？](../questions/Q-6484.md) · [在线阅读](https://mianstack.com/question/q-6484)
@@ -1585,6 +1586,7 @@
 - [Q-55541 Java 中常用哪些机制实现悲观锁？](../questions/Q-55541.md) · [在线阅读](https://mianstack.com/question/q-55541)
 - [Q-55543 哈希表在扩容时的重哈希怎样实现？](../questions/Q-55543.md) · [在线阅读](https://mianstack.com/question/q-55543)
 - [Q-55556 Java 项目中有哪些常用的死锁预防手段？](../questions/Q-55556.md) · [在线阅读](https://mianstack.com/question/q-55556)
+- [Q-56118 Java 中如何对集合里的字符串形式的数字求和？](../questions/Q-56118.md) · [在线阅读](https://mianstack.com/question/q-56118)
 - [Q-6185 Java 对象从创建到回收经历哪些阶段？](../questions/Q-6185.md) · [在线阅读](https://mianstack.com/question/q-6185) · **已有答案**
 - [Q-6760 Java 的 Map、Set 与 HashMap 分别是什么，有何关系？](../questions/Q-6760.md) · [在线阅读](https://mianstack.com/question/q-6760)
 - [Q-6956 MyBatis 与 MyBatis-Plus 的职责和使用方式有何区别？](../questions/Q-6956.md) · [在线阅读](https://mianstack.com/question/q-6956)
@@ -7013,6 +7015,7 @@
 - [Q-55665 CPU 指令流水线怎样工作，数据冒险与控制冒险如何产生和处理？](../questions/Q-55665.md) · [在线阅读](https://mianstack.com/question/q-55665)
 - [Q-55666 芯片从上电到 BootROM、Bootloader 和内核启动，各阶段怎样交接？](../questions/Q-55666.md) · [在线阅读](https://mianstack.com/question/q-55666)
 - [Q-55668 Linux CFS 调度器的基本原理是什么？](../questions/Q-55668.md) · [在线阅读](https://mianstack.com/question/q-55668)
+- [Q-56057 Linux 中使用什么命令远程登录服务器？](../questions/Q-56057.md) · [在线阅读](https://mianstack.com/question/q-56057)
 - [Q-6170 mmap 如何映射文件或共享内存，有哪些适用条件与生命周期边界？](../questions/Q-6170.md) · [在线阅读](https://mianstack.com/question/q-6170) · **已有答案**
 - [Q-6171 writev 如何聚合多个缓冲区，使用时怎样处理部分写入？](../questions/Q-6171.md) · [在线阅读](https://mianstack.com/question/q-6171)
 - [Q-6458 本地程序的代码、静态数据、堆与栈如何组织？](../questions/Q-6458.md) · [在线阅读](https://mianstack.com/question/q-6458) · **已有答案**
@@ -7981,6 +7984,8 @@
 - [Q-55522 除互斥锁外，常见并发锁有哪些，分别适用什么场景？](../questions/Q-55522.md) · [在线阅读](https://mianstack.com/question/q-55522)
 - [Q-55580 Controller 中两个互不依赖的耗时调用怎样并行执行？](../questions/Q-55580.md) · [在线阅读](https://mianstack.com/question/q-55580)
 - [Q-55603 Go 数组支持并发访问吗？](../questions/Q-55603.md) · [在线阅读](https://mianstack.com/question/q-55603)
+- [Q-56115 在 2 核 2 GB 的机器上执行日志统计，线程池大小如何确定？](../questions/Q-56115.md) · [在线阅读](https://mianstack.com/question/q-56115)
+- [Q-56119 你对项目中的线程池做过压力测试吗？](../questions/Q-56119.md) · [在线阅读](https://mianstack.com/question/q-56119)
 - [Q-6186 如何设计降低锁竞争的 Java 任务调度器？](../questions/Q-6186.md) · [在线阅读](https://mianstack.com/question/q-6186)
 - [Q-6312 速率令牌、并发许可与协程分别控制什么，配额应如何绑定资源？](../questions/Q-6312.md) · [在线阅读](https://mianstack.com/question/q-6312)
 - [Q-6482 C++ 线程、互斥锁、条件变量与原子操作如何协作管理推理队列？](../questions/Q-6482.md) · [在线阅读](https://mianstack.com/question/q-6482)
@@ -9201,6 +9206,7 @@
 - [Q-55642 有人认为 WebRTC 不适合 Agent 的语音识别链路，你怎样分析？](../questions/Q-55642.md) · [在线阅读](https://mianstack.com/question/q-55642)
 - [Q-55644 HTTP 请求或响应可以传输二进制数据吗？](../questions/Q-55644.md) · [在线阅读](https://mianstack.com/question/q-55644)
 - [Q-55792 运维中遇到过无线设备信号干扰吗，怎样定位和处理？](../questions/Q-55792.md) · [在线阅读](https://mianstack.com/question/q-55792)
+- [Q-56035 HTTP 401 和 403 各表示什么？](../questions/Q-56035.md) · [在线阅读](https://mianstack.com/question/q-56035)
 - [Q-5768 图像的 Base64 编码如何工作，有哪些传输与存储取舍？](../questions/Q-5768.md) · [在线阅读](https://mianstack.com/question/q-5768)
 - [Q-6466 socket 如何提供网络通信端点，与本地进程通信如何比较？](../questions/Q-6466.md) · [在线阅读](https://mianstack.com/question/q-6466)
 - [Q-6528 Clash 类代理客户端中 GUI、规则内核与远端节点分别承担什么职责？](../questions/Q-6528.md) · [在线阅读](https://mianstack.com/question/q-6528)
@@ -10717,6 +10723,9 @@
 - [Q-55578 千万级用户表 LEFT JOIN 千条日志表时，怎样判断驱动顺序和索引是否合适？](../questions/Q-55578.md) · [在线阅读](https://mianstack.com/question/q-55578)
 - [Q-55641 永久有效的积分批次多年累积，导致总积分查询变慢，怎样优化？](../questions/Q-55641.md) · [在线阅读](https://mianstack.com/question/q-55641)
 - [Q-55961 Elasticsearch 连续分页读取时，怎样确定每页 size，调大或调小有什么影响？](../questions/Q-55961.md) · [在线阅读](https://mianstack.com/question/q-55961)
+- [Q-56039 项目中的金融数据库是怎样构建的？](../questions/Q-56039.md) · [在线阅读](https://mianstack.com/question/q-56039)
+- [Q-56046 你在项目中使用过 MySQL 吗？](../questions/Q-56046.md) · [在线阅读](https://mianstack.com/question/q-56046)
+- [Q-56099 订单表已有主键、订单号唯一索引和用户 ID 索引，按用户和 DATE(create_time) 筛选后按修改时间倒序取前 50 条，为什么慢，如何优化？](../questions/Q-56099.md) · [在线阅读](https://mianstack.com/question/q-56099)
 - [Q-6044 常见数据库类型如何按数据模型与查询负载区分和选型？](../questions/Q-6044.md) · [在线阅读](https://mianstack.com/question/q-6044) · **已有答案**
 - [Q-6495 Python 如何使用数据库驱动与 Pandas 组织 SQL 读写？](../questions/Q-6495.md) · [在线阅读](https://mianstack.com/question/q-6495)
 - [Q-6550 数据库、DBMS 与数据库系统分别指什么？](../questions/Q-6550.md) · [在线阅读](https://mianstack.com/question/q-6550)
@@ -11708,6 +11717,8 @@
 - [Q-55782 为什么用 C++ 重写 Redis，自研版本要解决什么问题，相比官方版本有哪些取舍？](../questions/Q-55782.md) · [在线阅读](https://mianstack.com/question/q-55782)
 - [Q-55936 怎样用 Redis 批量扫描和 Lua 脚本原子清理过期的 ZSet 成员？](../questions/Q-55936.md) · [在线阅读](https://mianstack.com/question/q-55936)
 - [Q-55955 5000 个 Pod 同时缓存未命中时，怎样保护回源数仓并确定滑动窗口限流参数？](../questions/Q-55955.md) · [在线阅读](https://mianstack.com/question/q-55955)
+- [Q-56034 大批量更新数据库时，如何判断缓存延迟双删是否适用，怎样避免雪崩和击穿？](../questions/Q-56034.md) · [在线阅读](https://mianstack.com/question/q-56034)
+- [Q-56117 你平时使用 Redis 多吗，用在哪些场景？](../questions/Q-56117.md) · [在线阅读](https://mianstack.com/question/q-56117)
 - [Q-6041 LRU 缓存如何利用哈希表与双向链表维护最近使用顺序？](../questions/Q-6041.md) · [在线阅读](https://mianstack.com/question/q-6041)
 - [Q-6497 Python 如何连接 Redis 并完成可靠的基础读写？](../questions/Q-6497.md) · [在线阅读](https://mianstack.com/question/q-6497)
 - [Q-6638 Redis 哨兵模式如何监控故障并完成主从切换？](../questions/Q-6638.md) · [在线阅读](https://mianstack.com/question/q-6638)
@@ -12263,6 +12274,7 @@
 - [Q-55948 Worker 从队列取得任务后，怎样查询业务数据并执行处理？](../questions/Q-55948.md) · [在线阅读](https://mianstack.com/question/q-55948)
 - [Q-55949 Redis Stream 的 Worker 完成任务后才 ACK，慢任务会影响其他 Worker 领取消息吗？](../questions/Q-55949.md) · [在线阅读](https://mianstack.com/question/q-55949)
 - [Q-55951 飞书、微信消息接入中，客户端 WebSocket、服务端长连接与轮询各怎样分工？](../questions/Q-55951.md) · [在线阅读](https://mianstack.com/question/q-55951)
+- [Q-56081 消息渠道异常断开时，如何重连并处理可能丢失的消息？](../questions/Q-56081.md) · [在线阅读](https://mianstack.com/question/q-56081)
 - [Q-5764 常见流媒体协议有什么区别，如何按视频接入条件选择？](../questions/Q-5764.md) · [在线阅读](https://mianstack.com/question/q-5764)
 - [Q-6578 长连接模型服务如何处理消息边界、心跳、重连与背压？](../questions/Q-6578.md) · [在线阅读](https://mianstack.com/question/q-6578)
 - [Q-6652 Asynq 如何组织异步任务执行、重试与故障恢复，与通用消息队列有何区别？](../questions/Q-6652.md) · [在线阅读](https://mianstack.com/question/q-6652) · **已有答案**
@@ -12817,6 +12829,7 @@
 - [Q-55579 微服务调用部分成功、部分失败时，怎样保证最终一致？](../questions/Q-55579.md) · [在线阅读](https://mianstack.com/question/q-55579)
 - [Q-55937 Nacos 的服务注册与配置信息在 Java 内部采用哪些数据结构保存？](../questions/Q-55937.md) · [在线阅读](https://mianstack.com/question/q-55937)
 - [Q-55971 你用过哪些服务注册中心或配置中心？](../questions/Q-55971.md) · [在线阅读](https://mianstack.com/question/q-55971)
+- [Q-56108 事务补偿时，为什么让接口先返回并异步检查提交状态，而不继续同步重试？](../questions/Q-56108.md) · [在线阅读](https://mianstack.com/question/q-56108)
 - [Q-6650 Raft 如何实现复制日志的一致性，适用于哪些系统？](../questions/Q-6650.md) · [在线阅读](https://mianstack.com/question/q-6650) · **已有答案**
 - [Q-6651 etcd 与 Redis 有何区别，应如何按场景选择？](../questions/Q-6651.md) · [在线阅读](https://mianstack.com/question/q-6651)
 - [Q-6945 多人在线编辑同一内容时，如何处理并发修改并保证收敛？](../questions/Q-6945.md) · [在线阅读](https://mianstack.com/question/q-6945)
@@ -14002,6 +14015,8 @@
 - [Q-55605 如何区分缓存雪崩与缓存击穿，怎样处理？](../questions/Q-55605.md) · [在线阅读](https://mianstack.com/question/q-55605)
 - [Q-55606 Redis 中的键淘汰是什么意思？](../questions/Q-55606.md) · [在线阅读](https://mianstack.com/question/q-55606)
 - [Q-55607 Kafka 中的分区是什么？](../questions/Q-55607.md) · [在线阅读](https://mianstack.com/question/q-55607)
+- [Q-56058 项目中企业级数据处理的完整流程是怎样实现的？](../questions/Q-56058.md) · [在线阅读](https://mianstack.com/question/q-56058)
+- [Q-56113 每天数亿到数百亿条短信日志分散在多台机器上，如何用一台 2 核 2 GB 的机器统计各用户日、周、月的发送成功率？](../questions/Q-56113.md) · [在线阅读](https://mianstack.com/question/q-56113)
 - [Q-5765 如何使用视频处理工具接入、解码和读取视频流？](../questions/Q-5765.md) · [在线阅读](https://mianstack.com/question/q-5765)
 - [Q-5766 H.264 与 H.265 视频编码有什么区别？](../questions/Q-5766.md) · [在线阅读](https://mianstack.com/question/q-5766)
 - [Q-5767 YUV 类亮度色度表示如何组织图像，有什么优势与边界？](../questions/Q-5767.md) · [在线阅读](https://mianstack.com/question/q-5767)
@@ -14565,6 +14580,8 @@
 - [Q-55817 与银行进行业务交互时，怎样证明请求方的身份？](../questions/Q-55817.md) · [在线阅读](https://mianstack.com/question/q-55817)
 - [Q-55940 App 使用 4 位数字短信验证码登录时，怎样设计完整的安全与风控链路？](../questions/Q-55940.md) · [在线阅读](https://mianstack.com/question/q-55940)
 - [Q-55968 同一 URL 跳转方案怎样同时支持站内与站外目标，并防止参数注入或白名单内的非法操作？](../questions/Q-55968.md) · [在线阅读](https://mianstack.com/question/q-55968)
+- [Q-56049 你如何识别和研判木马、C2 等安全告警？](../questions/Q-56049.md) · [在线阅读](https://mianstack.com/question/q-56049)
+- [Q-56107 如何从密码学角度实现五人中至少三人签名才能通过？](../questions/Q-56107.md) · [在线阅读](https://mianstack.com/question/q-56107)
 - [Q-6516 Python eval 会执行什么，处理不可信表达式时有哪些边界？](../questions/Q-6516.md) · [在线阅读](https://mianstack.com/question/q-6516)
 - [Q-6534 使用代理后哪些参与方仍能看到流量信息，如何界定信任边界？](../questions/Q-6534.md) · [在线阅读](https://mianstack.com/question/q-6534)
 - [Q-6572 两台服务器如何通过 SSH 公钥认证建立连接并核对访问边界？](../questions/Q-6572.md) · [在线阅读](https://mianstack.com/question/q-6572)
@@ -16771,6 +16788,7 @@
 - [Q-55664 项目中的 UI 自动化执行方案与传统方案有什么区别？](../questions/Q-55664.md) · [在线阅读](https://mianstack.com/question/q-55664)
 - [Q-5574 什么是 AST，如何用于代码分析和测试？](../questions/Q-5574.md) · [在线阅读](https://mianstack.com/question/q-5574)
 - [Q-55962 改写查询或优化代码后，怎样验证前后结果一致？](../questions/Q-55962.md) · [在线阅读](https://mianstack.com/question/q-55962)
+- [Q-56033 Spring Boot 后端接口的测试流程是怎样的？](../questions/Q-56033.md) · [在线阅读](https://mianstack.com/question/q-56033)
 - [Q-6427 自动驾驶中的 V2X 通信应如何设计测试？](../questions/Q-6427.md) · [在线阅读](https://mianstack.com/question/q-6427)
 - [Q-6428 如何测试自动驾驶冗余系统的故障检测、切换与降级？](../questions/Q-6428.md) · [在线阅读](https://mianstack.com/question/q-6428)
 - [Q-6429 自动驾驶功能安全测试如何与适用标准和安全要求建立对应？](../questions/Q-6429.md) · [在线阅读](https://mianstack.com/question/q-6429)
@@ -18124,6 +18142,7 @@
 - [Q-54162 你实习中所说的搜集 B 端广告商业信息具体是做什么？](../questions/Q-54162.md) · [在线阅读](https://mianstack.com/question/q-54162)
 - [Q-55502 怎样测量项目宣称的百万 PPS 吞吐量？](../questions/Q-55502.md) · [在线阅读](https://mianstack.com/question/q-55502)
 - [Q-55935 广告召回白名单过滤如何通过 uint32 表示与哈希把线性查找降为常数时间查找？](../questions/Q-55935.md) · [在线阅读](https://mianstack.com/question/q-55935)
+- [Q-56114 如何在限定时间内加快海量短信日志成功率统计程序？](../questions/Q-56114.md) · [在线阅读](https://mianstack.com/question/q-56114)
 - [Q-6311 如何设计分布式训练集群的指标采集、聚合与分析链路？](../questions/Q-6311.md) · [在线阅读](https://mianstack.com/question/q-6311)
 - [Q-6473 如何联合调试器、内存检测与性能剖析定位本地服务问题？](../questions/Q-6473.md) · [在线阅读](https://mianstack.com/question/q-6473)
 - [Q-6527 对象池、连接池与模型池如何管理容量、复用和生命周期？](../questions/Q-6527.md) · [在线阅读](https://mianstack.com/question/q-6527)
@@ -18886,6 +18905,10 @@
 - [Q-55939 异步导入拆成主任务与多个子任务时，数据库表、状态流转和失败重试应怎样设计？](../questions/Q-55939.md) · [在线阅读](https://mianstack.com/question/q-55939)
 - [Q-55950 大量半小时以内且互有依赖的任务，怎样设计并发调度方案？](../questions/Q-55950.md) · [在线阅读](https://mianstack.com/question/q-55950)
 - [Q-55954 广告召回没有符合条件的结果时，怎样设计业务降级与兜底？](../questions/Q-55954.md) · [在线阅读](https://mianstack.com/question/q-55954)
+- [Q-56103 项目为什么选择 Flowable 工作流引擎，还有哪些替代方案？](../questions/Q-56103.md) · [在线阅读](https://mianstack.com/question/q-56103)
+- [Q-56104 原系统已有任务功能，为什么还要引入工作流引擎？](../questions/Q-56104.md) · [在线阅读](https://mianstack.com/question/q-56104)
+- [Q-56105 工作流如何从当前审批节点确定下一位审批人？](../questions/Q-56105.md) · [在线阅读](https://mianstack.com/question/q-56105)
+- [Q-56106 如何用 Flowable 实现五人中至少三人同意即可通过的会签？](../questions/Q-56106.md) · [在线阅读](https://mianstack.com/question/q-56106)
 - [Q-6613 如何设计结合规则与模型的实时金融风控体系？](../questions/Q-6613.md) · [在线阅读](https://mianstack.com/question/q-6613)
 - [Q-6620 需求不稳定时，如何联合优化商品入仓和仓库服务区域？](../questions/Q-6620.md) · [在线阅读](https://mianstack.com/question/q-6620)
 - [Q-6645 自动售卖机系统应如何建模和设计？](../questions/Q-6645.md) · [在线阅读](https://mianstack.com/question/q-6645)

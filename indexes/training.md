@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,033 道题，分为 9 个专题。
+共 2,035 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -295,6 +295,7 @@
 - [Q-5542 如何从 UI 操作流合成多轮对话 SFT 数据？](../questions/Q-5542.md) · [在线阅读](https://mianstack.com/question/q-5542)
 - [Q-5544 决策与预测任务应如何定义标签和监督信号？](../questions/Q-5544.md) · [在线阅读](https://mianstack.com/question/q-5544)
 - [Q-5563 长短推理链训练数据应如何按任务选择和配比？](../questions/Q-5563.md) · [在线阅读](https://mianstack.com/question/q-5563)
+- [Q-56037 金融业务问答的数据集是如何设计的？](../questions/Q-56037.md) · [在线阅读](https://mianstack.com/question/q-56037)
 - [Q-5624 探索性数据分析 EDA 应如何组织并指导建模？](../questions/Q-5624.md) · [在线阅读](https://mianstack.com/question/q-5624)
 - [Q-5634 机器学习中的特征编码与解码如何设计？](../questions/Q-5634.md) · [在线阅读](https://mianstack.com/question/q-5634)
 - [Q-5659 多模态预训练数据如何兼顾质量、规模与模态覆盖？](../questions/Q-5659.md) · [在线阅读](https://mianstack.com/question/q-5659)
@@ -1190,6 +1191,7 @@
 - [Q-55740 Agentic RL 的逐步奖励分配与 GIGPO 有何区别，同一状态下怎样比较不同候选动作？](../questions/Q-55740.md) · [在线阅读](https://mianstack.com/question/q-55740)
 - [Q-55742 GRPO 怎样加速，什么条件下可把 Reward Model 在线 Rollout 计算改为离线查表？](../questions/Q-55742.md) · [在线阅读](https://mianstack.com/question/q-55742)
 - [Q-55743 项目中的 Agentic RL 相比标准 GRPO 改动了哪些环节？](../questions/Q-55743.md) · [在线阅读](https://mianstack.com/question/q-55743)
+- [Q-56059 强化学习的损失函数如何体现策略优化目标？](../questions/Q-56059.md) · [在线阅读](https://mianstack.com/question/q-56059)
 - [Q-5663 多模态级联强化学习如何衔接离线优化与在线策略优化？](../questions/Q-5663.md) · [在线阅读](https://mianstack.com/question/q-5663)
 - [Q-5741 候选筛选、Best-of-N 与奖励驱动的策略训练有什么联系和区别？](../questions/Q-5741.md) · [在线阅读](https://mianstack.com/question/q-5741)
 - [Q-6039 离线与在线策略学习在数据来源、更新和验证上有什么区别？](../questions/Q-6039.md) · [在线阅读](https://mianstack.com/question/q-6039)

@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 2,349 道题，分为 9 个专题。
+共 2,351 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -2294,6 +2294,8 @@
 - [Q-55389 怎样用 SQL 查询课程平均值，并按平均值和课程号排序？](../questions/Q-55389.md) · [在线阅读](https://mianstack.com/question/q-55389)
 - [Q-55576 怎样用 SQL 查询指定日期有操作记录的用户及其详情？](../questions/Q-55576.md) · [在线阅读](https://mianstack.com/question/q-55576)
 - [Q-55947 用 SQL 统计最近一周每天的任务处理总数、成功数与失败数，并生成汇总。](../questions/Q-55947.md) · [在线阅读](https://mianstack.com/question/q-55947)
+- [Q-56111 短信日志包含用户 ID、手机号、发送状态和发送时间，如何用一条 SQL 按天、周、月统计各 B 端用户的发送成功率？](../questions/Q-56111.md) · [在线阅读](https://mianstack.com/question/q-56111)
+- [Q-56112 如何用一条 SQL 让每个用户占一行，分别列出昨天、上周和上月的短信发送成功率？](../questions/Q-56112.md) · [在线阅读](https://mianstack.com/question/q-56112)
 - [Q-6793 编写 SQL 查询 Employee 表中第 N 高的薪资。](../questions/Q-6793.md) · [在线阅读](https://mianstack.com/question/q-6793)
 - [Q-8159 给定 orders 和 refunds 表，统计每个城市的总收款、总退款和付款用户数。](../questions/Q-8159.md) · [在线阅读](https://mianstack.com/question/q-8159)
 - [Q-9512 关联班级和学生表，统计每班总人数及男女生人数。](../questions/Q-9512.md) · [在线阅读](https://mianstack.com/question/q-9512)

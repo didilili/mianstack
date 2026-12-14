@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 2,955 道题，分为 8 个专题。
+共 2,956 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -745,6 +745,7 @@
 - [Q-53390 音频 Tokenizer 怎样实现，使用单码本或多码本，训练是否只有重构损失？](../questions/Q-53390.md) · [在线阅读](https://mianstack.com/question/q-53390)
 - [Q-55394 哪些相对位置编码方案支持长度外推，适用条件是什么？](../questions/Q-55394.md) · [在线阅读](https://mianstack.com/question/q-55394)
 - [Q-55513 Token 与文字数量怎样换算？](../questions/Q-55513.md) · [在线阅读](https://mianstack.com/question/q-55513)
+- [Q-56120 RoPE 如何计算旋转位置编码，为什么适用于长文本建模？](../questions/Q-56120.md) · [在线阅读](https://mianstack.com/question/q-56120)
 - [Q-5664 多模态位置编码如何表达文本、图像和视频的空间与时间位置？](../questions/Q-5664.md) · [在线阅读](https://mianstack.com/question/q-5664)
 - [Q-5901 RoPE 相邻维配对与半区配对的实现有何差异，如何判断等价？](../questions/Q-5901.md) · [在线阅读](https://mianstack.com/question/q-5901)
 - [Q-6254 用基础操作实现一个简单 Tokenizer。](../questions/Q-6254.md) · [在线阅读](https://mianstack.com/question/q-6254)

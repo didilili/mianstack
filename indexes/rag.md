@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 1,438 道题，分为 13 个专题。
+共 1,441 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -703,6 +703,8 @@
 - [Q-53648 向量检索与通过 Elasticsearch 检索有什么区别？](../questions/Q-53648.md) · [在线阅读](https://mianstack.com/question/q-53648)
 - [Q-54862 你的 RAG 项目怎样把向量索引条目关联回原始数据？](../questions/Q-54862.md) · [在线阅读](https://mianstack.com/question/q-54862)
 - [Q-55535 怎样从原始文档构建向量检索索引库，底层怎样组织？](../questions/Q-55535.md) · [在线阅读](https://mianstack.com/question/q-55535)
+- [Q-56042 项目中的知识库如何选型？](../questions/Q-56042.md) · [在线阅读](https://mianstack.com/question/q-56042)
+- [Q-56044 在 RAG 中使用 Faiss 和 Elasticsearch 做检索有什么区别？](../questions/Q-56044.md) · [在线阅读](https://mianstack.com/question/q-56044)
 - [Q-7065 向量索引如何构建、查询和维护？](../questions/Q-7065.md) · [在线阅读](https://mianstack.com/question/q-7065)
 - [Q-7904 项目中哪些数据需要向量化，如何分配向量库与其他存储的职责？](../questions/Q-7904.md) · [在线阅读](https://mianstack.com/question/q-7904)
 - [Q-8439 项目为什么使用 Redis 做向量检索，与 Elasticsearch 向量检索如何比较？](../questions/Q-8439.md) · [在线阅读](https://mianstack.com/question/q-8439)
@@ -1209,6 +1211,7 @@
 - [Q-54106 CAS 如何通过硬件原子指令实现比较并交换？](../questions/Q-54106.md) · [在线阅读](https://mianstack.com/question/q-54106)
 - [Q-54515 Ragas 怎样计算 Faithfulness 和 Answer Relevance？](../questions/Q-54515.md) · [在线阅读](https://mianstack.com/question/q-54515)
 - [Q-54846 RAG 项目遇到过什么实际问题，你是怎样解决的？](../questions/Q-54846.md) · [在线阅读](https://mianstack.com/question/q-54846)
+- [Q-56065 用户问法变化导致智能客服召回率和准确率波动，如何解决？](../questions/Q-56065.md) · [在线阅读](https://mianstack.com/question/q-56065)
 - [Q-6123 如何验证多跳问答确实依赖支持证据，而非参数知识或捷径？](../questions/Q-6123.md) · [在线阅读](https://mianstack.com/question/q-6123)
 - [Q-7606 如何测试知识库的质量？](../questions/Q-7606.md) · [在线阅读](https://mianstack.com/question/q-7606) · **已有答案**
 - [Q-7726 已知评测题的 RAG 系统，如何评估真实用户问题上的回答质量？](../questions/Q-7726.md) · [在线阅读](https://mianstack.com/question/q-7726)
