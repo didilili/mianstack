@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 2,934 道题，分为 12 个专题。
+共 2,938 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -768,6 +768,8 @@
 - [Q-56080 项目里的渠道适配器定义了哪些接口？](../questions/Q-56080.md) · [在线阅读](https://mianstack.com/question/q-56080)
 - [Q-56086 你的 Agent 与 Codex、OpenClaw 的核心设计有何差异？](../questions/Q-56086.md) · [在线阅读](https://mianstack.com/question/q-56086)
 - [Q-56087 如何把通用 Agent 改造成能定位线上故障、发现操作隐患并主动提醒的企业运维助手？](../questions/Q-56087.md) · [在线阅读](https://mianstack.com/question/q-56087)
+- [Q-56184 为什么选择用 Agent 做会议室预约？](../questions/Q-56184.md) · [在线阅读](https://mianstack.com/question/q-56184)
+- [Q-56199 你的 Agent 怎样调用业务系统完成会议室预约？](../questions/Q-56199.md) · [在线阅读](https://mianstack.com/question/q-56199)
 - [Q-5681 类脑启发的 Agent 如何划分认知功能模块并组织决策闭环？](../questions/Q-5681.md) · [在线阅读](https://mianstack.com/question/q-5681)
 - [Q-5712 如何设计从自然语言指令到机器人动作的具身智能系统？](../questions/Q-5712.md) · [在线阅读](https://mianstack.com/question/q-5712)
 - [Q-6799 编写 Deep Research 的检索、证据整合与报告生成伪代码。](../questions/Q-6799.md) · [在线阅读](https://mianstack.com/question/q-6799)
@@ -969,6 +971,7 @@
 - [Q-55738 自我改进系统的新提案效果不达标时，怎样通过版本管理、校验和回滚恢复？](../questions/Q-55738.md) · [在线阅读](https://mianstack.com/question/q-55738)
 - [Q-55745 怎样理解 Agent 的长程任务，它与多 Agent 协作有什么关系？](../questions/Q-55745.md) · [在线阅读](https://mianstack.com/question/q-55745)
 - [Q-56089 用户从飞书要求汇总过去 24 小时的 Polymarket 热门盘口并生成 HTML 报告，Agent 如何执行？](../questions/Q-56089.md) · [在线阅读](https://mianstack.com/question/q-56089)
+- [Q-56192 为什么选择 ReAct 循环，而不先生成完整计划再执行？](../questions/Q-56192.md) · [在线阅读](https://mianstack.com/question/q-56192)
 - [Q-5675 多模态思维链如何结合感知证据与分步推理，与纯文本 CoT 有何不同？](../questions/Q-5675.md) · [在线阅读](https://mianstack.com/question/q-5675)
 - [Q-5682 Agent 世界模型如何权衡预测准确性与计算效率？](../questions/Q-5682.md) · [在线阅读](https://mianstack.com/question/q-5682)
 - [Q-5683 Agent 的情感状态如何表示，并量化其对决策的影响？](../questions/Q-5683.md) · [在线阅读](https://mianstack.com/question/q-5683)
@@ -2919,6 +2922,7 @@
 - [Q-5589 Deep Agents 如何组织长任务执行，有哪些工程收益和限制？](../questions/Q-5589.md) · [在线阅读](https://mianstack.com/question/q-5589)
 - [Q-55957 Pi-Agent 框架最突出的核心优势是什么？](../questions/Q-55957.md) · [在线阅读](https://mianstack.com/question/q-55957)
 - [Q-55958 怎样比较 Pi、Hermes、Codex、OpenClaw 等 Agent Harness 的性价比并做选型？](../questions/Q-55958.md) · [在线阅读](https://mianstack.com/question/q-55958)
+- [Q-56196 请介绍你的 Agent Harness 评测项目，包括被测对象、执行流程和个人职责。](../questions/Q-56196.md) · [在线阅读](https://mianstack.com/question/q-56196)
 - [Q-7004 是否了解 Pi Coding Agent？](../questions/Q-7004.md) · [在线阅读](https://mianstack.com/question/q-7004)
 - [Q-7018 Hermes Agent 和 OpenClaw 与 Harness Engineering 有什么关系？](../questions/Q-7018.md) · [在线阅读](https://mianstack.com/question/q-7018)
 - [Q-7019 Harness Engineering 与 MLOps 有什么区别？](../questions/Q-7019.md) · [在线阅读](https://mianstack.com/question/q-7019)

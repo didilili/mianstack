@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 9,522 道题，分为 9 个专题。
+共 9,535 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -249,6 +249,7 @@
 - [Q-56101 论文是在本科还是硕士期间发表的？](../questions/Q-56101.md) · [在线阅读](https://mianstack.com/question/q-56101)
 - [Q-56102 你获得保研资格主要依靠成绩还是竞赛？](../questions/Q-56102.md) · [在线阅读](https://mianstack.com/question/q-56102)
 - [Q-56109 导师有哪些国家项目或横向项目，你目前负责哪些？](../questions/Q-56109.md) · [在线阅读](https://mianstack.com/question/q-56109)
+- [Q-56127 你学过哪些操作系统和 TCP/IP 课程，接触过分页和地址转换吗？](../questions/Q-56127.md) · [在线阅读](https://mianstack.com/question/q-56127)
 - [Q-6592 为什么选择继续读研，而非本科毕业后就业？](../questions/Q-6592.md) · [在线阅读](https://mianstack.com/question/q-6592)
 - [Q-6593 本科与研究生之间为什么出现间隔期？](../questions/Q-6593.md) · [在线阅读](https://mianstack.com/question/q-6593)
 - [Q-6598 你的日常消费和订阅支出是怎样的？](../questions/Q-6598.md) · [在线阅读](https://mianstack.com/question/q-6598)
@@ -3565,6 +3566,7 @@
 - [Q-56052 护网期间你主要承担安全运营工作吗？](../questions/Q-56052.md) · [在线阅读](https://mianstack.com/question/q-56052)
 - [Q-56053 在授权的护网工作中，你发现过哪些安全问题，如何确认的？](../questions/Q-56053.md) · [在线阅读](https://mianstack.com/question/q-56053)
 - [Q-56054 项目的运行稳定性如何？](../questions/Q-56054.md) · [在线阅读](https://mianstack.com/question/q-56054)
+- [Q-56259 你在实习中用过哪些 Python 技术，分别完成了什么任务？](../questions/Q-56259.md) · [在线阅读](https://mianstack.com/question/q-56259)
 - [Q-7007 是否参与过数据清洗或模型训练工作？](../questions/Q-7007.md) · [在线阅读](https://mianstack.com/question/q-7007)
 - [Q-7465 做项目时参考过哪些外部资料，如何使用和验证？](../questions/Q-7465.md) · [在线阅读](https://mianstack.com/question/q-7465)
 - [Q-7619 请介绍 SRC 漏洞挖掘或攻防演练的实际经历。](../questions/Q-7619.md) · [在线阅读](https://mianstack.com/question/q-7619)
@@ -4929,6 +4931,7 @@
 - [Q-55602 你在课题组里有哪些合作经历？](../questions/Q-55602.md) · [在线阅读](https://mianstack.com/question/q-55602)
 - [Q-55616 过去工作中哪件事给你的压力最大？](../questions/Q-55616.md) · [在线阅读](https://mianstack.com/question/q-55616)
 - [Q-55815 实习单位属于甲方还是乙方，你承担了哪些沟通协调工作？](../questions/Q-55815.md) · [在线阅读](https://mianstack.com/question/q-55815)
+- [Q-56124 慢接口的瓶颈还没找到，团队马上要联调，你会怎么沟通和安排？](../questions/Q-56124.md) · [在线阅读](https://mianstack.com/question/q-56124)
 - [Q-5812 如何识别跨团队协作中的目标、利益与责任差异？](../questions/Q-5812.md) · [在线阅读](https://mianstack.com/question/q-5812)
 - [Q-6595 作为技术负责人，如何判断团队需要的人才与能力组合？](../questions/Q-6595.md) · [在线阅读](https://mianstack.com/question/q-6595)
 - [Q-6596 如何指导缺少经验的同事掌握新技术与研发流程？](../questions/Q-6596.md) · [在线阅读](https://mianstack.com/question/q-6596)
@@ -5364,6 +5367,7 @@
 - [Q-55818 Java 后端技术中，你最擅长哪些领域？](../questions/Q-55818.md) · [在线阅读](https://mianstack.com/question/q-55818)
 - [Q-55970 新技术的官方文档与实际预期不一致时，怎样设计实验进行核对？](../questions/Q-55970.md) · [在线阅读](https://mianstack.com/question/q-55970)
 - [Q-56050 你有过文件逆向分析的经历吗？](../questions/Q-56050.md) · [在线阅读](https://mianstack.com/question/q-56050)
+- [Q-56171 针对刚提到的个人不足，你有哪些具体改善计划？](../questions/Q-56171.md) · [在线阅读](https://mianstack.com/question/q-56171)
 - [Q-5738 不同 AI 岗位应如何规划数学基础与模型推导的准备？](../questions/Q-5738.md) · [在线阅读](https://mianstack.com/question/q-5738)
 - [Q-5798 如何通过可验证成果建立 AI 技术影响力？](../questions/Q-5798.md) · [在线阅读](https://mianstack.com/question/q-5798)
 - [Q-5807 算法工程师如何沉淀可迁移的技术、工程与业务能力？](../questions/Q-5807.md) · [在线阅读](https://mianstack.com/question/q-5807)
@@ -8524,6 +8528,8 @@
 - [Q-56076 你担心 AI 发展加剧互联网行业的竞争吗，准备如何应对？](../questions/Q-56076.md) · [在线阅读](https://mianstack.com/question/q-56076)
 - [Q-56110 能否接受后端业务开发和 Spark 数据清洗等大数据处理工作？](../questions/Q-56110.md) · [在线阅读](https://mianstack.com/question/q-56110)
 - [Q-56116 求职时你是否只看重互联网公司的规模，如何考虑具体工作内容？](../questions/Q-56116.md) · [在线阅读](https://mianstack.com/question/q-56116)
+- [Q-56170 实习期间能否保证全勤，有哪些可能需要请假的安排？](../questions/Q-56170.md) · [在线阅读](https://mianstack.com/question/q-56170)
+- [Q-56260 面试官发现系统中的简历头像与本人不符，你会怎样核实和说明？](../questions/Q-56260.md) · [在线阅读](https://mianstack.com/question/q-56260)
 - [Q-6030 你过往实习或工作的日常工作时间与出勤安排是怎样的？](../questions/Q-6030.md) · [在线阅读](https://mianstack.com/question/q-6030)
 - [Q-6594 你了解目标公司的新人培养方式吗，有哪些期待？](../questions/Q-6594.md) · [在线阅读](https://mianstack.com/question/q-6594)
 - [Q-6635 求职前是否向同学或从业者了解过岗位和市场情况？](../questions/Q-6635.md) · [在线阅读](https://mianstack.com/question/q-6635)
@@ -9546,6 +9552,13 @@
 - [Q-56077 目前部门里有多少实习生？](../questions/Q-56077.md) · [在线阅读](https://mianstack.com/question/q-56077)
 - [Q-56088 团队在哪些实际业务场景中使用 Agent？](../questions/Q-56088.md) · [在线阅读](https://mianstack.com/question/q-56088)
 - [Q-56100 公司目前是否越来越倾向于全栈开发？](../questions/Q-56100.md) · [在线阅读](https://mianstack.com/question/q-56100)
+- [Q-56172 新人入组后由谁分配任务，遇到问题向谁反馈？](../questions/Q-56172.md) · [在线阅读](https://mianstack.com/question/q-56172)
+- [Q-56173 相机固件测试除了 OTA 升级，还覆盖哪些功能？](../questions/Q-56173.md) · [在线阅读](https://mianstack.com/question/q-56173)
+- [Q-56189 这个岗位主要开发和应用 AI 测试工具吗，涉及哪些产品？](../questions/Q-56189.md) · [在线阅读](https://mianstack.com/question/q-56189)
+- [Q-56193 团队日常怎样评估 Agent 的实际效果？](../questions/Q-56193.md) · [在线阅读](https://mianstack.com/question/q-56193)
+- [Q-56201 测试开发实习生完成一项任务通常要经过哪些步骤？](../questions/Q-56201.md) · [在线阅读](https://mianstack.com/question/q-56201)
+- [Q-56237 岗位名称写的是 Agent 开发，团队的后端和 Agent 工作实际如何划分？](../questions/Q-56237.md) · [在线阅读](https://mianstack.com/question/q-56237)
+- [Q-56258 测试岗位是否只涉及 Web 和软件的外部测试，还会接触内部实现吗？](../questions/Q-56258.md) · [在线阅读](https://mianstack.com/question/q-56258)
 - [Q-6055 如何向团队了解模型迭代、评测基础设施与算法工程协作？](../questions/Q-6055.md) · [在线阅读](https://mianstack.com/question/q-6055)
 - [Q-6117 这个岗位的成长路径与前任同事的发展情况如何？](../questions/Q-6117.md) · [在线阅读](https://mianstack.com/question/q-6117)
 - [Q-6118 岗位的薪资结构和绩效规则是怎样的？](../questions/Q-6118.md) · [在线阅读](https://mianstack.com/question/q-6118)

@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,035 道题，分为 9 个专题。
+共 2,041 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -1668,6 +1668,12 @@
 - [Q-5610 GPU 异步执行中的同步错误和性能串行化应如何排查？](../questions/Q-5610.md) · [在线阅读](https://mianstack.com/question/q-5610)
 - [Q-5611 Nsight Systems 与 Nsight Compute 有什么区别，如何配合性能排查？](../questions/Q-5611.md) · [在线阅读](https://mianstack.com/question/q-5611)
 - [Q-5613 GPU 集群任务调度与普通 CPU 资源调度有什么区别？](../questions/Q-5613.md) · [在线阅读](https://mianstack.com/question/q-5613)
+- [Q-56134 PCP 与张量并行（TP）分别沿哪些维度切分计算？](../questions/Q-56134.md) · [在线阅读](https://mianstack.com/question/q-56134)
+- [Q-56143 多张 GPU 能直接访问彼此的显存吗，是否可以视作统一显存池？](../questions/Q-56143.md) · [在线阅读](https://mianstack.com/question/q-56143)
+- [Q-56149 Ring Attention 和 AllGather 的总通信量相同吗？](../questions/Q-56149.md) · [在线阅读](https://mianstack.com/question/q-56149)
+- [Q-56157 扩大 TP 后通信量增加，为什么通信未必成为瓶颈？](../questions/Q-56157.md) · [在线阅读](https://mianstack.com/question/q-56157)
+- [Q-56159 上下文并行切分 token 时，怎样平衡各卡的注意力计算负载？](../questions/Q-56159.md) · [在线阅读](https://mianstack.com/question/q-56159)
+- [Q-56164 推理部署在什么情况下优先选流水线并行而非张量并行？](../questions/Q-56164.md) · [在线阅读](https://mianstack.com/question/q-56164)
 - [Q-5743 什么是 GPU 显存带宽？](../questions/Q-5743.md) · [在线阅读](https://mianstack.com/question/q-5743)
 - [Q-5746 什么是异构计算，如何组织不同处理器协同？](../questions/Q-5746.md) · [在线阅读](https://mianstack.com/question/q-5746)
 - [Q-5770 x86 与 ARM 在深度学习部署中有哪些差异？](../questions/Q-5770.md) · [在线阅读](https://mianstack.com/question/q-5770)

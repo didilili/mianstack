@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 2,956 道题，分为 8 个专题。
+共 2,986 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -273,6 +273,8 @@
 - [Q-55295 Transformer 的自注意力如何计算？](../questions/Q-55295.md) · [在线阅读](https://mianstack.com/question/q-55295)
 - [Q-55300 怎样并行计算注意力的 Q、K、V？请写出伪代码。](../questions/Q-55300.md) · [在线阅读](https://mianstack.com/question/q-55300)
 - [Q-55313 给出批大小、序列长度、隐藏维和头数，怎样估算多头注意力层的参数量？](../questions/Q-55313.md) · [在线阅读](https://mianstack.com/question/q-55313)
+- [Q-56139 相比 MHA，GQA 节省了哪些开销，注意力计算量会怎样变化？](../questions/Q-56139.md) · [在线阅读](https://mianstack.com/question/q-56139)
+- [Q-56155 Ring Attention 为什么可以在 KV 尚未全部传完时开始计算？](../questions/Q-56155.md) · [在线阅读](https://mianstack.com/question/q-56155)
 - [Q-6014 Deformable Attention 如何用学习采样点组织多尺度视觉交互？](../questions/Q-6014.md) · [在线阅读](https://mianstack.com/question/q-6014)
 - [Q-6025 压缩稀疏注意力如何结合历史 KV 聚合、稀疏选择与局部窗口？](../questions/Q-6025.md) · [在线阅读](https://mianstack.com/question/q-6025)
 - [Q-6063 实现 ALiBi 的多头位置偏置并接入注意力。](../questions/Q-6063.md) · [在线阅读](https://mianstack.com/question/q-6063)
@@ -836,6 +838,7 @@
 - [Q-52687 共模抑制比的公式是什么，如何理解差模信号？](../questions/Q-52687.md) · [在线阅读](https://mianstack.com/question/q-52687)
 - [Q-53496 大模型推理时除模型权重外还有哪些主要内存开销？](../questions/Q-53496.md) · [在线阅读](https://mianstack.com/question/q-53496)
 - [Q-54505 Transformer Decoder 自回归解码的完整流程是什么？](../questions/Q-54505.md) · [在线阅读](https://mianstack.com/question/q-54505)
+- [Q-56166 用 MTP 做投机解码时，候选 token 如何生成和校验？](../questions/Q-56166.md) · [在线阅读](https://mianstack.com/question/q-56166)
 - [Q-5740 Test-Time Scaling 如何用推理计算换取质量，有哪些收益边界？](../questions/Q-5740.md) · [在线阅读](https://mianstack.com/question/q-5740)
 - [Q-5786 SGLang 的前端 DSL 如何表达结构化生成与分支程序？](../questions/Q-5786.md) · [在线阅读](https://mianstack.com/question/q-5786)
 - [Q-6091 实现草稿生成、主模型验证与拒绝修正的投机解码。](../questions/Q-6091.md) · [在线阅读](https://mianstack.com/question/q-6091)
@@ -1129,6 +1132,33 @@
 - [Q-5601 在线推理请求被抢占后，如何恢复计算和 KV 状态？](../questions/Q-5601.md) · [在线阅读](https://mianstack.com/question/q-5601)
 - [Q-5602 低精度浮点与整数量化在表示、缩放和硬件执行上有什么区别？](../questions/Q-5602.md) · [在线阅读](https://mianstack.com/question/q-5602)
 - [Q-5606 CUDA Graph 如何降低推理提交开销，对形状和显存有什么要求？](../questions/Q-5606.md) · [在线阅读](https://mianstack.com/question/q-5606)
+- [Q-56132 推理预填充阶段的上下文并行（PCP）如何工作？](../questions/Q-56132.md) · [在线阅读](https://mianstack.com/question/q-56132)
+- [Q-56133 PCP 沿哪个维度切分 Q、K、V，各卡看到的张量形状怎样变化？](../questions/Q-56133.md) · [在线阅读](https://mianstack.com/question/q-56133)
+- [Q-56135 哪类模型和输入负载适合使用 PCP？](../questions/Q-56135.md) · [在线阅读](https://mianstack.com/question/q-56135)
+- [Q-56136 PCP 主要解决长上下文的显存容量问题，还是预填充速度问题？](../questions/Q-56136.md) · [在线阅读](https://mianstack.com/question/q-56136)
+- [Q-56137 不开启 PCP 时，怎样判断模型能否原生处理 256K 输入？](../questions/Q-56137.md) · [在线阅读](https://mianstack.com/question/q-56137)
+- [Q-56138 GQA 模型处理 256K 输入时，怎样决定是否开启 PCP？](../questions/Q-56138.md) · [在线阅读](https://mianstack.com/question/q-56138)
+- [Q-56140 100K 输入的前 50K 命中前缀缓存，PCP 怎样切分剩余的 50K？](../questions/Q-56140.md) · [在线阅读](https://mianstack.com/question/q-56140)
+- [Q-56141 PCP 中命中的前缀 KV 缓存应在各卡复制还是分片存放？](../questions/Q-56141.md) · [在线阅读](https://mianstack.com/question/q-56141)
+- [Q-56142 历史 KV 缓存分片在多张卡上，各卡计算注意力时如何使用完整历史？](../questions/Q-56142.md) · [在线阅读](https://mianstack.com/question/q-56142)
+- [Q-56144 PCP 命中前缀缓存会触发两次 AllGather 吗，取决于什么？](../questions/Q-56144.md) · [在线阅读](https://mianstack.com/question/q-56144)
+- [Q-56145 前缀缓存的元数据能直接参与注意力计算吗？](../questions/Q-56145.md) · [在线阅读](https://mianstack.com/question/q-56145)
+- [Q-56146 100K 输入中前 50K 命中缓存时，怎样估算 PCP 实际传输的 KV 数据量？](../questions/Q-56146.md) · [在线阅读](https://mianstack.com/question/q-56146)
+- [Q-56147 长序列预填充时 AllGather 通信压力过大，怎样优化？](../questions/Q-56147.md) · [在线阅读](https://mianstack.com/question/q-56147)
+- [Q-56148 Ring Attention 如何让 KV 通信与注意力计算重叠？](../questions/Q-56148.md) · [在线阅读](https://mianstack.com/question/q-56148)
+- [Q-56150 N 张卡上的 Ring Attention 一定要执行 N−1 轮注意力计算吗？](../questions/Q-56150.md) · [在线阅读](https://mianstack.com/question/q-56150)
+- [Q-56151 把注意力拆成多轮计算会增加多少算子启动开销？](../questions/Q-56151.md) · [在线阅读](https://mianstack.com/question/q-56151)
+- [Q-56152 PCP 并行度怎样影响 Ring Attention 的性能？](../questions/Q-56152.md) · [在线阅读](https://mianstack.com/question/q-56152)
+- [Q-56153 用 AllGather 实现 PCP 时有哪些性能和显存方面的局限？](../questions/Q-56153.md) · [在线阅读](https://mianstack.com/question/q-56153)
+- [Q-56154 PCP 的 AllGather 出现在计算流程的哪一步，为什么要聚合 KV，执行几次？](../questions/Q-56154.md) · [在线阅读](https://mianstack.com/question/q-56154)
+- [Q-56158 Ring Attention 会引入哪些额外开销？](../questions/Q-56158.md) · [在线阅读](https://mianstack.com/question/q-56158)
+- [Q-56160 为什么要把 Chunked Prefill 与流水线并行结合，两者怎样配合执行？](../questions/Q-56160.md) · [在线阅读](https://mianstack.com/question/q-56160)
+- [Q-56161 固定分块大小的预填充为什么容易产生流水线气泡？](../questions/Q-56161.md) · [在线阅读](https://mianstack.com/question/q-56161)
+- [Q-56162 分块预填充时，为什么越靠后的等长分块可能算得越慢？](../questions/Q-56162.md) · [在线阅读](https://mianstack.com/question/q-56162)
+- [Q-56163 怎样把流水线气泡从 2 秒压到 200 毫秒，端到端时延改善了多少？](../questions/Q-56163.md) · [在线阅读](https://mianstack.com/question/q-56163)
+- [Q-56165 流水线分块预填充更适合 PD 分离还是混合部署，主要优化 TTFT 还是 TPOT？](../questions/Q-56165.md) · [在线阅读](https://mianstack.com/question/q-56165)
+- [Q-56167 哪些推理场景不适合开启 MTP？](../questions/Q-56167.md) · [在线阅读](https://mianstack.com/question/q-56167)
+- [Q-56168 怎样判断推理瓶颈来自显存容量、带宽还是算力，并决定何时关闭 MTP？](../questions/Q-56168.md) · [在线阅读](https://mianstack.com/question/q-56168)
 - [Q-5678 视觉 Token 剪枝与合并如何利用文本相关性和模型阶段选择保留信息？](../questions/Q-5678.md) · [在线阅读](https://mianstack.com/question/q-5678)
 - [Q-5687 通道级混合精度量化如何按显著性分配位宽？](../questions/Q-5687.md) · [在线阅读](https://mianstack.com/question/q-5687)
 - [Q-5737 NF4 如何表示和量化权重，与普通整数或浮点低精度表示有什么区别？](../questions/Q-5737.md) · [在线阅读](https://mianstack.com/question/q-5737)

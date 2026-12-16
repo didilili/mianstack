@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 2,351 道题，分为 9 个专题。
+共 2,354 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -714,6 +714,7 @@
 - [Q-55439 布隆过滤器有哪些局限？](../questions/Q-55439.md) · [在线阅读](https://mianstack.com/question/q-55439)
 - [Q-55505 Cuckoo Filter 怎样支持元素计数？](../questions/Q-55505.md) · [在线阅读](https://mianstack.com/question/q-55505)
 - [Q-55788 树这种数据结构是什么，适合哪些应用场景？](../questions/Q-55788.md) · [在线阅读](https://mianstack.com/question/q-55788)
+- [Q-56213 先进后出和后进先出描述的是同一种顺序吗？](../questions/Q-56213.md) · [在线阅读](https://mianstack.com/question/q-56213)
 - [Q-5769 什么是二维数据的蛇形或 Zigzag 访问顺序？](../questions/Q-5769.md) · [在线阅读](https://mianstack.com/question/q-5769)
 - [Q-6038 BFS 与 DFS 如何组织遍历，各有什么复杂度和适用边界？](../questions/Q-6038.md) · [在线阅读](https://mianstack.com/question/q-6038)
 - [Q-6289 满、完美、完全、搜索与平衡二叉树有哪些定义和节点高度性质？](../questions/Q-6289.md) · [在线阅读](https://mianstack.com/question/q-6289)
@@ -1070,6 +1071,7 @@
 - [Q-55536 允许修改原数组时，怎样在线性时间、常数空间下统计无序数组元素频率？](../questions/Q-55536.md) · [在线阅读](https://mianstack.com/question/q-55536)
 - [Q-55634 把苹果分成两堆，使两堆重量的异或值相等，另一方按正常加法得到的总重量最大。](../questions/Q-55634.md) · [在线阅读](https://mianstack.com/question/q-55634)
 - [Q-55635 实现仅包含加减号、数字和空格的表达式计算器。](../questions/Q-55635.md) · [在线阅读](https://mianstack.com/question/q-55635)
+- [Q-56240 给定可含负数的整数数组，求元素和至少为 K 的最短非空连续子数组长度，不存在时返回 −1。](../questions/Q-56240.md) · [在线阅读](https://mianstack.com/question/q-56240)
 - [Q-6040 读取文本中的 3×3 井字棋棋盘，判断当前玩家是否获胜。](../questions/Q-6040.md) · [在线阅读](https://mianstack.com/question/q-6040)
 - [Q-6046 求两个有序列表的相同元素，并分析时间与空间复杂度。](../questions/Q-6046.md) · [在线阅读](https://mianstack.com/question/q-6046)
 - [Q-6197 求包含目标字符串全部字符的最小覆盖子串。](../questions/Q-6197.md) · [在线阅读](https://mianstack.com/question/q-6197) · **已有答案**
@@ -2296,6 +2298,7 @@
 - [Q-55947 用 SQL 统计最近一周每天的任务处理总数、成功数与失败数，并生成汇总。](../questions/Q-55947.md) · [在线阅读](https://mianstack.com/question/q-55947)
 - [Q-56111 短信日志包含用户 ID、手机号、发送状态和发送时间，如何用一条 SQL 按天、周、月统计各 B 端用户的发送成功率？](../questions/Q-56111.md) · [在线阅读](https://mianstack.com/question/q-56111)
 - [Q-56112 如何用一条 SQL 让每个用户占一行，分别列出昨天、上周和上月的短信发送成功率？](../questions/Q-56112.md) · [在线阅读](https://mianstack.com/question/q-56112)
+- [Q-56125 用 SQL 统计今天各有告警区域的告警总数、新告警数与关闭数，已知业务时区的起止时间，怎样写？](../questions/Q-56125.md) · [在线阅读](https://mianstack.com/question/q-56125)
 - [Q-6793 编写 SQL 查询 Employee 表中第 N 高的薪资。](../questions/Q-6793.md) · [在线阅读](https://mianstack.com/question/q-6793)
 - [Q-8159 给定 orders 和 refunds 表，统计每个城市的总收款、总退款和付款用户数。](../questions/Q-8159.md) · [在线阅读](https://mianstack.com/question/q-8159)
 - [Q-9512 关联班级和学生表，统计每班总人数及男女生人数。](../questions/Q-9512.md) · [在线阅读](https://mianstack.com/question/q-9512)

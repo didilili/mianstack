@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 1,441 道题，分为 13 个专题。
+共 1,444 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -950,6 +950,7 @@
 - [Q-5426 从零实现 TF-IDF 文本特征。](../questions/Q-5426.md) · [在线阅读](https://mianstack.com/question/q-5426)
 - [Q-54468 稀疏检索和稠密向量检索各适合哪些查询？](../questions/Q-54468.md) · [在线阅读](https://mianstack.com/question/q-54468)
 - [Q-5533 RAG 如何解析文档中的引用并检索被引用内容？](../questions/Q-5533.md) · [在线阅读](https://mianstack.com/question/q-5533)
+- [Q-56190 你的 RAG 项目怎样筛选证据，决定哪些检索结果交给模型？](../questions/Q-56190.md) · [在线阅读](https://mianstack.com/question/q-56190)
 - [Q-5676 生成式检索如何学习文档标识并由查询生成检索结果？](../questions/Q-5676.md) · [在线阅读](https://mianstack.com/question/q-5676)
 - [Q-6306 粗粒度定位再细粒度检索如何设计，并避免上游漏召回？](../questions/Q-6306.md) · [在线阅读](https://mianstack.com/question/q-6306)
 - [Q-6642 如何从历史黑产交易中检索行为异常相似的风险案例？](../questions/Q-6642.md) · [在线阅读](https://mianstack.com/question/q-6642)
@@ -1212,6 +1213,8 @@
 - [Q-54515 Ragas 怎样计算 Faithfulness 和 Answer Relevance？](../questions/Q-54515.md) · [在线阅读](https://mianstack.com/question/q-54515)
 - [Q-54846 RAG 项目遇到过什么实际问题，你是怎样解决的？](../questions/Q-54846.md) · [在线阅读](https://mianstack.com/question/q-54846)
 - [Q-56065 用户问法变化导致智能客服召回率和准确率波动，如何解决？](../questions/Q-56065.md) · [在线阅读](https://mianstack.com/question/q-56065)
+- [Q-56248 测试 RAG 客服时，从哪里采样问题，怎样覆盖实际业务？](../questions/Q-56248.md) · [在线阅读](https://mianstack.com/question/q-56248)
+- [Q-56249 如何结合业务文档和历史人工客服记录判断 RAG 客服回复是否正确？](../questions/Q-56249.md) · [在线阅读](https://mianstack.com/question/q-56249)
 - [Q-6123 如何验证多跳问答确实依赖支持证据，而非参数知识或捷径？](../questions/Q-6123.md) · [在线阅读](https://mianstack.com/question/q-6123)
 - [Q-7606 如何测试知识库的质量？](../questions/Q-7606.md) · [在线阅读](https://mianstack.com/question/q-7606) · **已有答案**
 - [Q-7726 已知评测题的 RAG 系统，如何评估真实用户问题上的回答质量？](../questions/Q-7726.md) · [在线阅读](https://mianstack.com/question/q-7726)
