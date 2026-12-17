@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 2,938 道题，分为 12 个专题。
+共 2,945 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -376,6 +376,8 @@
 - [Q-55460 你的多 Agent 项目把哪些信息放进共享内存？](../questions/Q-55460.md) · [在线阅读](https://mianstack.com/question/q-55460)
 - [Q-55461 多个 Agent 怎样按依赖顺序读取共享内存并推进任务？](../questions/Q-55461.md) · [在线阅读](https://mianstack.com/question/q-55461)
 - [Q-56096 Agent 运行中如何划分 Session、Turn 和 Step？](../questions/Q-56096.md) · [在线阅读](https://mianstack.com/question/q-56096)
+- [Q-56282 为什么 Agent 会反复调用同一个工具，陷入循环？](../questions/Q-56282.md) · [在线阅读](https://mianstack.com/question/q-56282)
+- [Q-56286 Agent Loop 与预先编排的 Workflow 在实现上各有哪些优势和限制？](../questions/Q-56286.md) · [在线阅读](https://mianstack.com/question/q-56286)
 - [Q-5711 什么是具身智能，感知、行动与环境反馈如何形成闭环？](../questions/Q-5711.md) · [在线阅读](https://mianstack.com/question/q-5711)
 - [Q-7096 为什么 ReAct 提出后，Agent 应用到较晚阶段才广泛流行？](../questions/Q-7096.md) · [在线阅读](https://mianstack.com/question/q-7096)
 - [Q-9493 Agent 开发与传统前后端开发有哪些区别？](../questions/Q-9493.md) · [在线阅读](https://mianstack.com/question/q-9493) · **已有答案**
@@ -972,6 +974,8 @@
 - [Q-55745 怎样理解 Agent 的长程任务，它与多 Agent 协作有什么关系？](../questions/Q-55745.md) · [在线阅读](https://mianstack.com/question/q-55745)
 - [Q-56089 用户从飞书要求汇总过去 24 小时的 Polymarket 热门盘口并生成 HTML 报告，Agent 如何执行？](../questions/Q-56089.md) · [在线阅读](https://mianstack.com/question/q-56089)
 - [Q-56192 为什么选择 ReAct 循环，而不先生成完整计划再执行？](../questions/Q-56192.md) · [在线阅读](https://mianstack.com/question/q-56192)
+- [Q-56283 Plan、Execute 和 Replan 分别承担什么职责，如何衔接？](../questions/Q-56283.md) · [在线阅读](https://mianstack.com/question/q-56283)
+- [Q-56284 为什么项目中的两个 Agent 采用了不同的执行流程？](../questions/Q-56284.md) · [在线阅读](https://mianstack.com/question/q-56284)
 - [Q-5675 多模态思维链如何结合感知证据与分步推理，与纯文本 CoT 有何不同？](../questions/Q-5675.md) · [在线阅读](https://mianstack.com/question/q-5675)
 - [Q-5682 Agent 世界模型如何权衡预测准确性与计算效率？](../questions/Q-5682.md) · [在线阅读](https://mianstack.com/question/q-5682)
 - [Q-5683 Agent 的情感状态如何表示，并量化其对决策的影响？](../questions/Q-5683.md) · [在线阅读](https://mianstack.com/question/q-5683)
@@ -1496,6 +1500,7 @@
 - [Q-55765 一个长程任务为什么可能需要跨会话检索，而不只使用当前会话？](../questions/Q-55765.md) · [在线阅读](https://mianstack.com/question/q-55765)
 - [Q-55766 项目里的平台记忆具体保存哪些内容？](../questions/Q-55766.md) · [在线阅读](https://mianstack.com/question/q-55766)
 - [Q-55781 GPT 的记忆从存入、提取到整理分别怎样工作？](../questions/Q-55781.md) · [在线阅读](https://mianstack.com/question/q-55781)
+- [Q-56287 常见的 Agent 长期记忆方案有哪些，各自适合什么场景？](../questions/Q-56287.md) · [在线阅读](https://mianstack.com/question/q-56287)
 - [Q-5685 神经记忆网络如何通过稀疏激活完成记忆编码与召回？](../questions/Q-5685.md) · [在线阅读](https://mianstack.com/question/q-5685)
 - [Q-6106 如何追踪 Agent 经验更新的来源与版本，并定位导致退化的更新？](../questions/Q-6106.md) · [在线阅读](https://mianstack.com/question/q-6106)
 - [Q-6128 Agent 记忆中的时序知识图谱如何表示变化并支持历史查询？](../questions/Q-6128.md) · [在线阅读](https://mianstack.com/question/q-6128)
@@ -2138,6 +2143,8 @@
 - [Q-53831 你是否会做驱动开发，有哪些经验？](../questions/Q-53831.md) · [在线阅读](https://mianstack.com/question/q-53831)
 - [Q-55369 怎样把给定的 AI 编程流程设计成可复用 Skill？](../questions/Q-55369.md) · [在线阅读](https://mianstack.com/question/q-55369)
 - [Q-56066 如何让客服 Agent 通过诊断、调整 Skill 和效果验证持续改进？](../questions/Q-56066.md) · [在线阅读](https://mianstack.com/question/q-56066)
+- [Q-56313 为什么要开发编写测试用例的 Skill，具体怎样实现？](../questions/Q-56313.md) · [在线阅读](https://mianstack.com/question/q-56313)
+- [Q-56314 你开发的 Skill 有哪些团队成员在使用，如何共享和维护？](../questions/Q-56314.md) · [在线阅读](https://mianstack.com/question/q-56314)
 - [Q-6121 没有历史轨迹时，如何通过生成与验证闭环构建 Agent Skill？](../questions/Q-6121.md) · [在线阅读](https://mianstack.com/question/q-6121)
 - [Q-7091 Skill 与 Few-shot 提示有什么区别？](../questions/Q-7091.md) · [在线阅读](https://mianstack.com/question/q-7091)
 - [Q-7296 项目中如何编排 Agent Skills，并防止任务偏离目标？](../questions/Q-7296.md) · [在线阅读](https://mianstack.com/question/q-7296)

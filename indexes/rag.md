@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 1,444 道题，分为 13 个专题。
+共 1,447 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -951,6 +951,7 @@
 - [Q-54468 稀疏检索和稠密向量检索各适合哪些查询？](../questions/Q-54468.md) · [在线阅读](https://mianstack.com/question/q-54468)
 - [Q-5533 RAG 如何解析文档中的引用并检索被引用内容？](../questions/Q-5533.md) · [在线阅读](https://mianstack.com/question/q-5533)
 - [Q-56190 你的 RAG 项目怎样筛选证据，决定哪些检索结果交给模型？](../questions/Q-56190.md) · [在线阅读](https://mianstack.com/question/q-56190)
+- [Q-56285 知识库收到在线请求后，怎样从查询文本得到相关片段？](../questions/Q-56285.md) · [在线阅读](https://mianstack.com/question/q-56285)
 - [Q-5676 生成式检索如何学习文档标识并由查询生成检索结果？](../questions/Q-5676.md) · [在线阅读](https://mianstack.com/question/q-5676)
 - [Q-6306 粗粒度定位再细粒度检索如何设计，并避免上游漏召回？](../questions/Q-6306.md) · [在线阅读](https://mianstack.com/question/q-6306)
 - [Q-6642 如何从历史黑产交易中检索行为异常相似的风险案例？](../questions/Q-6642.md) · [在线阅读](https://mianstack.com/question/q-6642)
@@ -1517,5 +1518,7 @@
 - [Q-55185 Text-to-SQL 的生成查询因扫描数据太多而超时，怎样处理？](../questions/Q-55185.md) · [在线阅读](https://mianstack.com/question/q-55185)
 - [Q-5532 Text-to-SQL 如何区分表结构与业务规则知识，并适应表结构变更？](../questions/Q-5532.md) · [在线阅读](https://mianstack.com/question/q-5532) · **已有答案**
 - [Q-55348 怎样设计一个 SQL 查询 Agent，如何处理运行中的错误？](../questions/Q-55348.md) · [在线阅读](https://mianstack.com/question/q-55348)
+- [Q-56272 大模型生成的 SQL 可能有哪些结果错误和性能问题？](../questions/Q-56272.md) · [在线阅读](https://mianstack.com/question/q-56272)
+- [Q-56273 大模型生成的 SQL 执行失败时，怎样决定重试、改写或返回提示？](../questions/Q-56273.md) · [在线阅读](https://mianstack.com/question/q-56273)
 - [Q-7309 项目中如何使用 AI 生成 SQL，并设置人工审核流程？](../questions/Q-7309.md) · [在线阅读](https://mianstack.com/question/q-7309)
 - [Q-7693 数据仓库中的哪些表应纳入 Agent 知识库，如何确定范围？](../questions/Q-7693.md) · [在线阅读](https://mianstack.com/question/q-7693)

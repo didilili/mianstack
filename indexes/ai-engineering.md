@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 5,554 道题，分为 10 个专题。
+共 5,557 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -1701,6 +1701,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56183 你横评的五款 Agent 产品总分和排名如何，各能力维度的表现有什么不同？](../questions/Q-56183.md) · [在线阅读](https://mianstack.com/question/q-56183)
 - [Q-56197 Agent Harness 评测的题目和测试用例如何设计？](../questions/Q-56197.md) · [在线阅读](https://mianstack.com/question/q-56197)
 - [Q-56198 如何验证 Agent 评测中各能力维度的评分标准和判分器可信？](../questions/Q-56198.md) · [在线阅读](https://mianstack.com/question/q-56198)
+- [Q-56277 AI 评测集分数提高了，实际用户体验却变差，怎样排查和改进？](../questions/Q-56277.md) · [在线阅读](https://mianstack.com/question/q-56277)
 - [Q-5684 如何理解基于 KL 散度的 Agent 智力度量，其假设和实际调整边界是什么？](../questions/Q-5684.md) · [在线阅读](https://mianstack.com/question/q-5684)
 - [Q-5688 Modality Integration Rate（MIR）如何度量模态融合并用于训练数据选择？](../questions/Q-5688.md) · [在线阅读](https://mianstack.com/question/q-5688)
 - [Q-5718 具身智能系统应如何评估闭环任务能力与真实部署可靠性？](../questions/Q-5718.md) · [在线阅读](https://mianstack.com/question/q-5718)
@@ -4339,6 +4340,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56122 市面上有哪些 Coding Agent 产品？](../questions/Q-56122.md) · [在线阅读](https://mianstack.com/question/q-56122)
 - [Q-56126 从需求到验收，你平时怎样用 AI 实现一个具体功能？](../questions/Q-56126.md) · [在线阅读](https://mianstack.com/question/q-56126)
 - [Q-56169 借助 AI 设计问答系统时，你会怎样写提示词来引导它完成设计？](../questions/Q-56169.md) · [在线阅读](https://mianstack.com/question/q-56169)
+- [Q-56311 你在测试工作中用过 Copilot 吗？](../questions/Q-56311.md) · [在线阅读](https://mianstack.com/question/q-56311)
+- [Q-56312 你工作中主要使用 ChatGPT 的哪个模型？](../questions/Q-56312.md) · [在线阅读](https://mianstack.com/question/q-56312)
 - [Q-5662 多模态模型如何根据界面设计生成代码并支持视觉反馈编辑？](../questions/Q-5662.md) · [在线阅读](https://mianstack.com/question/q-5662)
 - [Q-6057 如何在 CI/CD 中运行 Coding Agent 任务？](../questions/Q-6057.md) · [在线阅读](https://mianstack.com/question/q-6057)
 - [Q-6103 Coding Agent 如何保护用户已有的未提交改动？](../questions/Q-6103.md) · [在线阅读](https://mianstack.com/question/q-6103)
