@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 9,544 道题，分为 9 个专题。
+共 9,567 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -250,6 +250,7 @@
 - [Q-56102 你获得保研资格主要依靠成绩还是竞赛？](../questions/Q-56102.md) · [在线阅读](https://mianstack.com/question/q-56102)
 - [Q-56109 导师有哪些国家项目或横向项目，你目前负责哪些？](../questions/Q-56109.md) · [在线阅读](https://mianstack.com/question/q-56109)
 - [Q-56127 你学过哪些操作系统和 TCP/IP 课程，接触过分页和地址转换吗？](../questions/Q-56127.md) · [在线阅读](https://mianstack.com/question/q-56127)
+- [Q-56487 双学位分别学习了哪些内容？](../questions/Q-56487.md) · [在线阅读](https://mianstack.com/question/q-56487)
 - [Q-6592 为什么选择继续读研，而非本科毕业后就业？](../questions/Q-6592.md) · [在线阅读](https://mianstack.com/question/q-6592)
 - [Q-6593 本科与研究生之间为什么出现间隔期？](../questions/Q-6593.md) · [在线阅读](https://mianstack.com/question/q-6593)
 - [Q-6598 你的日常消费和订阅支出是怎样的？](../questions/Q-6598.md) · [在线阅读](https://mianstack.com/question/q-6598)
@@ -3570,6 +3571,10 @@
 - [Q-56274 请介绍代驾系统的主要业务流程和你负责的模块。](../questions/Q-56274.md) · [在线阅读](https://mianstack.com/question/q-56274)
 - [Q-56291 多个系统同时迭代时，哪些由你独立负责测试，哪些需要同事指导？](../questions/Q-56291.md) · [在线阅读](https://mianstack.com/question/q-56291)
 - [Q-56293 你在项目中提到的内部系统面向哪些人，解决什么问题？](../questions/Q-56293.md) · [在线阅读](https://mianstack.com/question/q-56293)
+- [Q-56355 项目是否基于开源实现，你新增或改造了哪些功能？](../questions/Q-56355.md) · [在线阅读](https://mianstack.com/question/q-56355)
+- [Q-56404 项目里常用哪些数组操作？](../questions/Q-56404.md) · [在线阅读](https://mianstack.com/question/q-56404)
+- [Q-56405 项目里常用哪些字符串操作？](../questions/Q-56405.md) · [在线阅读](https://mianstack.com/question/q-56405)
+- [Q-56408 Agent 工具和对应的后端服务分别由谁开发、发布和维护？](../questions/Q-56408.md) · [在线阅读](https://mianstack.com/question/q-56408)
 - [Q-7007 是否参与过数据清洗或模型训练工作？](../questions/Q-7007.md) · [在线阅读](https://mianstack.com/question/q-7007)
 - [Q-7465 做项目时参考过哪些外部资料，如何使用和验证？](../questions/Q-7465.md) · [在线阅读](https://mianstack.com/question/q-7465)
 - [Q-7619 请介绍 SRC 漏洞挖掘或攻防演练的实际经历。](../questions/Q-7619.md) · [在线阅读](https://mianstack.com/question/q-7619)
@@ -4011,6 +4016,10 @@
 - [Q-5506 为长期收益承担短期代价时，你如何权衡并推动决策？](../questions/Q-5506.md) · [在线阅读](https://mianstack.com/question/q-5506)
 - [Q-55164 你的系统 QPS 是多少，为什么没有使用 Redis？](../questions/Q-55164.md) · [在线阅读](https://mianstack.com/question/q-55164)
 - [Q-55186 你的项目使用什么后端语言，为什么？](../questions/Q-55186.md) · [在线阅读](https://mianstack.com/question/q-55186)
+- [Q-56374 平时玩过哪些游戏，如何观察版本更新和玩法变化？](../questions/Q-56374.md) · [在线阅读](https://mianstack.com/question/q-56374)
+- [Q-56473 你如何理解应聘公司的产品和它解决的用户问题？](../questions/Q-56473.md) · [在线阅读](https://mianstack.com/question/q-56473)
+- [Q-56483 AI 会怎样影响面向企业的软件公司的产品和交付？](../questions/Q-56483.md) · [在线阅读](https://mianstack.com/question/q-56483)
+- [Q-56489 怎样判断一个产品需求是否值得实现？](../questions/Q-56489.md) · [在线阅读](https://mianstack.com/question/q-56489)
 - [Q-5791 AI 可以在电商业务的哪些环节产生价值，如何验证？](../questions/Q-5791.md) · [在线阅读](https://mianstack.com/question/q-5791)
 - [Q-5792 AI 如何赋能传统工业，落地需要满足哪些条件？](../questions/Q-5792.md) · [在线阅读](https://mianstack.com/question/q-5792)
 - [Q-5793 如何把非标 AI 项目沉淀为可复用、持续交付的产品能力？](../questions/Q-5793.md) · [在线阅读](https://mianstack.com/question/q-5793)
@@ -4212,6 +4221,7 @@
 - [Q-53320 团队用哪些业务指标看板，你负责哪些部分？](../questions/Q-53320.md) · [在线阅读](https://mianstack.com/question/q-53320)
 - [Q-53694 项目上传为什么需要凭证，失败率和数据采纳率如何定义？](../questions/Q-53694.md) · [在线阅读](https://mianstack.com/question/q-53694)
 - [Q-54539 你用哪些指标验证游戏开发项目的亮点？](../questions/Q-54539.md) · [在线阅读](https://mianstack.com/question/q-54539)
+- [Q-56482 怎样衡量短链系统的技术效果和业务价值？](../questions/Q-56482.md) · [在线阅读](https://mianstack.com/question/q-56482)
 - [Q-6606 业务指标不达预期或突然下降时，如何定位原因并决定行动？](../questions/Q-6606.md) · [在线阅读](https://mianstack.com/question/q-6606)
 - [Q-6848 用户留存率如何定义和计算？](../questions/Q-6848.md) · [在线阅读](https://mianstack.com/question/q-6848)
 - [Q-6903 团队的 GPU 资源如何分配，配额、独占与排队情况怎样？](../questions/Q-6903.md) · [在线阅读](https://mianstack.com/question/q-6903)
@@ -4938,6 +4948,7 @@
 - [Q-56281 你在团队项目中的贡献占多少，依据是什么？](../questions/Q-56281.md) · [在线阅读](https://mianstack.com/question/q-56281)
 - [Q-56292 测试需求由谁提出和整理，你如何与产品经理对接？](../questions/Q-56292.md) · [在线阅读](https://mianstack.com/question/q-56292)
 - [Q-56326 团队是否采用敏捷开发，日常站会有哪些角色参加？](../questions/Q-56326.md) · [在线阅读](https://mianstack.com/question/q-56326)
+- [Q-56486 请讲讲直接接触用户并将反馈转成改动的经历。](../questions/Q-56486.md) · [在线阅读](https://mianstack.com/question/q-56486)
 - [Q-5812 如何识别跨团队协作中的目标、利益与责任差异？](../questions/Q-5812.md) · [在线阅读](https://mianstack.com/question/q-5812)
 - [Q-6595 作为技术负责人，如何判断团队需要的人才与能力组合？](../questions/Q-6595.md) · [在线阅读](https://mianstack.com/question/q-6595)
 - [Q-6596 如何指导缺少经验的同事掌握新技术与研发流程？](../questions/Q-6596.md) · [在线阅读](https://mianstack.com/question/q-6596)
@@ -5377,6 +5388,8 @@
 - [Q-56278 项目中哪些代码是你独立手写的？](../questions/Q-56278.md) · [在线阅读](https://mianstack.com/question/q-56278)
 - [Q-56280 算法竞赛中哪道题让你印象最深，题目和解法是什么？](../questions/Q-56280.md) · [在线阅读](https://mianstack.com/question/q-56280)
 - [Q-56309 你的 ISTQB 认证是个人报考还是由公司安排的？](../questions/Q-56309.md) · [在线阅读](https://mianstack.com/question/q-56309)
+- [Q-56438 过去有哪些用英语完成工作或沟通的经历？](../questions/Q-56438.md) · [在线阅读](https://mianstack.com/question/q-56438)
+- [Q-56490 综合型产品研发岗位需要培养哪些能力？](../questions/Q-56490.md) · [在线阅读](https://mianstack.com/question/q-56490)
 - [Q-5738 不同 AI 岗位应如何规划数学基础与模型推导的准备？](../questions/Q-5738.md) · [在线阅读](https://mianstack.com/question/q-5738)
 - [Q-5798 如何通过可验证成果建立 AI 技术影响力？](../questions/Q-5798.md) · [在线阅读](https://mianstack.com/question/q-5798)
 - [Q-5807 算法工程师如何沉淀可迁移的技术、工程与业务能力？](../questions/Q-5807.md) · [在线阅读](https://mianstack.com/question/q-5807)
@@ -8539,6 +8552,10 @@
 - [Q-56116 求职时你是否只看重互联网公司的规模，如何考虑具体工作内容？](../questions/Q-56116.md) · [在线阅读](https://mianstack.com/question/q-56116)
 - [Q-56170 实习期间能否保证全勤，有哪些可能需要请假的安排？](../questions/Q-56170.md) · [在线阅读](https://mianstack.com/question/q-56170)
 - [Q-56260 面试官发现系统中的简历头像与本人不符，你会怎样核实和说明？](../questions/Q-56260.md) · [在线阅读](https://mianstack.com/question/q-56260)
+- [Q-56391 在 AI 应用快速发展的背景下，你希望如何选择第一份工作？](../questions/Q-56391.md) · [在线阅读](https://mianstack.com/question/q-56391)
+- [Q-56434 为什么希望从研发转向 AI 数据运营，职业规划是什么？](../questions/Q-56434.md) · [在线阅读](https://mianstack.com/question/q-56434)
+- [Q-56488 有计算机与金融背景，为什么选择技术而非金融岗位？](../questions/Q-56488.md) · [在线阅读](https://mianstack.com/question/q-56488)
+- [Q-56491 你的意向工作城市和选择依据是什么？](../questions/Q-56491.md) · [在线阅读](https://mianstack.com/question/q-56491)
 - [Q-6030 你过往实习或工作的日常工作时间与出勤安排是怎样的？](../questions/Q-6030.md) · [在线阅读](https://mianstack.com/question/q-6030)
 - [Q-6594 你了解目标公司的新人培养方式吗，有哪些期待？](../questions/Q-6594.md) · [在线阅读](https://mianstack.com/question/q-6594)
 - [Q-6635 求职前是否向同学或从业者了解过岗位和市场情况？](../questions/Q-6635.md) · [在线阅读](https://mianstack.com/question/q-6635)
@@ -9568,6 +9585,12 @@
 - [Q-56201 测试开发实习生完成一项任务通常要经过哪些步骤？](../questions/Q-56201.md) · [在线阅读](https://mianstack.com/question/q-56201)
 - [Q-56237 岗位名称写的是 Agent 开发，团队的后端和 Agent 工作实际如何划分？](../questions/Q-56237.md) · [在线阅读](https://mianstack.com/question/q-56237)
 - [Q-56258 测试岗位是否只涉及 Web 和软件的外部测试，还会接触内部实现吗？](../questions/Q-56258.md) · [在线阅读](https://mianstack.com/question/q-56258)
+- [Q-56375 你如何看待游戏行业未来的发展？](../questions/Q-56375.md) · [在线阅读](https://mianstack.com/question/q-56375)
+- [Q-56432 实习期间和转正后的薪资如何确定？](../questions/Q-56432.md) · [在线阅读](https://mianstack.com/question/q-56432)
+- [Q-56433 实习中的工作内容能否脱敏后用于毕业设计？](../questions/Q-56433.md) · [在线阅读](https://mianstack.com/question/q-56433)
+- [Q-56442 这个岗位日常在哪些情况下使用英语？](../questions/Q-56442.md) · [在线阅读](https://mianstack.com/question/q-56442)
+- [Q-56471 随着模型能力增强，团队会怎样调整 Agent 的设计重点？](../questions/Q-56471.md) · [在线阅读](https://mianstack.com/question/q-56471)
+- [Q-56472 AI 融入日常工作后，公司对员工的能力要求有哪些变化？](../questions/Q-56472.md) · [在线阅读](https://mianstack.com/question/q-56472)
 - [Q-6055 如何向团队了解模型迭代、评测基础设施与算法工程协作？](../questions/Q-6055.md) · [在线阅读](https://mianstack.com/question/q-6055)
 - [Q-6117 这个岗位的成长路径与前任同事的发展情况如何？](../questions/Q-6117.md) · [在线阅读](https://mianstack.com/question/q-6117)
 - [Q-6118 岗位的薪资结构和绩效规则是怎样的？](../questions/Q-6118.md) · [在线阅读](https://mianstack.com/question/q-6118)

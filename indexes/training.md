@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,041 道题，分为 9 个专题。
+共 2,043 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -298,6 +298,7 @@
 - [Q-56037 金融业务问答的数据集是如何设计的？](../questions/Q-56037.md) · [在线阅读](https://mianstack.com/question/q-56037)
 - [Q-5624 探索性数据分析 EDA 应如何组织并指导建模？](../questions/Q-5624.md) · [在线阅读](https://mianstack.com/question/q-5624)
 - [Q-5634 机器学习中的特征编码与解码如何设计？](../questions/Q-5634.md) · [在线阅读](https://mianstack.com/question/q-5634)
+- [Q-56439 怎样管理持续迭代的数据标注 SOP？](../questions/Q-56439.md) · [在线阅读](https://mianstack.com/question/q-56439)
 - [Q-5659 多模态预训练数据如何兼顾质量、规模与模态覆盖？](../questions/Q-5659.md) · [在线阅读](https://mianstack.com/question/q-5659)
 - [Q-5703 多模态训练如何设计单模态与跨模态数据增强？](../questions/Q-5703.md) · [在线阅读](https://mianstack.com/question/q-5703)
 - [Q-5715 跨机器人、多任务和多具身形态训练如何组织数据与可迁移策略？](../questions/Q-5715.md) · [在线阅读](https://mianstack.com/question/q-5715)
@@ -767,6 +768,7 @@
 - [Q-54506 KL 散度衡量什么，在大模型偏好对齐时起什么作用？](../questions/Q-54506.md) · [在线阅读](https://mianstack.com/question/q-54506)
 - [Q-54512 什么业务条件适合引入 RLHF 或 DPO 做偏好对齐？](../questions/Q-54512.md) · [在线阅读](https://mianstack.com/question/q-54512)
 - [Q-55741 DPO 的负样本并非来自当前策略，训练后 chosen reward 下降时，原因是什么，NLL 怎样缓解？](../questions/Q-55741.md) · [在线阅读](https://mianstack.com/question/q-55741)
+- [Q-56441 RLHF 中训练奖励上升但人工评价下降，怎样诊断并修复？](../questions/Q-56441.md) · [在线阅读](https://mianstack.com/question/q-56441)
 - [Q-5826 图像生成模型如何通过数据与偏好后训练改善审美并保持多样性？](../questions/Q-5826.md) · [在线阅读](https://mianstack.com/question/q-5826)
 - [Q-6084 实现 Bradley–Terry 成对奖励模型损失。](../questions/Q-6084.md) · [在线阅读](https://mianstack.com/question/q-6084)
 - [Q-6238 实现奖励模型的打分与训练。](../questions/Q-6238.md) · [在线阅读](https://mianstack.com/question/q-6238)

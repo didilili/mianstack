@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 5,557 道题，分为 10 个专题。
+共 5,576 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -605,6 +605,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56224 大模型流式响应能直接写回前端时，为什么还要引入 Go channel？](../questions/Q-56224.md) · [在线阅读](https://mianstack.com/question/q-56224)
 - [Q-56228 项目中流式响应出了什么问题，你是怎样定位和修复的？](../questions/Q-56228.md) · [在线阅读](https://mianstack.com/question/q-56228)
 - [Q-5633 机器学习系统如何通过解耦提高可维护性？](../questions/Q-5633.md) · [在线阅读](https://mianstack.com/question/q-5633)
+- [Q-56395 AI 应用为何选择 Spring Boot 和 Spring AI，如何与 Python 方案比较？](../questions/Q-56395.md) · [在线阅读](https://mianstack.com/question/q-56395)
+- [Q-56468 AI 应用怎样解耦业务逻辑和模型供应商以支持模型切换？](../questions/Q-56468.md) · [在线阅读](https://mianstack.com/question/q-56468)
 - [Q-5707 流式语音模型如何协作理解与发声，降低首包生成时延？](../questions/Q-5707.md) · [在线阅读](https://mianstack.com/question/q-5707)
 - [Q-5708 语音 Agent 如何同时聆听与说话，实现全双工话轮管理？](../questions/Q-5708.md) · [在线阅读](https://mianstack.com/question/q-5708)
 - [Q-5709 拍照解题系统如何衔接图像识别、数学推理与结果验证？](../questions/Q-5709.md) · [在线阅读](https://mianstack.com/question/q-5709)
@@ -1702,6 +1704,12 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56197 Agent Harness 评测的题目和测试用例如何设计？](../questions/Q-56197.md) · [在线阅读](https://mianstack.com/question/q-56197)
 - [Q-56198 如何验证 Agent 评测中各能力维度的评分标准和判分器可信？](../questions/Q-56198.md) · [在线阅读](https://mianstack.com/question/q-56198)
 - [Q-56277 AI 评测集分数提高了，实际用户体验却变差，怎样排查和改进？](../questions/Q-56277.md) · [在线阅读](https://mianstack.com/question/q-56277)
+- [Q-56414 降低 Agent Token 消耗后怎样验证原有任务效果？](../questions/Q-56414.md) · [在线阅读](https://mianstack.com/question/q-56414)
+- [Q-56415 怎样评估自己开发的 Agent 相对主流 Agent 的优缺点？](../questions/Q-56415.md) · [在线阅读](https://mianstack.com/question/q-56415)
+- [Q-56427 LLM-as-a-Judge 的评分标准如何设计？](../questions/Q-56427.md) · [在线阅读](https://mianstack.com/question/q-56427)
+- [Q-56429 怎样平衡单个 Badcase 的修复与整体指标提升？](../questions/Q-56429.md) · [在线阅读](https://mianstack.com/question/q-56429)
+- [Q-56436 怎样对大量 Badcase 进行归因并推动下一轮迭代？](../questions/Q-56436.md) · [在线阅读](https://mianstack.com/question/q-56436)
+- [Q-56437 大模型生成结果的置信度与传统分类置信度有什么区别？](../questions/Q-56437.md) · [在线阅读](https://mianstack.com/question/q-56437)
 - [Q-5684 如何理解基于 KL 散度的 Agent 智力度量，其假设和实际调整边界是什么？](../questions/Q-5684.md) · [在线阅读](https://mianstack.com/question/q-5684)
 - [Q-5688 Modality Integration Rate（MIR）如何度量模态融合并用于训练数据选择？](../questions/Q-5688.md) · [在线阅读](https://mianstack.com/question/q-5688)
 - [Q-5718 具身智能系统应如何评估闭环任务能力与真实部署可靠性？](../questions/Q-5718.md) · [在线阅读](https://mianstack.com/question/q-5718)
@@ -2118,6 +2126,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56055 自动化安全测试 Agent 项目自身有哪些风险？](../questions/Q-56055.md) · [在线阅读](https://mianstack.com/question/q-56055)
 - [Q-56121 ARTEX 是开源的吗？](../questions/Q-56121.md) · [在线阅读](https://mianstack.com/question/q-56121)
 - [Q-5614 如何为 Agent 设计安全的 Shell 命令执行工具？](../questions/Q-5614.md) · [在线阅读](https://mianstack.com/question/q-5614)
+- [Q-56409 Agent 代用户调用写工具时，如何执行用户级授权？](../questions/Q-56409.md) · [在线阅读](https://mianstack.com/question/q-56409)
+- [Q-56457 Agent 调用需要认证的工具时如何避免向模型提供密码？](../questions/Q-56457.md) · [在线阅读](https://mianstack.com/question/q-56457)
 - [Q-5804 如何评价 AI 安全技术在生产应用中的价值与演进方向？](../questions/Q-5804.md) · [在线阅读](https://mianstack.com/question/q-5804)
 - [Q-5934 人物身份合成系统如何管理授权、来源标识与反滥用？](../questions/Q-5934.md) · [在线阅读](https://mianstack.com/question/q-5934)
 - [Q-6111 如何检测并阻止未授权的音色克隆？](../questions/Q-6111.md) · [在线阅读](https://mianstack.com/question/q-6111)
@@ -2753,6 +2763,8 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-5527 如何可靠采集 Agent 执行轨迹，避免崩溃或异步退出时丢失数据？](../questions/Q-5527.md) · [在线阅读](https://mianstack.com/question/q-5527)
 - [Q-55323 怎样判断并发是否是当前 Agent 系统的主要瓶颈？](../questions/Q-55323.md) · [在线阅读](https://mianstack.com/question/q-55323)
 - [Q-55587 使用 Zabbix 监控时，通常关注哪些指标？](../questions/Q-55587.md) · [在线阅读](https://mianstack.com/question/q-55587)
+- [Q-56428 Agent 链路追踪怎样记录模型调用和工具执行以支持排查？](../questions/Q-56428.md) · [在线阅读](https://mianstack.com/question/q-56428)
+- [Q-56458 Agent 发布新版本后任务成功率明显下降，怎样定位问题？](../questions/Q-56458.md) · [在线阅读](https://mianstack.com/question/q-56458)
 - [Q-6889 如何设计模型执行计时插件，并与底层性能分析工具配合？](../questions/Q-6889.md) · [在线阅读](https://mianstack.com/question/q-6889)
 - [Q-7013 相同输入为什么会产生不同的 Agent 执行结果？](../questions/Q-7013.md) · [在线阅读](https://mianstack.com/question/q-7013)
 - [Q-7044 Java 智能体服务如何设计分层异常处理？](../questions/Q-7044.md) · [在线阅读](https://mianstack.com/question/q-7044)
@@ -2944,6 +2956,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-55773 怎样分析并优化 AI 应用的性能？](../questions/Q-55773.md) · [在线阅读](https://mianstack.com/question/q-55773)
 - [Q-55777 长视频生成怎样权衡并发度、质量与成本？](../questions/Q-55777.md) · [在线阅读](https://mianstack.com/question/q-55777)
 - [Q-56156 项目中首 token 时延改善 40% 是在哪种配置下测得的，比较基线是什么？](../questions/Q-56156.md) · [在线阅读](https://mianstack.com/question/q-56156)
+- [Q-56413 Agent 项目里通常所说的资源消耗包括哪些指标？](../questions/Q-56413.md) · [在线阅读](https://mianstack.com/question/q-56413)
 - [Q-5668 视觉压缩与视觉语言解耦部署如何协同提高多模态推理效率？](../questions/Q-5668.md) · [在线阅读](https://mianstack.com/question/q-5668)
 - [Q-6369 LLM 服务中的 Goodput 如何定义和测量？](../questions/Q-6369.md) · [在线阅读](https://mianstack.com/question/q-6369)
 - [Q-6612 如何设计大模型 API 的输入、输出与上下文计费方案？](../questions/Q-6612.md) · [在线阅读](https://mianstack.com/question/q-6612)
@@ -4342,6 +4355,11 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56169 借助 AI 设计问答系统时，你会怎样写提示词来引导它完成设计？](../questions/Q-56169.md) · [在线阅读](https://mianstack.com/question/q-56169)
 - [Q-56311 你在测试工作中用过 Copilot 吗？](../questions/Q-56311.md) · [在线阅读](https://mianstack.com/question/q-56311)
 - [Q-56312 你工作中主要使用 ChatGPT 的哪个模型？](../questions/Q-56312.md) · [在线阅读](https://mianstack.com/question/q-56312)
+- [Q-56396 如何用代码知识库记录隐性知识，并为 Spec 驱动开发提供上下文？](../questions/Q-56396.md) · [在线阅读](https://mianstack.com/question/q-56396)
+- [Q-56401 怎样从测试缺陷记录触发 AI 修复并生成待审 PR？](../questions/Q-56401.md) · [在线阅读](https://mianstack.com/question/q-56401)
+- [Q-56443 AI Coding 方案确认后如何组织逐步实现和验收？](../questions/Q-56443.md) · [在线阅读](https://mianstack.com/question/q-56443)
+- [Q-56459 规范驱动开发如何补足仅凭提示迭代生成代码的不足？](../questions/Q-56459.md) · [在线阅读](https://mianstack.com/question/q-56459)
+- [Q-56485 如何用 AI 辅助单片机项目从采集数据到应用上线？](../questions/Q-56485.md) · [在线阅读](https://mianstack.com/question/q-56485)
 - [Q-5662 多模态模型如何根据界面设计生成代码并支持视觉反馈编辑？](../questions/Q-5662.md) · [在线阅读](https://mianstack.com/question/q-5662)
 - [Q-6057 如何在 CI/CD 中运行 Coding Agent 任务？](../questions/Q-6057.md) · [在线阅读](https://mianstack.com/question/q-6057)
 - [Q-6103 Coding Agent 如何保护用户已有的未提交改动？](../questions/Q-6103.md) · [在线阅读](https://mianstack.com/question/q-6103)
@@ -5603,6 +5621,7 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56047 实习中是否参与过 SOC 的 AI 自动化运营，落地效果如何？](../questions/Q-56047.md) · [在线阅读](https://mianstack.com/question/q-56047)
 - [Q-56062 项目中为提升智能客服处理比例做了哪些建设，覆盖了哪些场景？](../questions/Q-56062.md) · [在线阅读](https://mianstack.com/question/q-56062)
 - [Q-56063 智能客服针对不同类型的问题分别采用了什么解决方案，如何落地？](../questions/Q-56063.md) · [在线阅读](https://mianstack.com/question/q-56063)
+- [Q-56484 AI 会怎样改变数据中台的业务开发？](../questions/Q-56484.md) · [在线阅读](https://mianstack.com/question/q-56484)
 - [Q-6127 如何比较 Agent 框架能力与领域知识积累的长期价值？](../questions/Q-6127.md) · [在线阅读](https://mianstack.com/question/q-6127)
 - [Q-6132 垂直社区的 Agentic Search 如何形成相对通用 AI 搜索的差异化？](../questions/Q-6132.md) · [在线阅读](https://mianstack.com/question/q-6132)
 - [Q-6309 从判别分类到生成对话与 Agent，研发任务和系统约束有哪些变化？](../questions/Q-6309.md) · [在线阅读](https://mianstack.com/question/q-6309)

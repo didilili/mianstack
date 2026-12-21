@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
 
 const workflow = readFileSync(
   new URL("../.github/workflows/deploy-website.yml", import.meta.url),
@@ -10,6 +11,27 @@ const workflow = readFileSync(
 const command = workflow
   .split("      - name: Publish the content revision\n")[1]
   .split("        run: |\n")[1];
+
+test("only pushes to the production main branch require the website check", () => {
+  const hook = fileURLToPath(new URL("../.husky/pre-push", import.meta.url));
+  const sha = "a".repeat(40);
+  const push = (remote, branch = "refs/heads/main", ref = "HEAD") =>
+    spawnSync("sh", [hook, "origin", remote], {
+      input: `${ref} ${sha} ${branch} ${"b".repeat(40)}\n`,
+      env: { PATH: process.env.PATH, MIANSTACK_WEB_DIR: "/dev/null" },
+      encoding: "utf8"
+    });
+  const production = "git@github.com:didilili/mianstack.git";
+  assert.equal(push(production, "refs/heads/topic").status, 0);
+  assert.equal(push(production, "refs/tags/v1").status, 0);
+  assert.equal(push(production, "refs/heads/main", "(delete)").status, 0);
+  assert.equal(push("git@github.com:fork/mianstack.git").status, 0);
+  for (const remote of [production, "https://github.com/didilili/mianstack"]) {
+    const result = push(remote);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /MIANSTACK_WEB_DIR/);
+  }
+});
 
 test("notification uses the old payload by default and only labels opted-in dispatches", () => {
   const sha = "a".repeat(40);

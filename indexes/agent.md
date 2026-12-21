@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 2,945 道题，分为 12 个专题。
+共 2,968 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -772,6 +772,8 @@
 - [Q-56087 如何把通用 Agent 改造成能定位线上故障、发现操作隐患并主动提醒的企业运维助手？](../questions/Q-56087.md) · [在线阅读](https://mianstack.com/question/q-56087)
 - [Q-56184 为什么选择用 Agent 做会议室预约？](../questions/Q-56184.md) · [在线阅读](https://mianstack.com/question/q-56184)
 - [Q-56199 你的 Agent 怎样调用业务系统完成会议室预约？](../questions/Q-56199.md) · [在线阅读](https://mianstack.com/question/q-56199)
+- [Q-56430 如何用已有达人数据库和搜索 API 构建达人筛选 Agent？](../questions/Q-56430.md) · [在线阅读](https://mianstack.com/question/q-56430)
+- [Q-56435 如何设计基于大模型的批量视频分类工作流？](../questions/Q-56435.md) · [在线阅读](https://mianstack.com/question/q-56435)
 - [Q-5681 类脑启发的 Agent 如何划分认知功能模块并组织决策闭环？](../questions/Q-5681.md) · [在线阅读](https://mianstack.com/question/q-5681)
 - [Q-5712 如何设计从自然语言指令到机器人动作的具身智能系统？](../questions/Q-5712.md) · [在线阅读](https://mianstack.com/question/q-5712)
 - [Q-6799 编写 Deep Research 的检索、证据整合与报告生成伪代码。](../questions/Q-6799.md) · [在线阅读](https://mianstack.com/question/q-6799)
@@ -1239,6 +1241,8 @@
 - [Q-55674 故障取证完成后，总结 Agent 怎样汇总上下文并生成根因结论？](../questions/Q-55674.md) · [在线阅读](https://mianstack.com/question/q-55674)
 - [Q-56092 怎样封装飞书消息并构造 Agent 第一次发给模型的请求？](../questions/Q-56092.md) · [在线阅读](https://mianstack.com/question/q-56092)
 - [Q-56093 多轮对话中如何组织消息，每轮向模型传入哪些内容？](../questions/Q-56093.md) · [在线阅读](https://mianstack.com/question/q-56093)
+- [Q-56456 ReAct Agent 为什么会出现目标漂移，怎样控制上下文增长？](../questions/Q-56456.md) · [在线阅读](https://mianstack.com/question/q-56456)
+- [Q-56461 如何给 Agent 分配近期对话、摘要和输出的上下文 Token 预算？](../questions/Q-56461.md) · [在线阅读](https://mianstack.com/question/q-56461)
 - [Q-6280 对话系统如何表示和使用时间信息及时间约束？](../questions/Q-6280.md) · [在线阅读](https://mianstack.com/question/q-6280)
 - [Q-7020 Context Engineering 与 RAG 是什么关系？](../questions/Q-7020.md) · [在线阅读](https://mianstack.com/question/q-7020)
 - [Q-7045 什么是 Agent 上下文中的状态栏，如何维护？](../questions/Q-7045.md) · [在线阅读](https://mianstack.com/question/q-7045)
@@ -1501,6 +1505,8 @@
 - [Q-55766 项目里的平台记忆具体保存哪些内容？](../questions/Q-55766.md) · [在线阅读](https://mianstack.com/question/q-55766)
 - [Q-55781 GPT 的记忆从存入、提取到整理分别怎样工作？](../questions/Q-55781.md) · [在线阅读](https://mianstack.com/question/q-55781)
 - [Q-56287 常见的 Agent 长期记忆方案有哪些，各自适合什么场景？](../questions/Q-56287.md) · [在线阅读](https://mianstack.com/question/q-56287)
+- [Q-56418 会话持久化与 Agent 长期记忆有什么区别？](../questions/Q-56418.md) · [在线阅读](https://mianstack.com/question/q-56418)
+- [Q-56431 Agent 的权限数据与历史会话适合分别保存在哪里？](../questions/Q-56431.md) · [在线阅读](https://mianstack.com/question/q-56431)
 - [Q-5685 神经记忆网络如何通过稀疏激活完成记忆编码与召回？](../questions/Q-5685.md) · [在线阅读](https://mianstack.com/question/q-5685)
 - [Q-6106 如何追踪 Agent 经验更新的来源与版本，并定位导致退化的更新？](../questions/Q-6106.md) · [在线阅读](https://mianstack.com/question/q-6106)
 - [Q-6128 Agent 记忆中的时序知识图谱如何表示变化并支持历史查询？](../questions/Q-6128.md) · [在线阅读](https://mianstack.com/question/q-6128)
@@ -1720,6 +1726,10 @@
 - [Q-5588 Function Calling 与 RAG 分别解决什么问题，如何配合使用？](../questions/Q-5588.md) · [在线阅读](https://mianstack.com/question/q-5588)
 - [Q-55941 运维 Agent 的工具由你自行实现还是集成已有能力，分别承担什么工作？](../questions/Q-55941.md) · [在线阅读](https://mianstack.com/question/q-55941)
 - [Q-56090 Agent 如何区分飞书发消息和发文件等操作并选中正确接口？](../questions/Q-56090.md) · [在线阅读](https://mianstack.com/question/q-56090)
+- [Q-56362 Agent 工具调用与 Prompt 分别承担什么职责？](../questions/Q-56362.md) · [在线阅读](https://mianstack.com/question/q-56362)
+- [Q-56376 发现 Agent 选错工具后，如何安全地修正调用？](../questions/Q-56376.md) · [在线阅读](https://mianstack.com/question/q-56376)
+- [Q-56394 RAG 应设为固定工作流步骤，还是设为 Agent 可选择的工具？](../questions/Q-56394.md) · [在线阅读](https://mianstack.com/question/q-56394)
+- [Q-56407 工具访问控制如何下沉到工具服务本身？](../questions/Q-56407.md) · [在线阅读](https://mianstack.com/question/q-56407)
 - [Q-5660 原生多模态工具调用如何传递视觉输入输出，与文本中转有何区别？](../questions/Q-5660.md) · [在线阅读](https://mianstack.com/question/q-5660)
 - [Q-6034 Toolformer 如何以自监督信号筛选工具调用，与奖励优化有何区别？](../questions/Q-6034.md) · [在线阅读](https://mianstack.com/question/q-6034)
 - [Q-6102 如何为 Coding Agent 设计可靠的代码编辑工具？](../questions/Q-6102.md) · [在线阅读](https://mianstack.com/question/q-6102)
@@ -1902,6 +1912,9 @@
 - [Q-55003 请介绍你在实习中开发的 MCP Server。](../questions/Q-55003.md) · [在线阅读](https://mianstack.com/question/q-55003)
 - [Q-55405 大模型通过 Agent 调用 MCP 工具的完整流程是什么？](../questions/Q-55405.md) · [在线阅读](https://mianstack.com/question/q-55405)
 - [Q-55784 项目里的 MCP 服务是自己实现的，还是接入现成服务？](../questions/Q-55784.md) · [在线阅读](https://mianstack.com/question/q-55784)
+- [Q-56398 项目的 MCP 接入属于调用已有服务还是自行实现协议？](../questions/Q-56398.md) · [在线阅读](https://mianstack.com/question/q-56398)
+- [Q-56411 MCP 工具发现使用什么消息格式，工具列表变化怎样通知客户端？](../questions/Q-56411.md) · [在线阅读](https://mianstack.com/question/q-56411)
+- [Q-56412 如何为 CLI 工具提供动态发现、参数声明和结构化返回？](../questions/Q-56412.md) · [在线阅读](https://mianstack.com/question/q-56412)
 - [Q-6656 开发 MCP 服务时，如何选择 SDK 或框架及传输方式？](../questions/Q-6656.md) · [在线阅读](https://mianstack.com/question/q-6656)
 - [Q-7036 如何保障 MCP 服务的访问与调用安全？](../questions/Q-7036.md) · [在线阅读](https://mianstack.com/question/q-7036)
 - [Q-7073 Function Calling、Skill 与 MCP 分别解决什么问题，如何组合使用？](../questions/Q-7073.md) · [在线阅读](https://mianstack.com/question/q-7073) · **已有答案**
@@ -2383,6 +2396,12 @@
 - [Q-56094 Agent 执行中收到新消息，如何分别实现排队追问和立即打断式追问？](../questions/Q-56094.md) · [在线阅读](https://mianstack.com/question/q-56094)
 - [Q-56095 打断 Agent 时，怎样处理执行中的工具和后续工具请求？](../questions/Q-56095.md) · [在线阅读](https://mianstack.com/question/q-56095)
 - [Q-56097 Agent 每个执行步骤如何持久化，具体保存哪些内容？](../questions/Q-56097.md) · [在线阅读](https://mianstack.com/question/q-56097)
+- [Q-56416 多聊天渠道的 Python Agent 如何支持多个会话并发？](../questions/Q-56416.md) · [在线阅读](https://mianstack.com/question/q-56416)
+- [Q-56423 QQ 私聊和群聊接入同一 Agent 时怎样划分会话？](../questions/Q-56423.md) · [在线阅读](https://mianstack.com/question/q-56423)
+- [Q-56440 大批视频处理到一半中断，如何从检查点恢复并避免重复处理？](../questions/Q-56440.md) · [在线阅读](https://mianstack.com/question/q-56440)
+- [Q-56444 如何约束 Agent 按 SOP 执行并验证关键步骤？](../questions/Q-56444.md) · [在线阅读](https://mianstack.com/question/q-56444)
+- [Q-56445 Agent 动态生成脚本与固定工作流各适合什么场景？](../questions/Q-56445.md) · [在线阅读](https://mianstack.com/question/q-56445)
+- [Q-56455 如何设计可配置的多阶段商品内容审核工作流？](../questions/Q-56455.md) · [在线阅读](https://mianstack.com/question/q-56455)
 - [Q-6026 实现一个用显式状态与事件管理 Agent 执行的有限状态机。](../questions/Q-6026.md) · [在线阅读](https://mianstack.com/question/q-6026)
 - [Q-6313 Agent 任务进行中切换模型时，如何安全迁移状态并衔接执行？](../questions/Q-6313.md) · [在线阅读](https://mianstack.com/question/q-6313)
 - [Q-6646 Agent 沙箱何时创建快照，如何确定回滚边界？](../questions/Q-6646.md) · [在线阅读](https://mianstack.com/question/q-6646)
@@ -2613,6 +2632,7 @@
 - [Q-55776 长视频端到端生成中，怎样检查动态图依赖并设置执行门控？](../questions/Q-55776.md) · [在线阅读](https://mianstack.com/question/q-55776)
 - [Q-55778 多 Agent 视频生成怎样用 DAG 管理素材依赖与并发，并校验模型造成的依赖违规？](../questions/Q-55778.md) · [在线阅读](https://mianstack.com/question/q-55778)
 - [Q-5579 多 Agent 客服如何保持连贯的用户体验？](../questions/Q-5579.md) · [在线阅读](https://mianstack.com/question/q-5579)
+- [Q-56476 项目怎样组织多个 Agent 的分工、协作与状态传递？](../questions/Q-56476.md) · [在线阅读](https://mianstack.com/question/q-56476)
 - [Q-5914 预测融合、多模型分工与多 Agent 工具协作有什么区别？](../questions/Q-5914.md) · [在线阅读](https://mianstack.com/question/q-5914)
 - [Q-6116 多 Agent 世界模型需要如何表示其他参与者及交互？](../questions/Q-6116.md) · [在线阅读](https://mianstack.com/question/q-6116)
 - [Q-7071 父 Agent spawn 子 Agent 时需要哪些边界保护，OpenClaw 如何实现？](../questions/Q-7071.md) · [在线阅读](https://mianstack.com/question/q-7071)
@@ -2930,6 +2950,9 @@
 - [Q-55957 Pi-Agent 框架最突出的核心优势是什么？](../questions/Q-55957.md) · [在线阅读](https://mianstack.com/question/q-55957)
 - [Q-55958 怎样比较 Pi、Hermes、Codex、OpenClaw 等 Agent Harness 的性价比并做选型？](../questions/Q-55958.md) · [在线阅读](https://mianstack.com/question/q-55958)
 - [Q-56196 请介绍你的 Agent Harness 评测项目，包括被测对象、执行流程和个人职责。](../questions/Q-56196.md) · [在线阅读](https://mianstack.com/question/q-56196)
+- [Q-56392 如何理解 Agent Harness Engineering，它需要解决哪些问题？](../questions/Q-56392.md) · [在线阅读](https://mianstack.com/question/q-56392)
+- [Q-56400 如何评估能否用 OpenClaw 迁移已有 RAG 系统？](../questions/Q-56400.md) · [在线阅读](https://mianstack.com/question/q-56400)
+- [Q-56410 研究过哪些开源 Agent Harness，它们的执行模块怎样组织？](../questions/Q-56410.md) · [在线阅读](https://mianstack.com/question/q-56410)
 - [Q-7004 是否了解 Pi Coding Agent？](../questions/Q-7004.md) · [在线阅读](https://mianstack.com/question/q-7004)
 - [Q-7018 Hermes Agent 和 OpenClaw 与 Harness Engineering 有什么关系？](../questions/Q-7018.md) · [在线阅读](https://mianstack.com/question/q-7018)
 - [Q-7019 Harness Engineering 与 MLOps 有什么区别？](../questions/Q-7019.md) · [在线阅读](https://mianstack.com/question/q-7019)

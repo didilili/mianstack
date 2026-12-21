@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 2,354 道题，分为 9 个专题。
+共 2,361 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -1072,6 +1072,10 @@
 - [Q-55634 把苹果分成两堆，使两堆重量的异或值相等，另一方按正常加法得到的总重量最大。](../questions/Q-55634.md) · [在线阅读](https://mianstack.com/question/q-55634)
 - [Q-55635 实现仅包含加减号、数字和空格的表达式计算器。](../questions/Q-55635.md) · [在线阅读](https://mianstack.com/question/q-55635)
 - [Q-56240 给定可含负数的整数数组，求元素和至少为 K 的最短非空连续子数组长度，不存在时返回 −1。](../questions/Q-56240.md) · [在线阅读](https://mianstack.com/question/q-56240)
+- [Q-56402 如何把数组中相邻整数的比较结果拼成字符串？](../questions/Q-56402.md) · [在线阅读](https://mianstack.com/question/q-56402)
+- [Q-56403 用相邻元素比较生成字符串时，怎样处理空数组和单元素数组？](../questions/Q-56403.md) · [在线阅读](https://mianstack.com/question/q-56403)
+- [Q-56406 如何统计所有小写出现位置都在同字母大写之前的字母种类？](../questions/Q-56406.md) · [在线阅读](https://mianstack.com/question/q-56406)
+- [Q-56419 如何从多维数组字符串中识别维度及各维长度？](../questions/Q-56419.md) · [在线阅读](https://mianstack.com/question/q-56419)
 - [Q-6040 读取文本中的 3×3 井字棋棋盘，判断当前玩家是否获胜。](../questions/Q-6040.md) · [在线阅读](https://mianstack.com/question/q-6040)
 - [Q-6046 求两个有序列表的相同元素，并分析时间与空间复杂度。](../questions/Q-6046.md) · [在线阅读](https://mianstack.com/question/q-6046)
 - [Q-6197 求包含目标字符串全部字符的最小覆盖子串。](../questions/Q-6197.md) · [在线阅读](https://mianstack.com/question/q-6197) · **已有答案**
@@ -1277,6 +1281,7 @@
 - [Q-53897 如何用节点和链接实现链表？](../questions/Q-53897.md) · [在线阅读](https://mianstack.com/question/q-53897)
 - [Q-55293 统计合法括号串中内部长度能被 k 整除的匹配括号对。](../questions/Q-55293.md) · [在线阅读](https://mianstack.com/question/q-55293)
 - [Q-55390 链表的头插法与尾插法有什么区别？](../questions/Q-55390.md) · [在线阅读](https://mianstack.com/question/q-55390)
+- [Q-56480 滑动窗口最大值的单调队列存值和存下标有什么区别？](../questions/Q-56480.md) · [在线阅读](https://mianstack.com/question/q-56480)
 - [Q-6174 给定输入和输出字符串，判断栈、队列或两者能否产生该输出顺序。](../questions/Q-6174.md) · [在线阅读](https://mianstack.com/question/q-6174)
 - [Q-6188 求固定长度滑动窗口的最大值。](../questions/Q-6188.md) · [在线阅读](https://mianstack.com/question/q-6188) · **已有答案**
 - [Q-6220 只给定单链表中的节点指针，如何删除该节点？](../questions/Q-6220.md) · [在线阅读](https://mianstack.com/question/q-6220)
@@ -1675,6 +1680,7 @@
 - [Q-55537 一台机器内存装不下搜索日志时，怎样用多台机器获得精确 Top 100？](../questions/Q-55537.md) · [在线阅读](https://mianstack.com/question/q-55537)
 - [Q-55558 怎样从每日百亿条查询日志中找出频次最高的 100 个搜索词？](../questions/Q-55558.md) · [在线阅读](https://mianstack.com/question/q-55558)
 - [Q-55572 什么是分治算法，哪些排序算法运用了分治？](../questions/Q-55572.md) · [在线阅读](https://mianstack.com/question/q-55572)
+- [Q-56474 冒泡排序与快速排序的时间和空间复杂度如何比较？](../questions/Q-56474.md) · [在线阅读](https://mianstack.com/question/q-56474)
 - [Q-6050 将互动记录按加权热度降序排序、按内容去重并返回前 N 条。](../questions/Q-6050.md) · [在线阅读](https://mianstack.com/question/q-6050)
 - [Q-6184 查找两个有序数组的中位数。](../questions/Q-6184.md) · [在线阅读](https://mianstack.com/question/q-6184) · **已有答案**
 - [Q-6191 按有效性条件筛选记录，返回售价最低的前 K 条。](../questions/Q-6191.md) · [在线阅读](https://mianstack.com/question/q-6191)
@@ -1884,6 +1890,7 @@
 - [Q-54172 验证已填满的 9×9 数独矩阵，检查每行、列和 3×3 宫是否都是 1 至 9。](../questions/Q-54172.md) · [在线阅读](https://mianstack.com/question/q-54172)
 - [Q-55243 怎样分发饼干以满足最多的孩子？](../questions/Q-55243.md) · [在线阅读](https://mianstack.com/question/q-55243)
 - [Q-55959 实现 x 的 n/m 次方运算。](../questions/Q-55959.md) · [在线阅读](https://mianstack.com/question/q-55959)
+- [Q-56469 用 2×1 瓷砖铺满 2×10 地板，共有多少种铺法？](../questions/Q-56469.md) · [在线阅读](https://mianstack.com/question/q-56469)
 - [Q-6173 统计满足非递减顺序、上界及异或为零的三角形三元组数量。](../questions/Q-6173.md) · [在线阅读](https://mianstack.com/question/q-6173)
 - [Q-6175 从带开始结束时间和收益的任务中，选择不重叠任务使总收益最大。](../questions/Q-6175.md) · [在线阅读](https://mianstack.com/question/q-6175)
 - [Q-6187 求最大连续子数组乘积，并将额外空间压缩到 O(1)。](../questions/Q-6187.md) · [在线阅读](https://mianstack.com/question/q-6187)

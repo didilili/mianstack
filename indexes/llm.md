@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 2,986 道题，分为 8 个专题。
+共 2,987 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -646,6 +646,7 @@
 - [Q-55662 如果从零设计大语言模型，怎样选择架构、训练范式和优化策略？](../questions/Q-55662.md) · [在线阅读](https://mianstack.com/question/q-55662)
 - [Q-5571 Softmax 如何利用平移不变性进行数值稳定计算？](../questions/Q-5571.md) · [在线阅读](https://mianstack.com/question/q-5571)
 - [Q-55964 大模型的工作原理与人脑相同吗，有哪些相似与不同？](../questions/Q-55964.md) · [在线阅读](https://mianstack.com/question/q-55964)
+- [Q-56422 大模型训练结束后，权重参数表达了什么信息？](../questions/Q-56422.md) · [在线阅读](https://mianstack.com/question/q-56422)
 - [Q-5744 常见轻量化 CNN 如何设计，部署时有哪些取舍？](../questions/Q-5744.md) · [在线阅读](https://mianstack.com/question/q-5744)
 - [Q-5884 全连接层有哪些结构变体，各自改变什么计算与表示能力？](../questions/Q-5884.md) · [在线阅读](https://mianstack.com/question/q-5884)
 - [Q-5953 T5 如何用文本到文本框架与去噪预训练统一不同任务？](../questions/Q-5953.md) · [在线阅读](https://mianstack.com/question/q-5953)

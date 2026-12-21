@@ -1,0 +1,15 @@
+# 仅向正式内容仓库推送 main 时会通知网站。普通贡献者无需检出网站仓库。
+set -eu
+case "${2%.git}" in
+  *github.com:didilili/mianstack|*github.com/didilili/mianstack) ;;
+  *) exit 0 ;;
+esac
+while read -r local_ref oid remote_ref remote_oid; do
+  [ "$remote_ref" = refs/heads/main ] && [ "$local_ref" != "(delete)" ] || continue
+  check="${MIANSTACK_WEB_DIR:-../mianstack-web}/scripts/check-push-content.mjs"
+  if [ ! -f "$check" ]; then
+    echo "未找到网站兼容性检查，请将 MIANSTACK_WEB_DIR 指向已更新的本地网站仓库。" >&2
+    exit 1
+  fi
+  node "$check" corpus "$oid" </dev/null
+done
