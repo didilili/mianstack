@@ -1,0 +1,904 @@
+{
+  "id": "COL-SUNDAY-FRONTEND",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-frontend",
+  "publisherId": "PUB-SUNDAY",
+  "title": "前端面试题",
+  "coverage": ["software", "coding"],
+  "sourceUrl": "https://note.lgdsunday.club/frontend/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 147,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-FRONTEND-104",
+      "originalTitle": "JavaScript 事件循环是什么？宏任务、微任务和 async/await 怎么执行？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q104-js-event-loop/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-105",
+      "originalTitle": "HTTP 强缓存和协商缓存有什么区别？Cache-Control、ETag 和 304 怎么配合？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q105-http-browser-cache/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-107",
+      "originalTitle": "浏览器为什么会跨域？CORS 预检请求和携带 Cookie 怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q107-cors-cross-origin/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-108",
+      "originalTitle": "React 的 useEffect 怎么工作？依赖数组、清理函数和重复执行如何理解？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q108-react-useeffect/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-109",
+      "originalTitle": "Vue 3 响应式原理是什么？Proxy、ref 和 reactive 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q109-vue3-reactivity/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-110",
+      "originalTitle": "JavaScript 闭包是什么？为什么变量没有被释放，什么时候会内存泄漏？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q110-js-closure-memory/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-111",
+      "originalTitle": "XSS 和 CSRF 有什么区别？HttpOnly、SameSite 和 Token 分别防什么？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q111-xss-csrf/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-116",
+      "originalTitle": "JavaScript 原型链是什么？new 和继承是怎么实现的？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q116-prototype-chain-new/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-117",
+      "originalTitle": "JavaScript 的 this 指向谁？箭头函数、call、apply、bind 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q117-this-binding/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-118",
+      "originalTitle": "JavaScript 深拷贝和浅拷贝有什么区别？structuredClone 能替代 JSON 拷贝吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q118-deep-shallow-copy/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-119",
+      "originalTitle": "防抖和节流有什么区别？搜索框和滚动事件分别怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q119-debounce-throttle/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-120",
+      "originalTitle": "Promise.all、allSettled、race、any 有什么区别？失败后其他任务会停止吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q120-promise-concurrency-methods/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-121",
+      "originalTitle": "ES Module 和 CommonJS 有什么区别？循环依赖时会发生什么？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q121-esm-vs-commonjs/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-122",
+      "originalTitle": "TypeScript 的 type 和 interface 有什么区别？实际项目怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q122-type-vs-interface/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-123",
+      "originalTitle": "TypeScript 的 any、unknown、never 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q123-any-unknown-never/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-124",
+      "originalTitle": "TypeScript 泛型怎么用？keyof 和 infer 如何保留类型信息？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q124-typescript-generics/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-125",
+      "originalTitle": "CSS 盒模型有什么区别？box-sizing 怎样影响元素宽高？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q125-css-box-model/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-126",
+      "originalTitle": "BFC 是什么？为什么能解决浮动塌陷和部分外边距重叠问题？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q126-bfc-block-formatting-context/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-127",
+      "originalTitle": "Flex 和 Grid 有什么区别？一维布局、二维布局怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q127-flex-vs-grid/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-128",
+      "originalTitle": "z-index 为什么有时不生效？层叠上下文是怎么决定遮挡顺序的？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q128-z-index-stacking-context/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-129",
+      "originalTitle": "从输入 URL 到页面显示，浏览器到底经历了什么？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q129-browser-navigation-rendering/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-130",
+      "originalTitle": "事件冒泡、事件捕获和事件委托有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q130-dom-event-propagation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-131",
+      "originalTitle": "浏览器重排和重绘有什么区别？怎样减少页面卡顿？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q131-reflow-repaint-composite/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-132",
+      "originalTitle": "localStorage、sessionStorage、Cookie 和 IndexedDB 怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q132-browser-storage/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-133",
+      "originalTitle": "React 的 setState 为什么不能立即读到新值？函数式更新解决什么问题？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q133-react-state-update/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-134",
+      "originalTitle": "React 的 key 有什么作用？为什么不建议随便用数组下标？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q134-react-key-state-reuse/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-135",
+      "originalTitle": "React.memo、useMemo、useCallback 有什么区别？什么时候值得用？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q135-react-render-cache/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-136",
+      "originalTitle": "React Fiber 是什么？为什么渲染可以暂停和继续？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q136-react-fiber/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-137",
+      "originalTitle": "React Context、Redux 和 Zustand 怎么选？全局状态越多越好吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q137-react-state-management/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-138",
+      "originalTitle": "React Server Components 是什么？和 SSR 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q138-react-server-components/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-139",
+      "originalTitle": "Vue 的 computed、watch、watchEffect 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q139-vue-computed-watch/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-140",
+      "originalTitle": "Vue 3 的 v-model 是怎么实现的？自定义组件如何支持双向绑定？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q140-vue-v-model/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-141",
+      "originalTitle": "Vue 组件通信有哪些方式？props、emit、provide/inject、Pinia 怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q141-vue-component-communication/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-142",
+      "originalTitle": "Vue 的 KeepAlive 是什么？组件缓存后，生命周期会怎样变化？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q142-vue-keep-alive/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-143",
+      "originalTitle": "Vue Router 的 hash 和 history 模式有什么区别？刷新为什么会 404？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q143-vue-router-modes/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-144",
+      "originalTitle": "Vite 和 Webpack 有什么区别？开发启动和生产构建为什么要分开看？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q144-vite-vs-webpack/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-145",
+      "originalTitle": "Tree Shaking 是什么？为什么没用到的代码仍然进了包？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q145-tree-shaking/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-146",
+      "originalTitle": "前端代码分割和懒加载怎么做？拆包越细越好吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q146-code-splitting-lazy-loading/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-147",
+      "originalTitle": "CSR、SSR、SSG、ISR 有什么区别？Next.js 项目怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q147-ssr-csr-ssg-isr/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-148",
+      "originalTitle": "前端性能怎么衡量？LCP、INP、CLS 分别反映什么问题？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q148-web-vitals/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-149",
+      "originalTitle": "虚拟列表是什么？几万条数据怎样做到滚动不卡顿？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q149-virtual-list/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-150",
+      "originalTitle": "pnpm 和 npm 有什么区别？lockfile 为什么应该提交？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q150-pnpm-lockfile/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-151",
+      "originalTitle": "微前端是什么？什么时候值得用，什么时候只是增加复杂度？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q151-micro-frontend/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-218",
+      "originalTitle": "Vue nextTick 是什么？为什么修改数据后，DOM 没有立即更新？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q218-vue-nexttick/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-221",
+      "originalTitle": "JavaScript 怎么判断数据类型？typeof、instanceof 和 Array.isArray 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q221-js-type-checking/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-225",
+      "originalTitle": "React Hooks 为什么不能放在条件判断和循环里？调用顺序为什么重要？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q225-react-hooks-order/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-229",
+      "originalTitle": "JavaScript 的 ==、=== 和 Object.is 有什么区别？隐式类型转换怎么判断？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q229-js-equality-comparison/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-233",
+      "originalTitle": "CSS 定位有哪些方式？absolute、fixed 和 sticky 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q233-css-position-containing-block/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-234",
+      "originalTitle": "Git merge 和 rebase 有什么区别？为什么共享分支要谨慎变基？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q234-git-merge-vs-rebase/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-236",
+      "originalTitle": "var、let、const 有什么区别？暂时性死区和变量提升怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q236-var-let-const-tdz/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-237",
+      "originalTitle": "Vue 的 v-if 和 v-show 有什么区别？频繁切换时应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q237-vue-v-if-vs-v-show/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-247",
+      "originalTitle": "Promise 的 then、catch、finally 怎么传递结果？为什么漏写 return 会出错？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q247-promise-chaining/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-248",
+      "originalTitle": "React 受控组件和非受控组件有什么区别？value 和 defaultValue 怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q248-react-controlled-uncontrolled/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-256",
+      "originalTitle": "Vue 3 生命周期有哪些？父子组件的执行顺序是什么？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q256-vue-lifecycle-parent-child/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-259",
+      "originalTitle": "为什么 JavaScript 的 0.1 + 0.2 不等于 0.3？精度问题怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q259-js-float-precision/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-260",
+      "originalTitle": "JavaScript 的 Map、Object 和 WeakMap 有什么区别？分别适合存什么？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q260-map-object-weakmap/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-262",
+      "originalTitle": "React 的 useRef 和 useState 有什么区别？为什么修改 ref 页面不更新？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q262-react-useref-vs-usestate/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-265",
+      "originalTitle": "CSS 选择器优先级怎么算？!important 一定能覆盖其他样式吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q265-css-selector-specificity/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-267",
+      "originalTitle": "CSS 的 display: none、visibility: hidden 和 opacity: 0 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q267-css-hide-elements/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-271",
+      "originalTitle": "JavaScript 的 for...in 和 for...of 有什么区别？为什么普通对象不能直接 for...of？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q271-for-in-vs-for-of/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-274",
+      "originalTitle": "Web Worker 和 Service Worker 有什么区别？计算任务和离线缓存怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q274-web-worker-service-worker/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-277",
+      "originalTitle": "Vue 3 的 Diff 算法怎么工作？最长递增子序列有什么用？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q277-vue3-diff-lis/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-280",
+      "originalTitle": "JavaScript 的 map 和 forEach 有什么区别？为什么不能直接用 forEach 等待异步任务？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q280-map-foreach-async/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-283",
+      "originalTitle": "CSS 的 px、em、rem、vw、vh 有什么区别？响应式布局怎么选单位？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q283-css-units-responsive/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-286",
+      "originalTitle": "Vue 插槽 slot 是什么？默认插槽、具名插槽和作用域插槽有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q286-vue-slots-scoped/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-289",
+      "originalTitle": "React 合成事件是什么？和原生 DOM 事件有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q289-react-synthetic-events/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-294",
+      "originalTitle": "React 错误边界 Error Boundary 是什么？为什么捕获不到所有错误？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q294-react-error-boundary/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-296",
+      "originalTitle": "script 的 defer 和 async 有什么区别？会影响执行顺序和 DOMContentLoaded 吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q296-defer-vs-async/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-297",
+      "originalTitle": "requestAnimationFrame 和 setTimeout 有什么区别？为什么动画不应该固定每帧移动几像素？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q297-requestanimationframe-vs-timer/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-298",
+      "originalTitle": "JavaScript 数组去重有哪些方法？为什么 Set 去不掉内容相同的对象？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q298-array-dedup-business-key/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-299",
+      "originalTitle": "TypeScript 结构化类型是什么？为什么对象多一个字段，有时能赋值、有时却报错？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q299-typescript-structural-typing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-300",
+      "originalTitle": "TypeScript 的 satisfies、as 和类型注解有什么区别？能校验接口返回的数据吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q300-typescript-satisfies-assertion/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-301",
+      "originalTitle": "React 的 useLayoutEffect 和 useEffect 有什么区别？什么时候需要在绘制前测量 DOM？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q301-uselayouteffect-vs-useeffect/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-302",
+      "originalTitle": "React 的 useTransition 和 useDeferredValue 有什么区别？它们等于防抖吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q302-react-transition-urgent-update/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-303",
+      "originalTitle": "React 的 useReducer 是什么？和 useState 有什么区别，异步请求应该写在哪里？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q303-react-usereducer/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-304",
+      "originalTitle": "Vue 3 的 Composable 是什么？和普通函数、Mixin 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q304-vue-composable/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-305",
+      "originalTitle": "Vue Teleport 是什么？弹窗移动到 body 后，组件关系和事件会改变吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q305-vue-teleport/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-306",
+      "originalTitle": "CSS 媒体查询和容器查询有什么区别？响应式组件为什么不能只看屏幕宽度？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q306-media-query-container-query/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-307",
+      "originalTitle": "CSS 伪类和伪元素有什么区别？::before 能代替真正的 HTML 内容吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q307-css-pseudo-class-element/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-308",
+      "originalTitle": "Webpack 的 HMR 热更新是什么？为什么有时保留状态，有时整页刷新？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q308-hmr-hot-module-replacement/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-337",
+      "originalTitle": "TypeScript 的 Partial、Required、Pick、Omit 有什么区别？怎么选择工具类型？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q337-typescript-utility-types/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-340",
+      "originalTitle": "Object.freeze、Object.seal 和 Object.preventExtensions 有什么区别？能冻结嵌套对象吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q340-object-freeze-seal/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-341",
+      "originalTitle": "React Suspense 是什么？为什么包住组件以后，接口请求仍然没有显示 loading？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q341-react-suspense/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-346",
+      "originalTitle": "TypeScript 联合类型和交叉类型有什么区别？类型收窄怎么做？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q346-union-intersection-narrowing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-347",
+      "originalTitle": "Vue 3 自定义指令怎么写？什么时候用指令，什么时候用组件？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q347-vue-custom-directive/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-353",
+      "originalTitle": "Flex 布局为什么会被长文本撑开？min-width: 0 为什么能解决？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q353-flex-min-size-overflow/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-354",
+      "originalTitle": "IntersectionObserver 是什么？如何实现图片懒加载和滚动加载？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q354-intersection-observer-lazy-load/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-362",
+      "originalTitle": "Vue 3 的 shallowRef 和 markRaw 有什么区别？什么时候不需要深度响应式？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q362-shallowref-markraw/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-363",
+      "originalTitle": "AbortController 怎么取消请求？为什么旧请求的结果还可能覆盖新结果？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q363-abortcontroller-request-race/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-364",
+      "originalTitle": "ResizeObserver 和 MutationObserver 有什么区别？监听元素变化该用哪个？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q364-resize-mutation-observer/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-365",
+      "originalTitle": "Object.defineProperty 是什么？writable、enumerable、configurable 分别控制什么？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q365-object-property-descriptor/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-366",
+      "originalTitle": "HTML 的 srcset、sizes 和 picture 有什么区别？响应式图片怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q366-srcset-sizes-responsive-image/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-377",
+      "originalTitle": "React Hydration 是什么？Next.js 水合不一致报错怎么解决？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q377-react-hydration-mismatch/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-390",
+      "originalTitle": "React 的 useSyncExternalStore 是什么？订阅外部状态为什么不直接用 useEffect？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q390-react-use-sync-external-store/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-391",
+      "originalTitle": "Vue 的 scoped 样式是什么原理？为什么修改子组件样式需要 :deep()？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q391-vue-scoped-deep-css/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-392",
+      "originalTitle": "Source Map 是什么？线上压缩后的 JavaScript 报错怎么定位到源码？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q392-source-map-production-debugging/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-393",
+      "originalTitle": "Monorepo 是什么？pnpm workspace 如何管理多个项目和公共依赖？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q393-monorepo-pnpm-workspace/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-394",
+      "originalTitle": "TypeScript 的协变和逆变是什么？为什么函数参数类型不能随便替换？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q394-typescript-variance/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-395",
+      "originalTitle": "TypeScript 的 enum 和 const enum 有什么区别？为什么很多项目改用 as const？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q395-typescript-enum-const-enum/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-396",
+      "originalTitle": "CSS 的 height: 100% 为什么不生效？百分比高度到底相对谁计算？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q396-css-percentage-height/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-397",
+      "originalTitle": "CSS 的 transition 和 animation 有什么区别？什么时候该用过渡，什么时候用关键帧？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q397-css-transition-animation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-434",
+      "originalTitle": "Next.js Server Actions 和 Route Handlers 有什么区别？提交数据应该用哪个？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q434-nextjs-server-actions-route-handlers/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-435",
+      "originalTitle": "Next.js 缓存为什么不更新？revalidateTag、updateTag 和 router.refresh 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q435-nextjs-cache-revalidation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-436",
+      "originalTitle": "TanStack Query 的 staleTime 和 gcTime 有什么区别？为什么有缓存还会重新请求？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q436-tanstack-query-staletime-gctime/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-437",
+      "originalTitle": "React useOptimistic 是什么？乐观更新失败后，界面怎样恢复？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q437-react-useoptimistic/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-451",
+      "originalTitle": "CSP 内容安全策略是什么？nonce 和 hash 如何限制脚本执行？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q451-csp-nonce-hash/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-463",
+      "originalTitle": "Webpack 的 Loader 和 Plugin 有什么区别？分别在构建的哪一步执行？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q463-webpack-loader-vs-plugin/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-464",
+      "originalTitle": "Babel 是怎么把新语法转成旧语法的？为什么还需要 Polyfill？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q464-babel-transformation-polyfill/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-465",
+      "originalTitle": "Fetch 和 Axios 有什么区别？为什么遇到 404 时处理方式不同？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q465-fetch-vs-axios-error-handling/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-466",
+      "originalTitle": "JavaScript 函数柯里化是什么？如何实现支持多次传参的 curry？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q466-javascript-currying/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-467",
+      "originalTitle": "JavaScript 垃圾回收怎么工作？标记清除为什么能处理循环引用？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q467-javascript-garbage-collection/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-468",
+      "originalTitle": "Vue 模板是怎么编译成 render 函数的？AST 和 PatchFlag 有什么作用？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q468-vue-template-compilation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-469",
+      "originalTitle": "前端单元测试、集成测试和 E2E 测试有什么区别？应该分别测什么？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q469-frontend-testing-unit-integration-e2e/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-470",
+      "originalTitle": "前端异常监控怎么做？运行时错误、资源加载失败和 Promise 异常怎样捕获？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q470-frontend-error-monitoring/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-471",
+      "originalTitle": "git reset 和 git revert 有什么区别？已经推送的提交应该怎样撤销？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q471-git-reset-vs-revert/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-472",
+      "originalTitle": "package.json 版本号中的 ^ 和 ~ 有什么区别？为什么安装结果可能变化？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q472-npm-semver-caret-tilde/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-514",
+      "originalTitle": "Promise 并发控制怎么实现？如何保证最多同时执行 N 个任务？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q514-promise-concurrency-limit/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-515",
+      "originalTitle": "dependencies、devDependencies、peerDependencies 有什么区别？依赖应该放在哪里？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q515-npm-dependencies-devdependencies-peerdependencies/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-516",
+      "originalTitle": "React 的 useImperativeHandle 有什么用？父组件怎样调用子组件的方法？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q516-react-useimperativehandle/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-517",
+      "originalTitle": "Web Components 是什么？Shadow DOM 如何实现样式隔离？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q517-web-components-shadow-dom/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-518",
+      "originalTitle": "git cherry-pick 是什么？如何只合并某几个提交？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q518-git-cherry-pick-selected-commits/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-537",
+      "originalTitle": "JavaScript 数组扁平化怎么实现？flat 的 depth 参数和空数组项怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q537-javascript-array-flat-implementation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-538",
+      "originalTitle": "扁平数组如何转换成树形结构？如何避免重复遍历和父子关系出错？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q538-flat-array-to-tree/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-539",
+      "originalTitle": "CSS 如何实现水平垂直居中？元素宽高不固定时应该怎么写？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q539-css-horizontal-vertical-centering/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-540",
+      "originalTitle": "preload、prefetch 和 preconnect 有什么区别？前端资源预加载应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q540-preload-prefetch-preconnect/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-541",
+      "originalTitle": "React 自定义 Hook 是什么？多个组件调用同一个 Hook，会共享状态吗？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q541-react-custom-hooks-state-isolation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-542",
+      "originalTitle": "React useEffectEvent 是什么？如何读取最新状态，又不让 Effect 反复执行？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q542-react-useeffectevent/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-543",
+      "originalTitle": "Vue 组件中的 data 为什么是函数？多个组件实例怎样避免共享数据？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q543-vue-data-function-instance-isolation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-544",
+      "originalTitle": "TypeScript 装饰器是什么？标准装饰器和 experimentalDecorators 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q544-typescript-standard-vs-legacy-decorators/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-644",
+      "originalTitle": "手写 Promise 应该怎么实现？状态流转、链式调用和 thenable 怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q644-promise-implementation-thenable/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-645",
+      "originalTitle": "TypeScript 函数重载是什么？什么时候用重载，什么时候用联合类型？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q645-typescript-function-overloads/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-646",
+      "originalTitle": "Vue Router 导航守卫有哪些？执行顺序、异步鉴权和重定向怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q646-vue-router-navigation-guards/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-647",
+      "originalTitle": "CSS 的 block、inline、inline-block 有什么区别？为什么行内元素设置宽高不生效？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q647-css-block-inline-inline-block/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-648",
+      "originalTitle": "CSS 单行和多行文本省略怎么实现？text-overflow 为什么有时不生效？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q648-css-text-overflow-line-clamp/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-649",
+      "originalTitle": "JavaScript 原型污染是什么？对象合并为什么可能影响其他对象？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q649-javascript-prototype-pollution/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-650",
+      "originalTitle": "TypeScript 的 .d.ts 声明文件有什么用？declare 和运行时代码是什么关系？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q650-typescript-declaration-files/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-651",
+      "originalTitle": "正则表达式为什么会卡死页面？贪婪匹配、回溯和 ReDoS 应该怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q651-regex-backtracking-redos/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-741",
+      "originalTitle": "JavaScript sort 为什么可能排错数字？比较器、稳定性和 toSorted 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q741-javascript-sort-comparator-tosorted/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-742",
+      "originalTitle": "for await...of 是什么？异步迭代、普通 for...of 和并发有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q742-javascript-for-await-of-async-iteration/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-743",
+      "originalTitle": "TypeScript 的 module 和 moduleResolution 有什么区别？NodeNext 与 Bundler 怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q743-typescript-module-moduleresolution-nodenext-bundler/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-744",
+      "originalTitle": "React useId 有什么用？为什么不能拿它当列表 key？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q744-react-useid-accessibility-hydration/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-745",
+      "originalTitle": "React useActionState 和 useFormStatus 有什么区别？表单状态由谁维护？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q745-react-useactionstate-useformstatus/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-746",
+      "originalTitle": "React createPortal 和 createRoot 有什么区别？跨容器渲染时状态与 Context 怎样共享？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q746-react-createportal-vs-createroot-context/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-747",
+      "originalTitle": "Vue 3.5 的 props 解构为什么还能响应更新？与 reactive 解构有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q747-vue-reactive-props-destructure-compiler/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-748",
+      "originalTitle": "CSS content-visibility 是什么？和 display:none、虚拟列表有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q748-css-content-visibility-contain-intrinsic-size/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-749",
+      "originalTitle": "CSS object-fit 和 background-size 有什么区别？图片为什么会裁切或变形？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q749-css-object-fit-background-size/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-FRONTEND-750",
+      "originalTitle": "requestIdleCallback 和 scheduler.yield 有什么区别？长任务怎样分片才不阻塞交互？",
+      "sourceUrl": "https://note.lgdsunday.club/frontend/q750-requestidlecallback-scheduler-yield-long-tasks/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "COL-SUNDAY-AI-SYSTEM-DESIGN",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-ai-system-design",
+  "publisherId": "PUB-SUNDAY",
+  "title": "AI 系统设计",
+  "coverage": ["ai_engineering", "agent", "rag", "career"],
+  "sourceUrl": "https://note.lgdsunday.club/system-design/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 12,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-013",
+      "originalTitle": "如何设计企业知识库问答系统？文档更新、权限和评测怎么做？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q013-enterprise-knowledge-base-design/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-014",
+      "originalTitle": "智能客服系统里，RAG、工具调用和人工转接应该怎么配合？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q014-ai-customer-service-design/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-035",
+      "originalTitle": "AI 编程助手怎么设计？代码检索、修改与测试执行",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q035-ai-coding-assistant-design/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-036",
+      "originalTitle": "Agent Demo 能跑，为什么离生产上线还很远？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q036-agent-productionization/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-053",
+      "originalTitle": "AI 应用如何灰度发布与回滚？从离线评测到线上验证",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q053-canary-release-rollback/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-079",
+      "originalTitle": "Text2SQL 是什么？如何让大模型准确、安全地查询数据库？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q079-text2sql/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-098",
+      "originalTitle": "Deep Research Agent 怎么设计？怎样保证研究报告的引用可靠？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q098-deep-research-citation-reliability/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-458",
+      "originalTitle": "Dify 和 LangChain 有什么区别？AI 应用开发该选平台还是代码框架？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q458-dify-vs-langchain/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-459",
+      "originalTitle": "Spring AI 和 LangChain4j 有什么区别？Java 开发 Agent 应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q459-spring-ai-vs-langchain4j/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-530",
+      "originalTitle": "CrewAI 和 AutoGen 有什么区别？多 Agent 协作框架应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q530-crewai-vs-autogen/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-531",
+      "originalTitle": "n8n 和 Dify 有什么区别？搭建 AI Agent 与自动化流程应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q531-n8n-vs-dify/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-SYSTEM-DESIGN-536",
+      "originalTitle": "实时语音 Agent 怎么设计？ASR、LLM、TTS 如何配合处理延迟和用户打断？",
+      "sourceUrl": "https://note.lgdsunday.club/system-design/q536-realtime-voice-agent-architecture/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}

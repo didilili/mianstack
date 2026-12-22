@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 1,467 道题，分为 13 个专题。
+共 1,471 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -489,6 +489,7 @@
 - [Q-55415 RAG 的文本切块大小与重叠长度怎样选择？](../questions/Q-55415.md) · [在线阅读](https://mianstack.com/question/q-55415)
 - [Q-55424 向量检索入库时如何确定文本块的大小？](../questions/Q-55424.md) · [在线阅读](https://mianstack.com/question/q-55424)
 - [Q-55425 按语义切片与按 Token 数量切片分别怎样实现？](../questions/Q-55425.md) · [在线阅读](https://mianstack.com/question/q-55425)
+- [Q-56697 Contextual Retrieval 如何让脱离原文的切片更容易被检索到？](../questions/Q-56697.md) · [在线阅读](https://mianstack.com/question/q-56697)
 - [Q-7085 RAG 文档如何自动生成并校验元数据标注？](../questions/Q-7085.md) · [在线阅读](https://mianstack.com/question/q-7085)
 - [Q-7086 Spring AI 的 KeywordMetadataEnricher 如何提取并补充关键词元数据？](../questions/Q-7086.md) · [在线阅读](https://mianstack.com/question/q-7086)
 - [Q-7906 RAG 文档切分时，如何避免破坏段落、表格等原有结构？](../questions/Q-7906.md) · [在线阅读](https://mianstack.com/question/q-7906) · **已有答案**
@@ -568,6 +569,7 @@
 - [Q-53199 为什么采用当前模型架构及训练损失函数？](../questions/Q-53199.md) · [在线阅读](https://mianstack.com/question/q-53199)
 - [Q-53203 为什么采用当前实习项目的通信协议设计，它怎样提高安全性？](../questions/Q-53203.md) · [在线阅读](https://mianstack.com/question/q-53203)
 - [Q-55345 多模态嵌入与纯文本嵌入的向量化流程有什么不同？](../questions/Q-55345.md) · [在线阅读](https://mianstack.com/question/q-55345)
+- [Q-56637 为什么 Embedding 相似度不能证明检索内容可信？](../questions/Q-56637.md) · [在线阅读](https://mianstack.com/question/q-56637)
 - [Q-6284 SimCSE 如何通过对比学习训练句向量？](../questions/Q-6284.md) · [在线阅读](https://mianstack.com/question/q-6284)
 - [Q-7059 常见文本 Embedding 方法有哪些，各有什么特点？](../questions/Q-7059.md) · [在线阅读](https://mianstack.com/question/q-7059)
 - [Q-9697 向量是什么，在语义检索中怎样表示内容？](../questions/Q-9697.md) · [在线阅读](https://mianstack.com/question/q-9697)
@@ -772,6 +774,7 @@
 - [Q-55418 RAG 查询中的意图改写是什么，解决什么问题？](../questions/Q-55418.md) · [在线阅读](https://mianstack.com/question/q-55418)
 - [Q-56393 RAG 为什么会把改写后的查询转换成结构化 JSON？](../questions/Q-56393.md) · [在线阅读](https://mianstack.com/question/q-56393)
 - [Q-56462 RAG 的意图识别应安排在查询改写前还是改写后？](../questions/Q-56462.md) · [在线阅读](https://mianstack.com/question/q-56462)
+- [Q-56714 RAG 查询分解和 Multi-Query 改写分别适合怎样的问题？](../questions/Q-56714.md) · [在线阅读](https://mianstack.com/question/q-56714)
 - [Q-7061 什么是 RAG 自查询（Self-Query），它如何生成检索查询与元数据过滤条件？](../questions/Q-7061.md) · [在线阅读](https://mianstack.com/question/q-7061)
 - [Q-7087 多查询扩展有什么作用，如何基于 Spring AI 实现？](../questions/Q-7087.md) · [在线阅读](https://mianstack.com/question/q-7087)
 - [Q-7088 Spring AI 如何通过 RewriteQueryTransformer 实现查询重写？](../questions/Q-7088.md) · [在线阅读](https://mianstack.com/question/q-7088)
@@ -967,6 +970,7 @@
 - [Q-56477 Agent 怎样判断何时停止检索？](../questions/Q-56477.md) · [在线阅读](https://mianstack.com/question/q-56477)
 - [Q-56569 项目中怎样实现用于代码库的 RAG 检索？](../questions/Q-56569.md) · [在线阅读](https://mianstack.com/question/q-56569)
 - [Q-56574 多跳检索只保留前五条时漏掉关键文档，怎么补救？](../questions/Q-56574.md) · [在线阅读](https://mianstack.com/question/q-56574)
+- [Q-56715 RAPTOR 如何构建多层检索树，与直接检索原文片段有什么差异？](../questions/Q-56715.md) · [在线阅读](https://mianstack.com/question/q-56715)
 - [Q-5676 生成式检索如何学习文档标识并由查询生成检索结果？](../questions/Q-5676.md) · [在线阅读](https://mianstack.com/question/q-5676)
 - [Q-6306 粗粒度定位再细粒度检索如何设计，并避免上游漏召回？](../questions/Q-6306.md) · [在线阅读](https://mianstack.com/question/q-6306)
 - [Q-6642 如何从历史黑产交易中检索行为异常相似的风险案例？](../questions/Q-6642.md) · [在线阅读](https://mianstack.com/question/q-6642)

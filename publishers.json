@@ -203,5 +203,17 @@
     "githubHomepage": "https://github.com/liyupi/",
     "avatarUrl": "https://avatars.githubusercontent.com/u/26037703?v=4",
     "updatedAt": "2026-10-23"
+  },
+  {
+    "id": "PUB-SUNDAY",
+    "name": "程序员 Sunday",
+    "bio": "慕课网知名讲师。公众号：程序员Sunday。",
+    "handle": "lgd8981289",
+    "type": "individual_brand",
+    "homepage": "https://note.lgdsunday.club/",
+    "githubHomepage": "https://github.com/lgd8981289/",
+    "githubRepositories": ["https://github.com/lgd8981289/AIGuide"],
+    "avatarUrl": "https://avatars.githubusercontent.com/u/8342649?v=4",
+    "updatedAt": "2026-12-22"
   }
 ]

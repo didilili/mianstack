@@ -1,0 +1,208 @@
+{
+  "id": "COL-SUNDAY-AI-ENGINEERING",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-ai-engineering",
+  "publisherId": "PUB-SUNDAY",
+  "title": "AI 应用工程",
+  "coverage": ["ai_engineering", "agent", "software", "llm"],
+  "sourceUrl": "https://note.lgdsunday.club/engineering/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 31,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-006",
+      "originalTitle": "AI 聊天流式输出用 SSE 还是 WebSocket？页面刷新后如何恢复？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q006-streaming-output-refresh-recovery/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-012",
+      "originalTitle": "AI 文件解析与建索引的异步任务怎么设计？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q012-async-file-parsing-indexing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-019",
+      "originalTitle": "大模型结构化输出怎么校验？JSON 入库与失败处理",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q019-structured-output-validation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-031",
+      "originalTitle": "AI 应用为什么要做模型路由？怎样避免把难题错送给小模型？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q031-model-routing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-032",
+      "originalTitle": "Prompt Cache 和答案缓存有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q032-prompt-cache-answer-cache/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-033",
+      "originalTitle": "大模型 API 限流怎么办？排队、重试与降级策略",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q033-rate-limiting-queue-fallback/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-034",
+      "originalTitle": "多租户 AI 应用如何隔离聊天记录和知识库？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q034-multi-tenant-data-isolation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-044",
+      "originalTitle": "AI 聊天如何停止生成？后端任务取消与状态处理",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q044-ai-task-cancellation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-052",
+      "originalTitle": "Prompt 为什么也要做版本管理？线上出错怎么回滚？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q052-prompt-versioning/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-058",
+      "originalTitle": "AI 生成的代码如何验收？测试、需求与 Diff 审查",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q058-ai-coding-acceptance/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-065",
+      "originalTitle": "Agent 任务中断后如何恢复？Checkpoint 与幂等设计",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q065-agent-task-failure-recovery/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-067",
+      "originalTitle": "Agent 执行越来越慢，应该怎么定位性能瓶颈？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q067-agent-performance-bottleneck/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-069",
+      "originalTitle": "Python 的 async/await 是怎么工作的？为什么用了异步，接口还是会卡住？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q069-async-event-loop/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-073",
+      "originalTitle": "MySQL 明明只更新一条记录，为什么还会阻塞其他请求？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q073-mysql-update-lock-scope/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-074",
+      "originalTitle": "Redis 和数据库如何保持一致？为什么更新数据库后删缓存，仍然可能读到旧数据？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q074-cache-database-consistency/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-075",
+      "originalTitle": "Kafka 消息交给后台异步处理后，Offset 应该什么时候提交？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q075-kafka-consumer-offset/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-083",
+      "originalTitle": "vLLM 为什么快？PagedAttention 和连续批处理分别解决什么问题？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q083-vllm-inference-serving/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-102",
+      "originalTitle": "SWE-bench 是什么？AI 编程 Agent 的跑分能直接比较吗？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q102-swe-bench-evaluation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-417",
+      "originalTitle": "大模型的 system、user、assistant、tool 消息有什么区别？对话历史应该怎么组织？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q417-llm-message-roles/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-418",
+      "originalTitle": "Vercel AI SDK 的 useChat 是怎么工作的？UIMessage 和 ModelMessage 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q418-ai-sdk-usechat-message-types/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-419",
+      "originalTitle": "AI 聊天界面如何渲染流式 Markdown？代码块没输出完整时怎么办？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q419-streaming-markdown-rendering/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-421",
+      "originalTitle": "AG-UI 是什么？它和 MCP、A2A 分别解决什么问题？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q421-ag-ui-agent-user-interaction/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-422",
+      "originalTitle": "A2UI 是什么？Agent 生成的界面为什么不直接使用 HTML？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q422-a2ui-declarative-interface/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-462",
+      "originalTitle": "大模型本地部署需要多少显存？参数量、精度和并发数怎么估算？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q462-llm-vram-capacity-estimation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-511",
+      "originalTitle": "Dify 的 Chatflow 和 Workflow 有什么区别？多轮对话应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q511-dify-chatflow-vs-workflow/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-512",
+      "originalTitle": "MCP Apps 是什么？MCP 工具如何返回可交互的界面？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q512-mcp-apps-interactive-tool-ui/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-532",
+      "originalTitle": "OpenAI Responses API 和 Chat Completions 有什么区别？开发 Agent 应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q532-responses-api-vs-chat-completions/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-533",
+      "originalTitle": "DSPy 是什么？它如何自动优化提示词，与手工写 Prompt 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q533-dspy-prompt-optimization/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-535",
+      "originalTitle": "什么是 SDD 规格驱动开发？使用 AI 编程时，Spec、Plan、Task 应该怎么配合？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q535-spec-driven-development/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-638",
+      "originalTitle": "BFCL 是什么？如何评测大模型的工具选择、参数生成和多轮调用？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q638-bfcl-function-calling-evaluation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-AI-ENGINEERING-639",
+      "originalTitle": "WebArena 和 OSWorld 有什么区别？浏览器 Agent 和电脑操作 Agent 怎么评测？",
+      "sourceUrl": "https://note.lgdsunday.club/engineering/q639-webarena-vs-osworld-evaluation/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}

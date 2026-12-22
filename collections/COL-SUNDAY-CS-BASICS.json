@@ -1,0 +1,556 @@
+{
+  "id": "COL-SUNDAY-CS-BASICS",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-cs-basics",
+  "publisherId": "PUB-SUNDAY",
+  "title": "计算机基础",
+  "coverage": ["software", "coding"],
+  "sourceUrl": "https://note.lgdsunday.club/cs-basics/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 89,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-CS-BASICS-091",
+      "originalTitle": "进程、线程和协程有什么区别？CPU 密集与 I/O 密集任务怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q091-process-thread-coroutine/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-092",
+      "originalTitle": "TCP 为什么要三次握手、四次挥手？TIME_WAIT 有什么作用？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q092-tcp-handshake-termination/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-093",
+      "originalTitle": "HTTP 和 HTTPS 有什么区别？TLS 怎样防止窃听、篡改和冒充？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q093-https-tls/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-190",
+      "originalTitle": "HTTP/1.1、HTTP/2、HTTP/3 有什么区别？队头阻塞是怎么解决的？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q190-http-versions/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-191",
+      "originalTitle": "TCP 和 UDP 有什么区别？实时通信为什么不总是选择 TCP？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q191-tcp-vs-udp/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-192",
+      "originalTitle": "TCP 流量控制和拥塞控制有什么区别？滑动窗口控制的是什么？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q192-tcp-flow-congestion-control/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-193",
+      "originalTitle": "DNS 解析过程是什么？递归查询、迭代查询和 DNS 缓存有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q193-dns-resolution/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-194",
+      "originalTitle": "GET 和 POST 有什么区别？安全性、幂等性和参数位置该怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q194-get-vs-post/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-195",
+      "originalTitle": "HTTP 301、302、307、308 有什么区别？重定向后请求方法会变吗？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q195-http-redirect/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-196",
+      "originalTitle": "虚拟内存是什么？页表、TLB 和缺页异常如何配合？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q196-virtual-memory/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-197",
+      "originalTitle": "select、poll、epoll 有什么区别？I/O 多路复用到底在复用什么？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q197-io-multiplexing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-198",
+      "originalTitle": "进程间通信有哪些方式？管道、消息队列、共享内存怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q198-ipc-process-communication/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-199",
+      "originalTitle": "互斥锁、自旋锁和信号量有什么区别？等待资源时该睡眠还是忙等？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q199-mutex-spinlock-semaphore/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-200",
+      "originalTitle": "零拷贝是什么？sendfile 和 mmap 分别减少了哪些数据复制？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q200-zero-copy/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-201",
+      "originalTitle": "LRU 缓存怎么实现？为什么通常需要哈希表加双向链表？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q201-lru-cache/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-202",
+      "originalTitle": "Top K 问题怎么解决？堆、排序和快速选择分别适合什么场景？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q202-top-k/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-203",
+      "originalTitle": "二分查找的边界怎么写？查找第一个和最后一个匹配项有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q203-binary-search-boundary/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-204",
+      "originalTitle": "快速排序和归并排序有什么区别？稳定性、空间和最坏复杂度怎么比较？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q204-quicksort-vs-mergesort/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-205",
+      "originalTitle": "BFS 和 DFS 有什么区别？什么时候能用 BFS 求最短路径？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q205-bfs-vs-dfs/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-227",
+      "originalTitle": "布隆过滤器是什么？为什么会误判，又为什么不能直接删除元素？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q227-bloom-filter/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-230",
+      "originalTitle": "TCP 粘包和拆包怎么解决？长度字段协议如何处理半包和连续消息？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q230-tcp-framing-half-packet/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-251",
+      "originalTitle": "HTTP 常见状态码有哪些？401、403 和 502、503、504 怎么区分？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q251-http-status-codes/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-252",
+      "originalTitle": "TCP 超时重传和快速重传有什么区别？SACK 为什么能减少重复发送？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q252-tcp-retransmission/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-254",
+      "originalTitle": "Linux 软链接和硬链接有什么区别？删除原文件后还能访问吗？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q254-linux-soft-hard-link/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-269",
+      "originalTitle": "用户态和内核态有什么区别？系统调用一定会切换进程吗？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q269-user-mode-kernel-mode/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-290",
+      "originalTitle": "OSI 七层模型和 TCP/IP 四层模型有什么区别？一次请求经过哪些层？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q290-osi-vs-tcpip/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-291",
+      "originalTitle": "如何反转单链表？迭代和递归的写法、复杂度有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q291-reverse-linked-list/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-293",
+      "originalTitle": "操作系统的进程调度算法有哪些？时间片轮转和多级反馈队列有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q293-process-scheduling/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-326",
+      "originalTitle": "HTTP Keep-Alive 和 TCP Keepalive 有什么区别？长连接能保证对方一直在线吗？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q326-http-keepalive-tcp-keepalive/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-327",
+      "originalTitle": "TCP 半连接队列和全连接队列有什么区别？backlog 满了会发生什么？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q327-tcp-syn-backlog-accept-queue/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-328",
+      "originalTitle": "死锁产生的四个必要条件是什么？预防、避免和检测有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q328-deadlock-four-conditions/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-329",
+      "originalTitle": "如何用两个栈实现队列？为什么出队可以做到均摊 O(1)？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q329-queue-with-two-stacks/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-330",
+      "originalTitle": "二叉树前序、中序、后序遍历有什么区别？递归和迭代怎样实现？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q330-binary-tree-traversal/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-331",
+      "originalTitle": "两数之和怎么用哈希表实现？为什么要先查再存，不能重复使用同一个元素？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q331-two-sum/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-332",
+      "originalTitle": "最长无重复子串怎么用滑动窗口实现？为什么左边界只能向前移动？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q332-longest-substring-without-repeating/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-333",
+      "originalTitle": "动态规划是什么？爬楼梯直接递归为什么会慢，滚动数组怎么优化空间？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q333-climbing-stairs/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-344",
+      "originalTitle": "如何判断链表有环并找到入环节点？快慢指针为什么有效？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q344-linked-list-cycle/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-355",
+      "originalTitle": "僵尸进程和孤儿进程有什么区别？为什么 kill 不掉僵尸进程？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q355-zombie-orphan-process/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-356",
+      "originalTitle": "fork 和 exec 有什么区别？写时复制 COW 是怎么工作的？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q356-fork-exec-copy-on-write/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-359",
+      "originalTitle": "如何判断括号字符串是否合法？为什么要用栈？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q359-valid-parentheses/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-360",
+      "originalTitle": "如何合并两个有序链表？递归和迭代的复杂度有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q360-merge-sorted-lists/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-372",
+      "originalTitle": "服务器出现大量 CLOSE_WAIT 怎么排查？和 TIME_WAIT 堆积有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q372-close-wait-troubleshooting/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-373",
+      "originalTitle": "Linux Page Cache 是什么？write 成功后，为什么数据还可能丢失？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q373-page-cache-fsync/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-374",
+      "originalTitle": "并查集是什么？路径压缩和按秩合并为什么能提高效率？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q374-union-find/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-409",
+      "originalTitle": "Linux 的 Load Average 是什么？为什么 CPU 使用率不高，系统负载却很高？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q409-linux-load-average-cpu/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-410",
+      "originalTitle": "TCP 的 Nagle 算法和延迟 ACK 是什么？小请求为什么可能出现额外等待？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q410-tcp-nagle-delayed-ack/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-411",
+      "originalTitle": "HTTP 的 gzip 和 Brotli 压缩有什么区别？Accept-Encoding 与 Content-Encoding 怎么配合？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q411-http-gzip-brotli-compression/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-412",
+      "originalTitle": "拓扑排序是什么？如何判断任务依赖中有没有环？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q412-topological-sort-cycle-detection/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-413",
+      "originalTitle": "Dijkstra 算法怎么求最短路径？为什么不能直接处理负权边？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q413-dijkstra-shortest-path/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-449",
+      "originalTitle": "X-Forwarded-For 是什么？经过 Nginx 和 CDN 后，怎样获取真实客户端 IP？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q449-x-forwarded-for-trusted-proxy/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-450",
+      "originalTitle": "WebRTC 和 WebSocket 有什么区别？实时音视频为什么需要 STUN 和 TURN？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q450-webrtc-websocket-stun-turn/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-455",
+      "originalTitle": "HTTP Range 请求如何实现断点续传？206、Content-Range 和 If-Range 有什么作用？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q455-http-range-resumable-download/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-487",
+      "originalTitle": "MTU 和 MSS 有什么区别？TCP 分段和 IP 分片是怎么回事？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q487-mtu-vs-mss/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-488",
+      "originalTitle": "页面置换算法有哪些？FIFO、LRU 和 Clock 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q488-page-replacement-fifo-lru-clock/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-489",
+      "originalTitle": "哈希冲突怎么解决？链地址法和开放寻址法有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q489-hash-collision-resolution/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-490",
+      "originalTitle": "三数之和怎么去重？排序加双指针为什么能做到 O(n²)？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q490-three-sum-two-pointers/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-491",
+      "originalTitle": "合并区间怎么做？为什么要先按区间左端点排序？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q491-merge-intervals/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-495",
+      "originalTitle": "Linux 的 rwx 权限是什么意思？为什么文件不能写，却仍然可能被删除？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q495-linux-file-directory-permissions/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-526",
+      "originalTitle": "红黑树和 AVL 树有什么区别？查询与插入性能怎么比较？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q526-red-black-tree-vs-avl/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-527",
+      "originalTitle": "0-1 背包和完全背包有什么区别？为什么容量遍历顺序不同？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q527-zero-one-vs-unbounded-knapsack/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-559",
+      "originalTitle": "WebSocket 是怎么建立连接的？HTTP 握手、数据帧和心跳分别有什么作用？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q559-websocket-handshake-frames-heartbeat/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-560",
+      "originalTitle": "CPU 缓存的伪共享是什么？不同线程修改不同变量，为什么仍会互相拖慢？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q560-cpu-cache-false-sharing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-561",
+      "originalTitle": "最大子数组和怎么求？Kadane 算法为什么只需要遍历一次？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q561-maximum-subarray-kadane/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-562",
+      "originalTitle": "最长回文子串怎么求？中心扩展法和动态规划有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q562-longest-palindromic-substring/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-563",
+      "originalTitle": "二叉树的最近公共祖先怎么找？普通二叉树和二叉搜索树的解法有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q563-binary-tree-lowest-common-ancestor/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-678",
+      "originalTitle": "ARP 协议是什么？有了 IP 地址为什么还需要 MAC 地址？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q678-arp-ip-mac-next-hop/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-679",
+      "originalTitle": "Socket 的 bind、listen、accept、connect 分别做什么？为什么 accept 会返回新的 Socket？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q679-socket-bind-listen-accept-connect/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-680",
+      "originalTitle": "大端序和小端序有什么区别？网络字节序为什么需要转换？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q680-endianness-network-byte-order/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-681",
+      "originalTitle": "HTTP 的 Content-Type 和 Accept 有什么区别？JSON、表单和文件上传如何编码？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q681-http-content-type-accept/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-682",
+      "originalTitle": "接雨水怎么做？双指针如何在 O(n) 时间内计算积水量？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q682-trapping-rain-water-two-pointers/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-683",
+      "originalTitle": "每日温度怎么用单调栈解决？为什么每个元素最多入栈、出栈一次？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q683-daily-temperatures-monotonic-stack/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-684",
+      "originalTitle": "编辑距离怎么求？插入、删除和替换的动态规划状态如何定义？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q684-edit-distance-dynamic-programming/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-685",
+      "originalTitle": "二叉树如何序列化和反序列化？为什么只保存遍历值还不够？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q685-binary-tree-serialization/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-686",
+      "originalTitle": "搜索旋转排序数组怎么做？为什么每次还能排除一半区间？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q686-search-rotated-sorted-array/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-687",
+      "originalTitle": "K 个一组反转链表怎么实现？不足 K 个节点时怎样处理？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q687-reverse-nodes-k-group/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-688",
+      "originalTitle": "合并 K 个有序链表怎么做？最小堆和分治有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q688-merge-k-sorted-lists/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-689",
+      "originalTitle": "岛屿数量怎么计算？DFS、BFS 和访问标记如何配合？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q689-number-of-islands-bfs-dfs/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-690",
+      "originalTitle": "全排列怎么用回溯实现？数组有重复元素时怎样去重？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q690-permutations-backtracking-deduplication/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-691",
+      "originalTitle": "最长公共子序列怎么求？为什么它和最长公共子串不是同一道题？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q691-longest-common-subsequence/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-692",
+      "originalTitle": "滑动窗口最大值怎么求？单调队列为什么能做到 O(n)？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q692-sliding-window-maximum-deque/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-693",
+      "originalTitle": "如何验证二叉搜索树？为什么只比较节点和左右孩子不够？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q693-validate-binary-search-tree/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-751",
+      "originalTitle": "最长递增子序列怎么求？动态规划和二分 tails 为什么都正确？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q751-longest-increasing-subsequence-dp-binary-search/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-752",
+      "originalTitle": "最小覆盖子串怎么求？重复字符为什么必须按数量匹配？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q752-minimum-window-substring-counts/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-753",
+      "originalTitle": "Trie 前缀树怎么实现？完整匹配和前缀匹配有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q753-trie-prefix-tree-implementation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-754",
+      "originalTitle": "二叉树的直径怎么求？为什么最长路径不一定经过根节点？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q754-binary-tree-diameter-postorder/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-755",
+      "originalTitle": "如何判断回文链表？快慢指针与反转后半段怎样配合？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q755-palindrome-linked-list-restore/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-756",
+      "originalTitle": "两个有序数组的中位数怎么找？二分分割线为什么能降低复杂度？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q756-median-two-sorted-arrays-partition/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-757",
+      "originalTitle": "颜色分类怎么原地排序？三路划分中为什么有时不能移动扫描指针？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q757-sort-colors-dutch-national-flag/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-CS-BASICS-758",
+      "originalTitle": "二叉搜索树第 K 小的元素怎么找？中序遍历与子树大小怎样选？",
+      "sourceUrl": "https://note.lgdsunday.club/cs-basics/q758-kth-smallest-bst-inorder-subtree-size/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}

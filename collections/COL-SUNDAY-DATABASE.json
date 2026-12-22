@@ -1,0 +1,436 @@
+{
+  "id": "COL-SUNDAY-DATABASE",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-database",
+  "publisherId": "PUB-SUNDAY",
+  "title": "数据库与缓存",
+  "coverage": ["software"],
+  "sourceUrl": "https://note.lgdsunday.club/database/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 69,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-DATABASE-086",
+      "originalTitle": "Redis 缓存穿透、击穿、雪崩有什么区别？分别怎么解决？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q086-cache-penetration-breakdown-avalanche/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-087",
+      "originalTitle": "MySQL 索引为什么用 B+ 树？与 B 树、哈希索引有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q087-b-plus-tree-index/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-088",
+      "originalTitle": "Redis 分布式锁怎么实现？为什么加了锁仍然可能重复执行？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q088-redis-distributed-lock/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-089",
+      "originalTitle": "MySQL 的 MVCC 是什么？Read View 如何决定一条记录是否可见？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q089-mvcc-readview/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-090",
+      "originalTitle": "MySQL 索引为什么会失效？如何用 EXPLAIN 判断 SQL 有没有用好索引？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q090-index-explain/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-094",
+      "originalTitle": "Redis 的 RDB 和 AOF 有什么区别？宕机后哪些数据可能丢失？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q094-redis-rdb-aof/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-095",
+      "originalTitle": "Redis 为什么快？“单线程”与多线程 I/O 应该怎样理解？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q095-redis-single-thread-model/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-112",
+      "originalTitle": "MySQL 的 redo log、undo log 和 binlog 有什么区别？为什么需要两阶段提交？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q112-mysql-three-logs/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-174",
+      "originalTitle": "MySQL 深分页为什么越来越慢？游标分页和延迟关联怎么优化？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q174-mysql-deep-pagination/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-175",
+      "originalTitle": "MySQL 主从复制是怎么工作的？主从延迟时怎样保证读到刚写的数据？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q175-mysql-replication/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-176",
+      "originalTitle": "MySQL Buffer Pool 是什么？数据修改后为什么不马上写入磁盘？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q176-mysql-buffer-pool/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-177",
+      "originalTitle": "MySQL 为什么需要 Doublewrite？有了 redo log 还不够吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q177-mysql-doublewrite/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-178",
+      "originalTitle": "MySQL 死锁怎么排查？为什么统一加锁顺序能减少死锁？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q178-mysql-deadlock/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-179",
+      "originalTitle": "MySQL 的 INNER JOIN 和 LEFT JOIN 有什么区别？条件放 ON 还是 WHERE？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q179-mysql-join/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-180",
+      "originalTitle": "MySQL 的 COUNT(*)、COUNT(1)、COUNT(字段) 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q180-mysql-count/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-181",
+      "originalTitle": "MySQL 的 CHAR 和 VARCHAR 有什么区别？长度、字符集和存储怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q181-mysql-char-vs-varchar/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-182",
+      "originalTitle": "Redis 的 ZSet 是怎么实现的？为什么会用跳表？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q182-redis-zset-skiplist/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-183",
+      "originalTitle": "Redis 过期删除和内存淘汰有什么区别？LRU、LFU 怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q183-redis-expiration-eviction/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-184",
+      "originalTitle": "Redis 的大 Key 和热 Key 有什么区别？应该怎么发现和处理？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q184-redis-big-key-hot-key/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-185",
+      "originalTitle": "Redis 主从复制怎么工作？全量同步和增量同步如何切换？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q185-redis-replication/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-186",
+      "originalTitle": "Redis Sentinel 哨兵如何实现故障转移？为什么仍可能丢数据？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q186-redis-sentinel/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-187",
+      "originalTitle": "Redis Cluster 为什么使用哈希槽？扩容时数据和请求怎么迁移？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q187-redis-cluster/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-188",
+      "originalTitle": "Redis 事务和 Lua 脚本有什么区别？原子执行等于失败回滚吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q188-redis-transaction-lua/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-189",
+      "originalTitle": "Redis Pipeline 为什么能提高吞吐量？和批量命令、事务有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q189-redis-pipeline/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-216",
+      "originalTitle": "MySQL 事务的四种隔离级别是什么？脏读、不可重复读和幻读有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q216-mysql-isolation-levels/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-217",
+      "originalTitle": "Redis 常用数据类型有哪些？String、Hash、List、Set、ZSet 应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q217-redis-data-types/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-231",
+      "originalTitle": "数据库三大范式是什么？为什么实际项目有时需要反范式设计？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q231-database-normal-forms/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-243",
+      "originalTitle": "MySQL 的 DELETE、TRUNCATE、DROP 有什么区别？哪些操作可以回滚？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q243-delete-truncate-drop/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-244",
+      "originalTitle": "SQL 的 WHERE 和 HAVING 有什么区别？GROUP BY 之后怎么筛选？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q244-where-having-group-by/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-245",
+      "originalTitle": "数据库乐观锁和悲观锁有什么区别？version 字段怎么防止覆盖更新？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q245-optimistic-vs-pessimistic-lock/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-253",
+      "originalTitle": "Redis HyperLogLog 怎么统计 UV？为什么不能查询成员，也不能直接删除用户？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q253-redis-hyperloglog/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-261",
+      "originalTitle": "SQL 窗口函数怎么用？ROW_NUMBER、RANK 和 DENSE_RANK 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q261-sql-window-functions/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-263",
+      "originalTitle": "MySQL 的 InnoDB 和 MyISAM 有什么区别？为什么默认使用 InnoDB？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q263-innodb-vs-myisam/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-270",
+      "originalTitle": "Redis Bitmap 是什么？如何用位图统计签到和活跃用户？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q270-redis-bitmap/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-272",
+      "originalTitle": "SQL 的 UNION 和 UNION ALL 有什么区别？什么时候不能省略去重？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q272-union-vs-union-all/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-284",
+      "originalTitle": "MySQL 的 IN 和 EXISTS 有什么区别？为什么 NOT IN 遇到 NULL 容易出错？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q284-in-vs-exists-null/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-287",
+      "originalTitle": "MySQL 的 DATETIME 和 TIMESTAMP 有什么区别？时区变化会影响查询结果吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q287-datetime-vs-timestamp/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-292",
+      "originalTitle": "Redis 的 Pub/Sub 和 Stream 有什么区别？消费者离线后还能收到消息吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q292-redis-pubsub-vs-stream/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-318",
+      "originalTitle": "MySQL 回表、覆盖索引和索引下推有什么区别？它们分别减少了什么开销？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q318-covering-index-icp/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-319",
+      "originalTitle": "MySQL 普通索引和唯一索引有什么区别？Change Buffer 为什么不能随便用于唯一索引？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q319-unique-index-change-buffer/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-320",
+      "originalTitle": "MySQL 自增 ID 为什么不连续？事务回滚和并发插入会影响 AUTO_INCREMENT 吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q320-mysql-auto-increment-gap/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-321",
+      "originalTitle": "MySQL Online DDL 是什么？ALGORITHM=INSTANT、INPLACE 和 COPY 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q321-mysql-online-ddl/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-322",
+      "originalTitle": "MySQL 的 utf8mb4 和 utf8 有什么区别？Collation 为什么会影响比较和唯一索引？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q322-charset-collation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-323",
+      "originalTitle": "Redis 的 SCAN 和 KEYS 有什么区别？COUNT 是每次固定返回的数量吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q323-redis-scan-vs-keys/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-324",
+      "originalTitle": "Redis 为什么使用 SDS 而不是 C 字符串？二进制安全和预分配是什么？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q324-redis-sds/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-325",
+      "originalTitle": "Redis 的 listpack 和 ziplist 有什么区别？为什么 listpack 能避免连锁更新？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q325-redis-listpack-ziplist/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-342",
+      "originalTitle": "Redis 内存碎片是什么？为什么删除数据后，内存占用没有明显下降？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q342-redis-memory-fragmentation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-357",
+      "originalTitle": "MySQL 分区表和分库分表有什么区别？分区后查询一定更快吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q357-mysql-partitioning/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-358",
+      "originalTitle": "MySQL 的 REPLACE 和 INSERT ON DUPLICATE KEY UPDATE 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q358-replace-vs-upsert/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-371",
+      "originalTitle": "MySQL 的 CTE 和子查询有什么区别？WITH RECURSIVE 怎么查询树形数据？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q371-cte-recursive-query/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-404",
+      "originalTitle": "MySQL 的 ORDER BY 是怎么排序的？Using filesort 一定会写磁盘吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q404-mysql-order-by-filesort/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-405",
+      "originalTitle": "MySQL 误删数据后怎么恢复？备份和 binlog 如何实现时间点恢复？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q405-mysql-point-in-time-recovery/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-406",
+      "originalTitle": "Redis 渐进式 rehash 是什么？扩容时为什么还能继续处理请求？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q406-redis-incremental-rehash/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-407",
+      "originalTitle": "Redis GEO 是什么？如何实现附近地点查询，精度有什么限制？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q407-redis-geo-search/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-408",
+      "originalTitle": "MySQL 的 DECIMAL、FLOAT、DOUBLE 有什么区别？金额字段应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q408-mysql-decimal-float-double/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-446",
+      "originalTitle": "MySQL 元数据锁 MDL 是什么？为什么 ALTER TABLE 会让后续查询一起阻塞？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q446-mysql-metadata-lock/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-447",
+      "originalTitle": "MySQL 的 JSON 字段怎么建索引？生成列和函数索引有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q447-mysql-json-index/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-448",
+      "originalTitle": "MySQL 外键是什么？ON DELETE CASCADE、RESTRICT 和 SET NULL 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q448-mysql-foreign-key-actions/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-483",
+      "originalTitle": "MySQL 长事务有什么危害？怎么发现和处理一直不提交的事务？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q483-mysql-long-transaction-diagnosis/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-484",
+      "originalTitle": "MySQL 主键用自增 ID 还是 UUID？为什么会影响索引和写入性能？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q484-mysql-primary-key-auto-increment-uuid/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-485",
+      "originalTitle": "MySQL 视图是什么？和普通表有什么区别，能不能更新？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q485-mysql-views/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-486",
+      "originalTitle": "Redis 和 Memcached 有什么区别？纯缓存场景应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q486-redis-vs-memcached/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-524",
+      "originalTitle": "MySQL 一条 SELECT 语句是怎么执行的？解析器、优化器、执行器分别做什么？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q524-mysql-select-execution-process/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-525",
+      "originalTitle": "MySQL 的 Nested Loop Join 和 Hash Join 有什么区别？关联查询为什么会慢？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q525-mysql-nested-loop-vs-hash-join/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-556",
+      "originalTitle": "MySQL 慢查询日志怎么看？如何找到真正拖慢系统的 SQL？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q556-mysql-slow-query-log/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-557",
+      "originalTitle": "MySQL 删除大量数据后，为什么磁盘空间没有变小？OPTIMIZE TABLE 能解决吗？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q557-mysql-delete-disk-space-optimize-table/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-558",
+      "originalTitle": "Redis SLOWLOG 怎么用？为什么请求很慢，慢查询日志却没有记录？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q558-redis-slowlog-latency-troubleshooting/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-676",
+      "originalTitle": "MySQL 的 COMPACT 和 DYNAMIC 行格式有什么区别？长字段为什么会放到溢出页？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q676-mysql-compact-dynamic-row-format/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-DATABASE-677",
+      "originalTitle": "Redis 的 quicklist 是什么？为什么 List 不直接使用普通链表或一个 listpack？",
+      "sourceUrl": "https://note.lgdsunday.club/database/q677-redis-quicklist-listpack/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}

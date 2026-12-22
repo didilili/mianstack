@@ -1,0 +1,166 @@
+{
+  "id": "COL-SUNDAY-LANGCHAIN",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-langchain",
+  "publisherId": "PUB-SUNDAY",
+  "title": "LangChain 与 LangGraph",
+  "coverage": ["agent", "ai_engineering"],
+  "sourceUrl": "https://note.lgdsunday.club/langchain/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 24,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-003",
+      "originalTitle": "LangGraph 如何实现暂停和恢复？人工审批后从哪里继续执行？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q003-langgraph-pause-resume/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-015",
+      "originalTitle": "LangGraph 的 State、Node、Edge 各负责什么？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q015-langgraph-graph-state/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-016",
+      "originalTitle": "LangSmith 的 Trace 和 Evaluation 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q016-langsmith-tracing-evaluation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-037",
+      "originalTitle": "LangChain 中 Runnable、Chain、Agent 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q037-runnable-chain-agent/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-038",
+      "originalTitle": "LangGraph 的 Checkpointer 和 Store 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q038-checkpointer-vs-store/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-039",
+      "originalTitle": "LangGraph 的 Send 怎么实现动态并行？与普通分支有什么不同？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q039-langgraph-send-fanout/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-054",
+      "originalTitle": "LangGraph 子图是什么？父图和子图怎么传状态？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q054-langgraph-subgraph/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-055",
+      "originalTitle": "LangChain Middleware 是什么？和 Tool、Callback 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q055-langchain-middleware/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-063",
+      "originalTitle": "LangChain、LangGraph 和自研 Agent 应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q063-agent-framework-selection/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-388",
+      "originalTitle": "LangGraph 如何实现流式输出？messages、updates、values 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q388-langgraph-streaming-modes/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-424",
+      "originalTitle": "LangGraph 的 Pregel 和 Super-step 是什么？并行节点何时能读到新状态？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q424-langgraph-pregel-supersteps/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-425",
+      "originalTitle": "LangGraph Time Travel 怎么用？如何从历史检查点重放或分叉执行？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q425-langgraph-time-travel-replay-fork/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-426",
+      "originalTitle": "LangGraph 为什么报 GraphRecursionError？recursion_limit 应该怎么设置？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q426-langgraph-recursion-limit/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-457",
+      "originalTitle": "LangChain 和 LlamaIndex 有什么区别？开发 RAG 和 Agent 应该怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q457-langchain-vs-llamaindex/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-505",
+      "originalTitle": "LangMem 是什么？Agent 的记忆应该同步写入，还是后台整理？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q505-langmem-hot-path-background-memory/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-509",
+      "originalTitle": "Deep Agents 是什么？它和 LangChain、LangGraph 有什么关系？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q509-deep-agents-langchain-langgraph/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-640",
+      "originalTitle": "LangGraph 的 Command 和条件边有什么区别？怎样同时更新状态并决定下一步？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q640-langgraph-command-conditional-edges/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-641",
+      "originalTitle": "LangChain 结构化输出怎么选？ProviderStrategy 和 ToolStrategy 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q641-langchain-provider-tool-strategy/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-701",
+      "originalTitle": "LangGraph 的 sync、async、exit 持久化模式有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q701-langgraph-durability-sync-async-exit/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-702",
+      "originalTitle": "LangGraph 的 State、Runtime Context 和 Config 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q702-langgraph-state-runtime-context-config/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-703",
+      "originalTitle": "LangGraph 的 RetryPolicy 怎么用？节点失败后如何安全重试？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q703-langgraph-retry-policy-node-failures/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-704",
+      "originalTitle": "LangGraph 如何清空带 reducer 的状态？Overwrite 和普通更新有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q704-langgraph-overwrite-reset-reducer-state/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-705",
+      "originalTitle": "LangGraph 的 input、output 和 private state 有什么区别？怎样避免内部状态泄露？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q705-langgraph-input-output-private-state-schema/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-LANGCHAIN-706",
+      "originalTitle": "LangChain 的 ToolRuntime 是什么？工具怎样取得用户身份和状态？",
+      "sourceUrl": "https://note.lgdsunday.club/langchain/q706-langchain-toolruntime-injected-context/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}
