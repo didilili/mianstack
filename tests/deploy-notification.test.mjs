@@ -72,6 +72,7 @@ test("validate each published SHA once and keep credentials out of validation", 
   assert.doesNotMatch(checks, /\n  push:|secrets\./);
   assert.equal(checks.match(/npm run validate/g)?.length, 1);
   assert.match(checks, /npm run format:check .*--cache-strategy content/);
+  assert.ok(checks.includes("--cache-location node_modules/.cache/content-check"));
   assert.match(checks, /git grep/);
   assert.match(workflow, /push:\s+branches: \[main\]/);
   assert.match(workflow, /workflow_dispatch:/);
