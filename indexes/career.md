@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 9,620 道题，分为 9 个专题。
+共 9,623 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -8604,6 +8604,7 @@
 - [Q-56629 实习的实际工作与预期有差距时，你会如何调整？](../questions/Q-56629.md) · [在线阅读](https://mianstack.com/question/q-56629)
 - [Q-56631 你目前如何在开发、产品与项目管理方向之间选择？](../questions/Q-56631.md) · [在线阅读](https://mianstack.com/question/q-56631)
 - [Q-56882 你只考虑寒暑假实习，还是也能参加日常实习？](../questions/Q-56882.md) · [在线阅读](https://mianstack.com/question/q-56882)
+- [Q-56883 之前没有做过具身智能，为什么想进入这个方向？](../questions/Q-56883.md) · [在线阅读](https://mianstack.com/question/q-56883)
 - [Q-6030 你过往实习或工作的日常工作时间与出勤安排是怎样的？](../questions/Q-6030.md) · [在线阅读](https://mianstack.com/question/q-6030)
 - [Q-6594 你了解目标公司的新人培养方式吗，有哪些期待？](../questions/Q-6594.md) · [在线阅读](https://mianstack.com/question/q-6594)
 - [Q-6635 求职前是否向同学或从业者了解过岗位和市场情况？](../questions/Q-6635.md) · [在线阅读](https://mianstack.com/question/q-6635)
@@ -9644,6 +9645,8 @@
 - [Q-56626 如何在反问环节了解公司的具体业务？](../questions/Q-56626.md) · [在线阅读](https://mianstack.com/question/q-56626)
 - [Q-56633 如何向面试官了解团队的 AI 手机相对竞品的优势？](../questions/Q-56633.md) · [在线阅读](https://mianstack.com/question/q-56633)
 - [Q-56634 如何向面试官了解音频驱动岗位与底层和端侧 AI 的关系？](../questions/Q-56634.md) · [在线阅读](https://mianstack.com/question/q-56634)
+- [Q-56889 团队会通过视频或可穿戴设备采集具身智能数据吗？](../questions/Q-56889.md) · [在线阅读](https://mianstack.com/question/q-56889)
+- [Q-56890 团队的评测结果会用于模型预训练吗？](../questions/Q-56890.md) · [在线阅读](https://mianstack.com/question/q-56890)
 - [Q-6055 如何向团队了解模型迭代、评测基础设施与算法工程协作？](../questions/Q-6055.md) · [在线阅读](https://mianstack.com/question/q-6055)
 - [Q-6117 这个岗位的成长路径与前任同事的发展情况如何？](../questions/Q-6117.md) · [在线阅读](https://mianstack.com/question/q-6117)
 - [Q-6118 岗位的薪资结构和绩效规则是怎样的？](../questions/Q-6118.md) · [在线阅读](https://mianstack.com/question/q-6118)

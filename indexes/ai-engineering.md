@@ -6,7 +6,7 @@
 
 Prompt、应用架构、评测、质量、安全、可观测性、性能与交付。
 
-共 5,605 道题，分为 10 个专题。
+共 5,610 道题，分为 10 个专题。
 
 ## 页内导航
 
@@ -1726,6 +1726,11 @@ Prompt、应用架构、评测、质量、安全、可观测性、性能与交�
 - [Q-56822 WebArena 和 OSWorld 如何分别衡量网页操作与桌面操作能力？](../questions/Q-56822.md) · [在线阅读](https://mianstack.com/question/q-56822)
 - [Q-5684 如何理解基于 KL 散度的 Agent 智力度量，其假设和实际调整边界是什么？](../questions/Q-5684.md) · [在线阅读](https://mianstack.com/question/q-5684)
 - [Q-5688 Modality Integration Rate（MIR）如何度量模态融合并用于训练数据选择？](../questions/Q-5688.md) · [在线阅读](https://mianstack.com/question/q-5688)
+- [Q-56884 一条大模型评测用例包含哪些内容？](../questions/Q-56884.md) · [在线阅读](https://mianstack.com/question/q-56884)
+- [Q-56885 项目里怎样用大模型给另一个模型的回答打分？](../questions/Q-56885.md) · [在线阅读](https://mianstack.com/question/q-56885)
+- [Q-56886 在评测流程中，你怎样用 Mock 模拟外部依赖？](../questions/Q-56886.md) · [在线阅读](https://mianstack.com/question/q-56886)
+- [Q-56887 请举一个具体例子，说明你的评测项目得出了什么结论。](../questions/Q-56887.md) · [在线阅读](https://mianstack.com/question/q-56887)
+- [Q-56888 如果算法同学反馈评测效果不好，你会如何改进？](../questions/Q-56888.md) · [在线阅读](https://mianstack.com/question/q-56888)
 - [Q-5718 具身智能系统应如何评估闭环任务能力与真实部署可靠性？](../questions/Q-5718.md) · [在线阅读](https://mianstack.com/question/q-5718)
 - [Q-5876 人工成对评测如何形成胜率、Elo 或 Bradley–Terry 排名？](../questions/Q-5876.md) · [在线阅读](https://mianstack.com/question/q-5876)
 - [Q-5965 FVD 如何评估生成视频分布，与 PSNR、SSIM 有何区别？](../questions/Q-5965.md) · [在线阅读](https://mianstack.com/question/q-5965)
