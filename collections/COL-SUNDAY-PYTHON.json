@@ -1,0 +1,430 @@
+{
+  "id": "COL-SUNDAY-PYTHON",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-python",
+  "publisherId": "PUB-SUNDAY",
+  "title": "Python 面试题",
+  "coverage": ["software", "coding"],
+  "sourceUrl": "https://note.lgdsunday.club/python/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 68,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-PYTHON-565",
+      "originalTitle": "Python 是动态类型还是强类型？变量换了类型，对象也会改变吗？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q565-python-dynamic-strong-typing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-566",
+      "originalTitle": "Python 的 list 和 tuple 有什么区别？什么情况下应该用元组？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q566-python-list-vs-tuple/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-567",
+      "originalTitle": "Python 列表底层怎么实现？append 为什么通常很快，头部插入却慢？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q567-python-list-growth-append/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-568",
+      "originalTitle": "Python 字典底层是什么结构？为什么查找快，还能保留插入顺序？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q568-python-dict-implementation-order/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-569",
+      "originalTitle": "Python 的 get、setdefault 和 defaultdict 有什么区别？读取时会新增键吗？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q569-python-get-setdefault-defaultdict/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-570",
+      "originalTitle": "Python 的 set 和 frozenset 怎么选？交集、差集和集合去重有哪些限制？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q570-python-set-frozenset/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-571",
+      "originalTitle": "Python 的 sort 和 sorted 有什么区别？为什么 sort 的返回值是 None？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q571-python-sort-vs-sorted/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-572",
+      "originalTitle": "Python 切片的 start、stop、step 怎么理解？负数索引和倒序切片怎么计算？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q572-python-slicing-negative-index/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-573",
+      "originalTitle": "Python 列表推导式怎么执行？嵌套 for 和 if 的顺序如何判断？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q573-python-list-comprehension-order/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-574",
+      "originalTitle": "Python 拼接字符串用加号还是 join？大量拼接时怎样判断性能？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q574-python-string-join-concatenation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-575",
+      "originalTitle": "Python 的 f-string、format 和百分号格式化有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q575-python-fstring-format/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-576",
+      "originalTitle": "Python 的 and、or 为什么不一定返回布尔值？默认值判断有哪些坑？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q576-python-and-or-truthiness/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-577",
+      "originalTitle": "Python 的 match case 和 if else 有什么区别？为什么 case 里的名字可能是赋值？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q577-python-match-case-patterns/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-578",
+      "originalTitle": "Python 的 try、except、else、finally 按什么顺序执行？return 遇到异常会怎样？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q578-python-try-except-else-finally/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-579",
+      "originalTitle": "Python 的 assert 和 raise 有什么区别？为什么不能只用 assert 校验接口参数？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q579-python-assert-vs-raise/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-580",
+      "originalTitle": "Python 代码是怎么执行的？字节码、pyc 和解释器分别做什么？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q580-python-bytecode-pyc-execution/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-581",
+      "originalTitle": "Python 的 LEGB 作用域是什么？global、nonlocal 和闭包变量怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q581-python-legb-global-nonlocal/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-582",
+      "originalTitle": "Python 的 import 是怎么工作的？循环导入为什么会报 partially initialized module？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q582-python-import-circular-dependencies/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-583",
+      "originalTitle": "Python 的 python -m 和直接运行脚本有什么区别？`__main__` 有什么用？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q583-python-module-main-execution/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-584",
+      "originalTitle": "Python 的 lru_cache 和 cached_property 有什么区别？缓存为什么会占住内存？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q584-python-lru-cache-cached-property/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-585",
+      "originalTitle": "Python 的类属性和实例属性有什么区别？为什么多个对象会共享同一个列表？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q585-python-class-instance-attributes/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-586",
+      "originalTitle": "Python 的 dataclass 是什么？和普通类、namedtuple 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q586-python-dataclass-namedtuple/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-587",
+      "originalTitle": "Python 的 `__slots__` 有什么作用？为什么用了以后不能随便新增属性？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q587-python-slots-instance-storage/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-588",
+      "originalTitle": "Python 的 `__str__` 和 `__repr__` 有什么区别？日志和调试应该实现哪个？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q588-python-str-repr/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-589",
+      "originalTitle": "Python 的 `__getattr__` 和 `__getattribute__` 有什么区别？为什么容易无限递归？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q589-python-getattr-getattribute/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-590",
+      "originalTitle": "Python 的鸭子类型、ABC 和 Protocol 有什么区别？接口约束应该怎么写？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q590-python-abc-protocol-duck-typing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-591",
+      "originalTitle": "Python 的 metaclass 是什么？和 `__init_subclass__` 各适合做什么？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q591-python-metaclass-init-subclass/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-592",
+      "originalTitle": "Python 的单下划线、双下划线和双端下划线有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q592-python-underscore-name-mangling/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-593",
+      "originalTitle": "Python 的 ThreadPoolExecutor 和 ProcessPoolExecutor 怎么选？Future 如何取结果？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q593-python-thread-process-executor-future/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-594",
+      "originalTitle": "Python 多进程的 spawn、fork、forkserver 有什么区别？为什么进程池会启动失败？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q594-python-multiprocessing-start-methods/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-595",
+      "originalTitle": "Python 的 asyncio.timeout、wait_for 和 shield 有什么区别？超时后任务还会执行吗？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q595-python-asyncio-timeout-wait-for-shield/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-596",
+      "originalTitle": "Python 的 asyncio.Queue 怎么控制任务堆积？join 和 task_done 如何配合？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q596-python-asyncio-queue-backpressure/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-597",
+      "originalTitle": "Python 的 asyncio.Lock 和 threading.Lock 有什么区别？协程里用错锁会怎样？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q597-python-asyncio-threading-lock/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-598",
+      "originalTitle": "Python 的 Event 和 Condition 有什么区别？线程怎样等待状态变化？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q598-python-event-condition/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-599",
+      "originalTitle": "Python 多进程怎么共享数据？普通 dict、Manager 和 shared_memory 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q599-python-manager-shared-memory/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-600",
+      "originalTitle": "Python 的 subprocess.run 和 Popen 有什么区别？为什么读取子进程输出会卡住？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q600-python-subprocess-run-popen/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-601",
+      "originalTitle": "Python 正则的 match、search、fullmatch 有什么区别？如何避免只匹配到一部分？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q601-python-regex-match-search-fullmatch/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-602",
+      "originalTitle": "Python 的 datetime 为什么会出现时区错误？naive、aware 和 ZoneInfo 怎么用？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q602-python-datetime-timezone-zoneinfo/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-603",
+      "originalTitle": "Python 的 JSON 和 pickle 有什么区别？为什么不能反序列化不可信 pickle？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q603-python-json-pickle-serialization/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-604",
+      "originalTitle": "Python 的 pathlib 和 os.path 怎么选？相对路径究竟相对哪里？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q604-python-pathlib-relative-path/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-605",
+      "originalTitle": "Python 的 read、readline、readlines 有什么区别？大文件应该怎么读取？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q605-python-file-read-streaming/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-606",
+      "originalTitle": "Python logging 为什么会重复打印？Logger、Handler 和 propagate 是什么关系？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q606-python-logging-duplicate-propagation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-607",
+      "originalTitle": "Python 的 deque 和 list 有什么区别？实现队列时为什么不建议反复 pop(0)？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q607-python-deque-vs-list/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-608",
+      "originalTitle": "Python 的 itertools.groupby 怎么分组？为什么相同的 key 会出现多组？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q608-python-itertools-groupby/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-609",
+      "originalTitle": "Python 虚拟环境有什么用？为什么 pip 安装成功后仍然 ModuleNotFoundError？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q609-python-venv-module-not-found/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-610",
+      "originalTitle": "Python 的 uv、pip 和 Poetry 怎么选？pyproject.toml 与锁文件分别管什么？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q610-python-uv-pip-poetry-lockfile/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-611",
+      "originalTitle": "Python 的 wheel 和 sdist 有什么区别？为什么有些 pip 安装需要编译器？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q611-python-wheel-sdist/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-612",
+      "originalTitle": "Python 类型注解会在运行时检查吗？Any、Optional、Union 和 TypedDict 怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q612-python-type-hints-any-optional-typeddict/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-613",
+      "originalTitle": "Python 的 Ruff、mypy 和 Pyright 有什么区别？格式检查能代替类型检查吗？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q613-python-ruff-mypy-pyright/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-614",
+      "originalTitle": "Python 的 pytest 和 unittest 有什么区别？已有 unittest 用例能继续用吗？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q614-python-pytest-vs-unittest/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-615",
+      "originalTitle": "pytest 的 fixture 是什么？scope 和 yield 如何影响测试隔离？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q615-pytest-fixture-scope-yield/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-616",
+      "originalTitle": "pytest 的 parametrize 怎么用？参数化测试怎样覆盖正常、边界和异常输入？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q616-pytest-parametrize-boundary-tests/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-617",
+      "originalTitle": "Python 的 Mock、patch 和 AsyncMock 怎么用？为什么 patch 了却没生效？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q617-python-mock-patch-asyncmock/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-618",
+      "originalTitle": "Python 程序运行慢怎么排查？cProfile 如何区分热点函数和等待时间？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q618-python-cprofile-performance/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-619",
+      "originalTitle": "Python 内存一直上涨怎么排查？tracemalloc 能看到哪些分配？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q619-python-tracemalloc-memory-growth/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-620",
+      "originalTitle": "Python 为什么会报 RecursionError？提高递归深度限制就能解决吗？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q620-python-recursion-error-limit/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-621",
+      "originalTitle": "Python 的 WSGI 和 ASGI 有什么区别？为什么支持 async 不等于换成了 ASGI？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q621-python-wsgi-vs-asgi/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-622",
+      "originalTitle": "Uvicorn 和 Gunicorn 有什么区别？Python 服务的 worker 数量怎么设置？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q622-uvicorn-gunicorn-workers/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-623",
+      "originalTitle": "Pydantic v2 怎么校验数据？为什么字符串能变成整数，strict 模式又会报错？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q623-pydantic-v2-strict-validation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-624",
+      "originalTitle": "FastAPI 为什么返回 422？Path、Query 和 Body 参数是怎么区分的？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q624-fastapi-422-path-query-body/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-625",
+      "originalTitle": "FastAPI 的 response_model 有什么作用？返回对象为什么会少字段？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q625-fastapi-response-model-filtering/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-626",
+      "originalTitle": "FastAPI 的 lifespan 怎么管理资源？和 Depends 的 yield 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q626-fastapi-lifespan-dependencies/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-627",
+      "originalTitle": "Django 的 MTV 是什么？一个请求怎样经过路由、中间件和视图？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q627-django-mtv-request-middleware/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-628",
+      "originalTitle": "Django QuerySet 什么时候执行 SQL？count、len 和 exists 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q628-django-queryset-evaluation-count-exists/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-629",
+      "originalTitle": "Django 的 makemigrations 和 migrate 有什么区别？迁移冲突怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q629-django-makemigrations-migrate/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-630",
+      "originalTitle": "Django 的 atomic 和 on_commit 怎么配合？为什么事务回滚了，通知却发出去了？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q630-django-atomic-on-commit/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-631",
+      "originalTitle": "SQLAlchemy 的 Session 是连接吗？flush、commit 和 rollback 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q631-sqlalchemy-session-flush-commit-rollback/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-PYTHON-632",
+      "originalTitle": "Flask 的应用上下文和请求上下文有什么区别？为什么会报 Working outside of application context？",
+      "sourceUrl": "https://note.lgdsunday.club/python/q632-flask-application-request-context/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}

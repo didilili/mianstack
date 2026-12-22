@@ -79,6 +79,7 @@ test("all known GitHub authors retain each source project and linked official re
   expected.get("PUB-JAVABETTER").add("https://github.com/itwanger/toBeBetterJavaer");
   expected.get("PUB-JAVABETTER").add("https://github.com/itwanger/ai-better");
   expected.get("PUB-NAGEOFFER").add("https://github.com/nageoffer/ai-handbook");
+  expected.get("PUB-SUNDAY").add("https://github.com/lgd8981289/AIGuide");
 
   for (const entry of publishers) {
     assert.deepEqual(new Set(entry.githubRepositories || []), expected.get(entry.id), entry.id);

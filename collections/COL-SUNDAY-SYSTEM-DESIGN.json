@@ -1,0 +1,184 @@
+{
+  "id": "COL-SUNDAY-SYSTEM-DESIGN",
+  "readingUrl": "https://mianstack.com/collection/col-sunday-system-design",
+  "publisherId": "PUB-SUNDAY",
+  "title": "全栈系统设计",
+  "coverage": ["software", "career"],
+  "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/",
+  "sourceKind": "curated_question_set",
+  "access": "partial",
+  "declaredItemCount": 27,
+  "capturedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-22",
+  "verification": "verified_source",
+  "sourceClaim": "Sunday 面试指南整理的专题面试题。",
+  "sourceAttribution": {
+    "name": "程序员 Sunday",
+    "url": "https://note.lgdsunday.club/",
+    "role": "author"
+  },
+  "items": [
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-114",
+      "originalTitle": "秒杀系统怎么设计？如何限流、扣库存并避免超卖？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q114-flash-sale-system-design/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-115",
+      "originalTitle": "大文件上传怎么设计？分片上传、断点续传和秒传有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q115-large-file-upload/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-206",
+      "originalTitle": "CAP 和 BASE 是什么？为什么不能简单理解成“三选二”？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q206-cap-vs-base/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-207",
+      "originalTitle": "分布式事务怎么实现？2PC、TCC、Saga 有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q207-distributed-transaction/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-208",
+      "originalTitle": "分布式 ID 怎么生成？Snowflake、UUID、号段模式怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q208-distributed-id/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-209",
+      "originalTitle": "一致性哈希是什么？虚拟节点如何减少扩容时的数据迁移？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q209-consistent-hashing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-210",
+      "originalTitle": "分库分表怎么设计？分片键、跨库查询和在线扩容怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q210-sharding/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-211",
+      "originalTitle": "限流算法有哪些？固定窗口、滑动窗口、令牌桶、漏桶怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q211-rate-limiting-algorithms/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-212",
+      "originalTitle": "CDN 是什么？回源、缓存刷新和缓存命中率应该怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q212-cdn-cache-origin/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-213",
+      "originalTitle": "短链接系统怎么设计？短码生成、跳转和高并发访问怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q213-short-url-system-design/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-214",
+      "originalTitle": "单体架构和微服务有什么区别？什么时候应该拆分服务？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q214-monolith-vs-microservices/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-215",
+      "originalTitle": "DDD 是什么？限界上下文、聚合和微服务是什么关系？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q215-ddd-bounded-context/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-235",
+      "originalTitle": "服务熔断和降级有什么区别？熔断器如何判断故障与恢复？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q235-circuit-breaker-degradation/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-255",
+      "originalTitle": "Raft 算法是什么？Leader 选举、日志复制和多数派提交怎么理解？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q255-raft-consensus/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-334",
+      "originalTitle": "日志、指标和链路追踪有什么区别？Trace ID 怎样串起跨服务请求？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q334-observability-tracing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-335",
+      "originalTitle": "RPO 和 RTO 是什么？备份、主从复制和容灾有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q335-rpo-rto-disaster-recovery/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-345",
+      "originalTitle": "QPS、TPS、RT 和并发数有什么区别？如何估算并验证系统容量？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q345-qps-rt-capacity-planning/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-361",
+      "originalTitle": "工厂模式和策略模式有什么区别？如何配合管理多种实现？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q361-factory-vs-strategy-pattern/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-375",
+      "originalTitle": "SLI、SLO 和 SLA 有什么区别？错误预算怎么计算、怎么用？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q375-slo-error-budget/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-414",
+      "originalTitle": "CQRS 是什么？和数据库读写分离有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q414-cqrs-read-write-models/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-415",
+      "originalTitle": "Event Sourcing 事件溯源是什么？和普通操作日志有什么区别？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q415-event-sourcing-audit-log/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-492",
+      "originalTitle": "即时通讯系统怎么设计？消息顺序、离线消息和多端同步怎么处理？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q492-instant-messaging-system-design/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-493",
+      "originalTitle": "Feed 流系统怎么设计？推模式、拉模式和推拉结合怎么选？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q493-feed-system-fanout/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-528",
+      "originalTitle": "观察者模式和发布订阅模式有什么区别？事件通知应该怎么设计？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q528-observer-vs-publish-subscribe/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-564",
+      "originalTitle": "SOLID 五大设计原则是什么？怎样判断代码需要拆分还是抽象？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q564-solid-design-principles/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-694",
+      "originalTitle": "OT 和 CRDT 有什么区别？多人协同编辑时怎样合并并发修改？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q694-ot-vs-crdt-collaborative-editing/",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "id": "COL-SUNDAY-SYSTEM-DESIGN-695",
+      "originalTitle": "Service Mesh 是什么？Sidecar 和 Ambient 模式如何管理服务间通信？",
+      "sourceUrl": "https://note.lgdsunday.club/fullstack-system-design/q695-service-mesh-sidecar-ambient/",
+      "reviewStatus": "confirmed"
+    }
+  ]
+}
