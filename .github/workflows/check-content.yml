@@ -1,8 +1,7 @@
 name: Check content and indexes
 
 on:
-  push:
-    branches: [main]
+  workflow_call:
   pull_request:
 
 permissions:
@@ -16,6 +15,8 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -26,11 +27,23 @@ jobs:
       - name: Install validation dependencies
         run: npm ci
 
-      - name: Check formatting
-        run: npm run format:check
+      - name: Restore main formatting results
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.cache/prettier
+          key: prettier-v1-${{ runner.os }}-${{ hashFiles('package*.json', '.node-version', '.prettier*', '.gitignore', '.editorconfig') }}-${{ github.sha }}
+          restore-keys: |
+            prettier-v1-${{ runner.os }}-${{ hashFiles('package*.json', '.node-version', '.prettier*', '.gitignore', '.editorconfig') }}-
 
-      - name: Validate content and generated indexes
-        run: npm run validate
+      - name: Check formatting and validate content and generated indexes
+        run: |
+          npm run format:check -- --cache --cache-strategy content &
+          formatting=$!
+          result=0
+          npm run validate || result=1
+          wait "$formatting" || result=1
+          exit "$result"
 
       - name: Check whitespace errors
         run: |

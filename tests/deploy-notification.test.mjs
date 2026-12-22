@@ -61,3 +61,25 @@ test("notification uses the old payload by default and only labels opted-in disp
     );
   }
 });
+
+test("validate each published SHA once and keep credentials out of validation", () => {
+  const checks = readFileSync(
+    new URL("../.github/workflows/check-content.yml", import.meta.url),
+    "utf8"
+  );
+  assert.match(checks, /pull_request:/);
+  assert.match(checks, /workflow_call:/);
+  assert.doesNotMatch(checks, /\n  push:|secrets\./);
+  assert.equal(checks.match(/npm run validate/g)?.length, 1);
+  assert.match(checks, /npm run format:check .*--cache-strategy content/);
+  assert.match(checks, /git grep/);
+  assert.match(workflow, /push:\s+branches: \[main\]/);
+  assert.match(workflow, /workflow_dispatch:/);
+  assert.match(workflow, /check:\s+uses: \.\/.github\/workflows\/check-content.yml/);
+  assert.match(
+    workflow,
+    /dispatch:\s+needs: check\s+if: github.repository == 'didilili\/mianstack' && github.ref == 'refs\/heads\/main'/
+  );
+  assert.doesNotMatch(workflow, /npm (ci|run validate)|checkout@|secrets: inherit/);
+  assert.ok(workflow.indexOf("MIANSTACK_WEB_ACTIONS_TOKEN") > workflow.indexOf("dispatch:"));
+});

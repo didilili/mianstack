@@ -14,27 +14,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    uses: ./.github/workflows/check-content.yml
+
   dispatch:
-    if: github.repository == 'didilili/mianstack'
+    needs: check
+    if: github.repository == 'didilili/mianstack' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    env:
-      HUSKY: "0"
+    permissions: {}
     steps:
-      - name: Check out the repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version-file: .node-version
-          cache: npm
-
-      - name: Install validation dependencies
-        run: npm ci
-
-      - name: Validate content and generated indexes
-        run: npm run validate
-
       - name: Publish the content revision
         env:
           SEND_SOURCE: ${{ vars.MIANSTACK_SEND_RELEASE_SOURCE }}
