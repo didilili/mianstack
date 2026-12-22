@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,043 道题，分为 9 个专题。
+共 2,049 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -299,6 +299,8 @@
 - [Q-5624 探索性数据分析 EDA 应如何组织并指导建模？](../questions/Q-5624.md) · [在线阅读](https://mianstack.com/question/q-5624)
 - [Q-5634 机器学习中的特征编码与解码如何设计？](../questions/Q-5634.md) · [在线阅读](https://mianstack.com/question/q-5634)
 - [Q-56439 怎样管理持续迭代的数据标注 SOP？](../questions/Q-56439.md) · [在线阅读](https://mianstack.com/question/q-56439)
+- [Q-56553 如何构建多模态训练中的图像、视频和文本配对样本？](../questions/Q-56553.md) · [在线阅读](https://mianstack.com/question/q-56553)
+- [Q-56558 多个大模型共同打标时，如何评估标注质量？](../questions/Q-56558.md) · [在线阅读](https://mianstack.com/question/q-56558)
 - [Q-5659 多模态预训练数据如何兼顾质量、规模与模态覆盖？](../questions/Q-5659.md) · [在线阅读](https://mianstack.com/question/q-5659)
 - [Q-5703 多模态训练如何设计单模态与跨模态数据增强？](../questions/Q-5703.md) · [在线阅读](https://mianstack.com/question/q-5703)
 - [Q-5715 跨机器人、多任务和多具身形态训练如何组织数据与可迁移策略？](../questions/Q-5715.md) · [在线阅读](https://mianstack.com/question/q-5715)
@@ -769,6 +771,7 @@
 - [Q-54512 什么业务条件适合引入 RLHF 或 DPO 做偏好对齐？](../questions/Q-54512.md) · [在线阅读](https://mianstack.com/question/q-54512)
 - [Q-55741 DPO 的负样本并非来自当前策略，训练后 chosen reward 下降时，原因是什么，NLL 怎样缓解？](../questions/Q-55741.md) · [在线阅读](https://mianstack.com/question/q-55741)
 - [Q-56441 RLHF 中训练奖励上升但人工评价下降，怎样诊断并修复？](../questions/Q-56441.md) · [在线阅读](https://mianstack.com/question/q-56441)
+- [Q-56559 怎样判断当前训练问题该用 SFT 还是强化学习？](../questions/Q-56559.md) · [在线阅读](https://mianstack.com/question/q-56559)
 - [Q-5826 图像生成模型如何通过数据与偏好后训练改善审美并保持多样性？](../questions/Q-5826.md) · [在线阅读](https://mianstack.com/question/q-5826)
 - [Q-6084 实现 Bradley–Terry 成对奖励模型损失。](../questions/Q-6084.md) · [在线阅读](https://mianstack.com/question/q-6084)
 - [Q-6238 实现奖励模型的打分与训练。](../questions/Q-6238.md) · [在线阅读](https://mianstack.com/question/q-6238)
@@ -1194,6 +1197,8 @@
 - [Q-55742 GRPO 怎样加速，什么条件下可把 Reward Model 在线 Rollout 计算改为离线查表？](../questions/Q-55742.md) · [在线阅读](https://mianstack.com/question/q-55742)
 - [Q-55743 项目中的 Agentic RL 相比标准 GRPO 改动了哪些环节？](../questions/Q-55743.md) · [在线阅读](https://mianstack.com/question/q-55743)
 - [Q-56059 强化学习的损失函数如何体现策略优化目标？](../questions/Q-56059.md) · [在线阅读](https://mianstack.com/question/q-56059)
+- [Q-56560 如何衡量 SFT 后引入 DAPO 带来的效果提升？](../questions/Q-56560.md) · [在线阅读](https://mianstack.com/question/q-56560)
+- [Q-56562 DPO、GRPO、PPO 和 DAPO 的训练目标与适用场景有什么差别？](../questions/Q-56562.md) · [在线阅读](https://mianstack.com/question/q-56562)
 - [Q-5663 多模态级联强化学习如何衔接离线优化与在线策略优化？](../questions/Q-5663.md) · [在线阅读](https://mianstack.com/question/q-5663)
 - [Q-5741 候选筛选、Best-of-N 与奖励驱动的策略训练有什么联系和区别？](../questions/Q-5741.md) · [在线阅读](https://mianstack.com/question/q-5741)
 - [Q-6039 离线与在线策略学习在数据来源、更新和验证上有什么区别？](../questions/Q-6039.md) · [在线阅读](https://mianstack.com/question/q-6039)
@@ -1676,6 +1681,7 @@
 - [Q-56157 扩大 TP 后通信量增加，为什么通信未必成为瓶颈？](../questions/Q-56157.md) · [在线阅读](https://mianstack.com/question/q-56157)
 - [Q-56159 上下文并行切分 token 时，怎样平衡各卡的注意力计算负载？](../questions/Q-56159.md) · [在线阅读](https://mianstack.com/question/q-56159)
 - [Q-56164 推理部署在什么情况下优先选流水线并行而非张量并行？](../questions/Q-56164.md) · [在线阅读](https://mianstack.com/question/q-56164)
+- [Q-56556 DDP 和 FSDP 的训练执行流程与显存开销有什么不同？](../questions/Q-56556.md) · [在线阅读](https://mianstack.com/question/q-56556)
 - [Q-5743 什么是 GPU 显存带宽？](../questions/Q-5743.md) · [在线阅读](https://mianstack.com/question/q-5743)
 - [Q-5746 什么是异构计算，如何组织不同处理器协同？](../questions/Q-5746.md) · [在线阅读](https://mianstack.com/question/q-5746)
 - [Q-5770 x86 与 ARM 在深度学习部署中有哪些差异？](../questions/Q-5770.md) · [在线阅读](https://mianstack.com/question/q-5770)

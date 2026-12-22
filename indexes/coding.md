@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 2,361 道题，分为 9 个专题。
+共 2,362 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -1472,6 +1472,7 @@
 - [Q-54179 在有能量恢复和子节点先完成约束的二叉树任务中，怎样计算总执行时间？](../questions/Q-54179.md) · [在线阅读](https://mianstack.com/question/q-54179)
 - [Q-54372 怎样遍历一棵二叉树并输出所有节点的值？](../questions/Q-54372.md) · [在线阅读](https://mianstack.com/question/q-54372)
 - [Q-55191 怎样求出图中的最短路并输出具体路径？](../questions/Q-55191.md) · [在线阅读](https://mianstack.com/question/q-55191)
+- [Q-56568 给定课程的先修关系，怎样输出一个可行的修课顺序？](../questions/Q-56568.md) · [在线阅读](https://mianstack.com/question/q-56568)
 - [Q-6045 判断二叉树 B 是否为二叉树 A 的子结构。](../questions/Q-6045.md) · [在线阅读](https://mianstack.com/question/q-6045)
 - [Q-6172 实现二叉树的锯齿形层序遍历。](../questions/Q-6172.md) · [在线阅读](https://mianstack.com/question/q-6172) · **已有答案**
 - [Q-6176 在有向边输入次序和边权都严格递增的约束下，求最长可连接边序列。](../questions/Q-6176.md) · [在线阅读](https://mianstack.com/question/q-6176)

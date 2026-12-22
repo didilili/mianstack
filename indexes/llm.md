@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 2,987 道题，分为 8 个专题。
+共 2,991 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -275,6 +275,8 @@
 - [Q-55313 给出批大小、序列长度、隐藏维和头数，怎样估算多头注意力层的参数量？](../questions/Q-55313.md) · [在线阅读](https://mianstack.com/question/q-55313)
 - [Q-56139 相比 MHA，GQA 节省了哪些开销，注意力计算量会怎样变化？](../questions/Q-56139.md) · [在线阅读](https://mianstack.com/question/q-56139)
 - [Q-56155 Ring Attention 为什么可以在 KV 尚未全部传完时开始计算？](../questions/Q-56155.md) · [在线阅读](https://mianstack.com/question/q-56155)
+- [Q-56550 Transformer 的残差连接放在什么位置，有什么作用？](../questions/Q-56550.md) · [在线阅读](https://mianstack.com/question/q-56550)
+- [Q-56555 你的多模态项目怎样使用交叉注意力？](../questions/Q-56555.md) · [在线阅读](https://mianstack.com/question/q-56555)
 - [Q-6014 Deformable Attention 如何用学习采样点组织多尺度视觉交互？](../questions/Q-6014.md) · [在线阅读](https://mianstack.com/question/q-6014)
 - [Q-6025 压缩稀疏注意力如何结合历史 KV 聚合、稀疏选择与局部窗口？](../questions/Q-6025.md) · [在线阅读](https://mianstack.com/question/q-6025)
 - [Q-6063 实现 ALiBi 的多头位置偏置并接入注意力。](../questions/Q-6063.md) · [在线阅读](https://mianstack.com/question/q-6063)
@@ -647,6 +649,7 @@
 - [Q-5571 Softmax 如何利用平移不变性进行数值稳定计算？](../questions/Q-5571.md) · [在线阅读](https://mianstack.com/question/q-5571)
 - [Q-55964 大模型的工作原理与人脑相同吗，有哪些相似与不同？](../questions/Q-55964.md) · [在线阅读](https://mianstack.com/question/q-55964)
 - [Q-56422 大模型训练结束后，权重参数表达了什么信息？](../questions/Q-56422.md) · [在线阅读](https://mianstack.com/question/q-56422)
+- [Q-56551 怎样判断项目是否在做表征学习？](../questions/Q-56551.md) · [在线阅读](https://mianstack.com/question/q-56551)
 - [Q-5744 常见轻量化 CNN 如何设计，部署时有哪些取舍？](../questions/Q-5744.md) · [在线阅读](https://mianstack.com/question/q-5744)
 - [Q-5884 全连接层有哪些结构变体，各自改变什么计算与表示能力？](../questions/Q-5884.md) · [在线阅读](https://mianstack.com/question/q-5884)
 - [Q-5953 T5 如何用文本到文本框架与去噪预训练统一不同任务？](../questions/Q-5953.md) · [在线阅读](https://mianstack.com/question/q-5953)
@@ -1608,6 +1611,7 @@
 - [Q-5653 颜色量化如何用有限调色板近似原始图像？](../questions/Q-5653.md) · [在线阅读](https://mianstack.com/question/q-5653)
 - [Q-5654 如何选择颜色空间并计算颜色差异？](../questions/Q-5654.md) · [在线阅读](https://mianstack.com/question/q-5654)
 - [Q-5655 多模态模型中的模态编码器承担什么职责，各类输入如何转为表示？](../questions/Q-5655.md) · [在线阅读](https://mianstack.com/question/q-5655)
+- [Q-56552 多模态模型在项目中接收图像还是视频，为什么？](../questions/Q-56552.md) · [在线阅读](https://mianstack.com/question/q-56552)
 - [Q-5656 ViT 与 MAE 的结构和预训练方式有何区别，如何用于视觉表示学习？](../questions/Q-5656.md) · [在线阅读](https://mianstack.com/question/q-5656)
 - [Q-5657 CLAP 如何通过音频与文本对比预训练学习联合表示？](../questions/Q-5657.md) · [在线阅读](https://mianstack.com/question/q-5657)
 - [Q-5658 AudioCLIP 如何将音频接入图像与文本的联合表示空间？](../questions/Q-5658.md) · [在线阅读](https://mianstack.com/question/q-5658)

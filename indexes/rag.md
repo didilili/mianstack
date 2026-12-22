@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 1,462 道题，分为 13 个专题。
+共 1,467 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -965,6 +965,8 @@
 - [Q-56390 如何在超大规模名称库中识别同一物种的不同名称？](../questions/Q-56390.md) · [在线阅读](https://mianstack.com/question/q-56390)
 - [Q-56475 多个产品的知识文档高度相似时，怎样避免 RAG 召回错产品？](../questions/Q-56475.md) · [在线阅读](https://mianstack.com/question/q-56475)
 - [Q-56477 Agent 怎样判断何时停止检索？](../questions/Q-56477.md) · [在线阅读](https://mianstack.com/question/q-56477)
+- [Q-56569 项目中怎样实现用于代码库的 RAG 检索？](../questions/Q-56569.md) · [在线阅读](https://mianstack.com/question/q-56569)
+- [Q-56574 多跳检索只保留前五条时漏掉关键文档，怎么补救？](../questions/Q-56574.md) · [在线阅读](https://mianstack.com/question/q-56574)
 - [Q-5676 生成式检索如何学习文档标识并由查询生成检索结果？](../questions/Q-5676.md) · [在线阅读](https://mianstack.com/question/q-5676)
 - [Q-6306 粗粒度定位再细粒度检索如何设计，并避免上游漏召回？](../questions/Q-6306.md) · [在线阅读](https://mianstack.com/question/q-6306)
 - [Q-6642 如何从历史黑产交易中检索行为异常相似的风险案例？](../questions/Q-6642.md) · [在线阅读](https://mianstack.com/question/q-6642)
@@ -1230,6 +1232,8 @@
 - [Q-56248 测试 RAG 客服时，从哪里采样问题，怎样覆盖实际业务？](../questions/Q-56248.md) · [在线阅读](https://mianstack.com/question/q-56248)
 - [Q-56249 如何结合业务文档和历史人工客服记录判断 RAG 客服回复是否正确？](../questions/Q-56249.md) · [在线阅读](https://mianstack.com/question/q-56249)
 - [Q-56397 怎样统一管理关键词和向量索引引用的同一批文档块？](../questions/Q-56397.md) · [在线阅读](https://mianstack.com/question/q-56397)
+- [Q-56573 RAG 评测数据集如何设计并分工开展评测？](../questions/Q-56573.md) · [在线阅读](https://mianstack.com/question/q-56573)
+- [Q-56575 候选文档进入前二十但进不了前五，怎样定位关键词和向量检索的问题？](../questions/Q-56575.md) · [在线阅读](https://mianstack.com/question/q-56575)
 - [Q-6123 如何验证多跳问答确实依赖支持证据，而非参数知识或捷径？](../questions/Q-6123.md) · [在线阅读](https://mianstack.com/question/q-6123)
 - [Q-7606 如何测试知识库的质量？](../questions/Q-7606.md) · [在线阅读](https://mianstack.com/question/q-7606) · **已有答案**
 - [Q-7726 已知评测题的 RAG 系统，如何评估真实用户问题上的回答质量？](../questions/Q-7726.md) · [在线阅读](https://mianstack.com/question/q-7726)
@@ -1307,6 +1311,7 @@
 - [Q-53606 持续更新橘子价格，求每次更新后价差不超过 k 的最大橘子集合大小。](../questions/Q-53606.md) · [在线阅读](https://mianstack.com/question/q-53606)
 - [Q-5530 RAG 数据层应如何组织文档、片段、向量、版本和权限？](../questions/Q-5530.md) · [在线阅读](https://mianstack.com/question/q-5530)
 - [Q-56399 怎样避免用户查询到正在更新一半的知识库？](../questions/Q-56399.md) · [在线阅读](https://mianstack.com/question/q-56399)
+- [Q-56565 用户查询过去发生的事件时，RAG 怎样选用正确的制度版本？](../questions/Q-56565.md) · [在线阅读](https://mianstack.com/question/q-56565)
 - [Q-6033 商品 RAG 如何校验实时库存，并控制检索索引的陈旧窗口？](../questions/Q-6033.md) · [在线阅读](https://mianstack.com/question/q-6033)
 - [Q-7696 团队共用知识库容易出现哪些问题，应如何治理？](../questions/Q-7696.md) · [在线阅读](https://mianstack.com/question/q-7696)
 - [Q-8372 文档在线自动更新时，如何保证并发更新幂等并避免互相覆盖？](../questions/Q-8372.md) · [在线阅读](https://mianstack.com/question/q-8372)
