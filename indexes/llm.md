@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 2,991 道题，分为 8 个专题。
+共 2,995 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -277,6 +277,7 @@
 - [Q-56155 Ring Attention 为什么可以在 KV 尚未全部传完时开始计算？](../questions/Q-56155.md) · [在线阅读](https://mianstack.com/question/q-56155)
 - [Q-56550 Transformer 的残差连接放在什么位置，有什么作用？](../questions/Q-56550.md) · [在线阅读](https://mianstack.com/question/q-56550)
 - [Q-56555 你的多模态项目怎样使用交叉注意力？](../questions/Q-56555.md) · [在线阅读](https://mianstack.com/question/q-56555)
+- [Q-56595 除访存和计算吞吐外，哪些因素还可能限制 FlashAttention 的性能？](../questions/Q-56595.md) · [在线阅读](https://mianstack.com/question/q-56595)
 - [Q-6014 Deformable Attention 如何用学习采样点组织多尺度视觉交互？](../questions/Q-6014.md) · [在线阅读](https://mianstack.com/question/q-6014)
 - [Q-6025 压缩稀疏注意力如何结合历史 KV 聚合、稀疏选择与局部窗口？](../questions/Q-6025.md) · [在线阅读](https://mianstack.com/question/q-6025)
 - [Q-6063 实现 ALiBi 的多头位置偏置并接入注意力。](../questions/Q-6063.md) · [在线阅读](https://mianstack.com/question/q-6063)
@@ -1163,6 +1164,9 @@
 - [Q-56165 流水线分块预填充更适合 PD 分离还是混合部署，主要优化 TTFT 还是 TPOT？](../questions/Q-56165.md) · [在线阅读](https://mianstack.com/question/q-56165)
 - [Q-56167 哪些推理场景不适合开启 MTP？](../questions/Q-56167.md) · [在线阅读](https://mianstack.com/question/q-56167)
 - [Q-56168 怎样判断推理瓶颈来自显存容量、带宽还是算力，并决定何时关闭 MTP？](../questions/Q-56168.md) · [在线阅读](https://mianstack.com/question/q-56168)
+- [Q-56596 FP8 和 INT8 的数值表示及量化适用条件有什么区别？](../questions/Q-56596.md) · [在线阅读](https://mianstack.com/question/q-56596)
+- [Q-56597 大模型的权重、激活和 KV Cache 分别适合怎样量化？](../questions/Q-56597.md) · [在线阅读](https://mianstack.com/question/q-56597)
+- [Q-56745 LLMLingua 怎样缩短模型输入，与生成对话摘要相比有何取舍？](../questions/Q-56745.md) · [在线阅读](https://mianstack.com/question/q-56745)
 - [Q-5678 视觉 Token 剪枝与合并如何利用文本相关性和模型阶段选择保留信息？](../questions/Q-5678.md) · [在线阅读](https://mianstack.com/question/q-5678)
 - [Q-5687 通道级混合精度量化如何按显著性分配位宽？](../questions/Q-5687.md) · [在线阅读](https://mianstack.com/question/q-5687)
 - [Q-5737 NF4 如何表示和量化权重，与普通整数或浮点低精度表示有什么区别？](../questions/Q-5737.md) · [在线阅读](https://mianstack.com/question/q-5737)

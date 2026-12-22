@@ -6,7 +6,7 @@
 
 电路、信号、射频与天线的基础概念、分析方法和工程设计。
 
-共 803 道题，分为 2 个专题。
+共 804 道题，分为 2 个专题。
 
 ## 页内导航
 
@@ -805,6 +805,7 @@
 - [Q-55383 ARM 的 LDREX 和 STREX 怎样配合实现原子操作？](../questions/Q-55383.md) · [在线阅读](https://mianstack.com/question/q-55383)
 - [Q-55384 ARM 的 DMB、DSB 和 ISB 分别有什么作用，怎样选择？](../questions/Q-55384.md) · [在线阅读](https://mianstack.com/question/q-55384)
 - [Q-55793 电动汽车的三电系统分别是什么，各自承担什么职责？](../questions/Q-55793.md) · [在线阅读](https://mianstack.com/question/q-55793)
+- [Q-56598 给定固定的片上面积，如何为 CPU 核心划分各模块的面积预算？](../questions/Q-56598.md) · [在线阅读](https://mianstack.com/question/q-56598)
 
 <a id="topic-2"></a>
 ## 射频与天线

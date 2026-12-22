@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 9,606 道题，分为 9 个专题。
+共 9,620 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -3582,6 +3582,7 @@
 - [Q-56510 你在上一段实习中同时支持多少客户，如何分配精力？](../questions/Q-56510.md) · [在线阅读](https://mianstack.com/question/q-56510)
 - [Q-56512 项目中使用过哪些 MySQL 能力？](../questions/Q-56512.md) · [在线阅读](https://mianstack.com/question/q-56512)
 - [Q-56523 你给哪些开源项目贡献过代码，具体解决了什么问题？](../questions/Q-56523.md) · [在线阅读](https://mianstack.com/question/q-56523)
+- [Q-56632 你的项目怎样从端到端方案设计推进到完整落地？](../questions/Q-56632.md) · [在线阅读](https://mianstack.com/question/q-56632)
 - [Q-7007 是否参与过数据清洗或模型训练工作？](../questions/Q-7007.md) · [在线阅读](https://mianstack.com/question/q-7007)
 - [Q-7465 做项目时参考过哪些外部资料，如何使用和验证？](../questions/Q-7465.md) · [在线阅读](https://mianstack.com/question/q-7465)
 - [Q-7619 请介绍 SRC 漏洞挖掘或攻防演练的实际经历。](../questions/Q-7619.md) · [在线阅读](https://mianstack.com/question/q-7619)
@@ -3770,6 +3771,7 @@
 - [Q-55068 你在机械设计项目中怎样为伺服电机选型？](../questions/Q-55068.md) · [在线阅读](https://mianstack.com/question/q-55068)
 - [Q-55152 你在实习中是怎样重构任务执行流程的？](../questions/Q-55152.md) · [在线阅读](https://mianstack.com/question/q-55152)
 - [Q-56541 遇到过哪次压力较大的任务，如何区分任务难度和工作量？](../questions/Q-56541.md) · [在线阅读](https://mianstack.com/question/q-56541)
+- [Q-56603 在实际项目中，你是怎么优化工作流的？](../questions/Q-56603.md) · [在线阅读](https://mianstack.com/question/q-56603)
 - [Q-6597 如何通过流程改进避免同类问题反复出现？](../questions/Q-6597.md) · [在线阅读](https://mianstack.com/question/q-6597)
 - [Q-6623 你如何识别并处理测试工作中的伦理问题？](../questions/Q-6623.md) · [在线阅读](https://mianstack.com/question/q-6623)
 - [Q-6898 请说明一次处理 AI 平台安全问题的过程与验证证据。](../questions/Q-6898.md) · [在线阅读](https://mianstack.com/question/q-6898)
@@ -4235,6 +4237,8 @@
 - [Q-56516 如果项目要商业化，可以考虑哪些收入模式？](../questions/Q-56516.md) · [在线阅读](https://mianstack.com/question/q-56516)
 - [Q-56581 个人项目采取了哪些推广渠道，参加比赛带来了什么效果？](../questions/Q-56581.md) · [在线阅读](https://mianstack.com/question/q-56581)
 - [Q-56586 做个人产品时，怎样平衡平台开发与产品销售？](../questions/Q-56586.md) · [在线阅读](https://mianstack.com/question/q-56586)
+- [Q-56616 智能客服主动跟进用户之后，怎样度量用户的回访和留存？](../questions/Q-56616.md) · [在线阅读](https://mianstack.com/question/q-56616)
+- [Q-56617 你怎样统计 AI 客服促进的实际成交转化？](../questions/Q-56617.md) · [在线阅读](https://mianstack.com/question/q-56617)
 - [Q-6606 业务指标不达预期或突然下降时，如何定位原因并决定行动？](../questions/Q-6606.md) · [在线阅读](https://mianstack.com/question/q-6606)
 - [Q-6848 用户留存率如何定义和计算？](../questions/Q-6848.md) · [在线阅读](https://mianstack.com/question/q-6848)
 - [Q-6903 团队的 GPU 资源如何分配，配额、独占与排队情况怎样？](../questions/Q-6903.md) · [在线阅读](https://mianstack.com/question/q-6903)
@@ -4969,6 +4973,8 @@
 - [Q-56543 你如何处理与他人意见不一致的情况？](../questions/Q-56543.md) · [在线阅读](https://mianstack.com/question/q-56543)
 - [Q-56549 客户在催一个暂未定位的问题时怎样沟通和推进？](../questions/Q-56549.md) · [在线阅读](https://mianstack.com/question/q-56549)
 - [Q-56583 团队怎样用飞书和 GitHub 协作开发？](../questions/Q-56583.md) · [在线阅读](https://mianstack.com/question/q-56583)
+- [Q-56627 导师只提供了部分信息就布置任务时，你会怎样开始推进？](../questions/Q-56627.md) · [在线阅读](https://mianstack.com/question/q-56627)
+- [Q-56628 任务资料与实际操作流程不一致时，你会怎样核实和处理？](../questions/Q-56628.md) · [在线阅读](https://mianstack.com/question/q-56628)
 - [Q-5812 如何识别跨团队协作中的目标、利益与责任差异？](../questions/Q-5812.md) · [在线阅读](https://mianstack.com/question/q-5812)
 - [Q-6595 作为技术负责人，如何判断团队需要的人才与能力组合？](../questions/Q-6595.md) · [在线阅读](https://mianstack.com/question/q-6595)
 - [Q-6596 如何指导缺少经验的同事掌握新技术与研发流程？](../questions/Q-6596.md) · [在线阅读](https://mianstack.com/question/q-6596)
@@ -5419,6 +5425,8 @@
 - [Q-56531 AI 辅助编程普及之后，为什么还要学习算法？](../questions/Q-56531.md) · [在线阅读](https://mianstack.com/question/q-56531)
 - [Q-56535 主要语言之外，还用过哪些编程语言？](../questions/Q-56535.md) · [在线阅读](https://mianstack.com/question/q-56535)
 - [Q-56577 从读源码到自己搭建 Agent，你经历了哪些学习阶段？](../questions/Q-56577.md) · [在线阅读](https://mianstack.com/question/q-56577)
+- [Q-56590 学习过的数学知识中，哪一项让你印象最深？](../questions/Q-56590.md) · [在线阅读](https://mianstack.com/question/q-56590)
+- [Q-56630 实习期间无法接触生产代码时，怎样继续学习团队的规范开发流程？](../questions/Q-56630.md) · [在线阅读](https://mianstack.com/question/q-56630)
 - [Q-5738 不同 AI 岗位应如何规划数学基础与模型推导的准备？](../questions/Q-5738.md) · [在线阅读](https://mianstack.com/question/q-5738)
 - [Q-5798 如何通过可验证成果建立 AI 技术影响力？](../questions/Q-5798.md) · [在线阅读](https://mianstack.com/question/q-5798)
 - [Q-5807 算法工程师如何沉淀可迁移的技术、工程与业务能力？](../questions/Q-5807.md) · [在线阅读](https://mianstack.com/question/q-5807)
@@ -8593,6 +8601,9 @@
 - [Q-56539 入职实习后发现工作压力超出预期，你会怎么处理？](../questions/Q-56539.md) · [在线阅读](https://mianstack.com/question/q-56539)
 - [Q-56540 你目前同时在考虑哪些实习机会？](../questions/Q-56540.md) · [在线阅读](https://mianstack.com/question/q-56540)
 - [Q-56542 学校课程安排怎样影响实习出勤？](../questions/Q-56542.md) · [在线阅读](https://mianstack.com/question/q-56542)
+- [Q-56629 实习的实际工作与预期有差距时，你会如何调整？](../questions/Q-56629.md) · [在线阅读](https://mianstack.com/question/q-56629)
+- [Q-56631 你目前如何在开发、产品与项目管理方向之间选择？](../questions/Q-56631.md) · [在线阅读](https://mianstack.com/question/q-56631)
+- [Q-56882 你只考虑寒暑假实习，还是也能参加日常实习？](../questions/Q-56882.md) · [在线阅读](https://mianstack.com/question/q-56882)
 - [Q-6030 你过往实习或工作的日常工作时间与出勤安排是怎样的？](../questions/Q-6030.md) · [在线阅读](https://mianstack.com/question/q-6030)
 - [Q-6594 你了解目标公司的新人培养方式吗，有哪些期待？](../questions/Q-6594.md) · [在线阅读](https://mianstack.com/question/q-6594)
 - [Q-6635 求职前是否向同学或从业者了解过岗位和市场情况？](../questions/Q-6635.md) · [在线阅读](https://mianstack.com/question/q-6635)
@@ -9630,6 +9641,9 @@
 - [Q-56472 AI 融入日常工作后，公司对员工的能力要求有哪些变化？](../questions/Q-56472.md) · [在线阅读](https://mianstack.com/question/q-56472)
 - [Q-56498 面试官认为我与该岗位还有哪些差距？](../questions/Q-56498.md) · [在线阅读](https://mianstack.com/question/q-56498)
 - [Q-56505 入职前适合提前准备哪些岗位技能？](../questions/Q-56505.md) · [在线阅读](https://mianstack.com/question/q-56505)
+- [Q-56626 如何在反问环节了解公司的具体业务？](../questions/Q-56626.md) · [在线阅读](https://mianstack.com/question/q-56626)
+- [Q-56633 如何向面试官了解团队的 AI 手机相对竞品的优势？](../questions/Q-56633.md) · [在线阅读](https://mianstack.com/question/q-56633)
+- [Q-56634 如何向面试官了解音频驱动岗位与底层和端侧 AI 的关系？](../questions/Q-56634.md) · [在线阅读](https://mianstack.com/question/q-56634)
 - [Q-6055 如何向团队了解模型迭代、评测基础设施与算法工程协作？](../questions/Q-6055.md) · [在线阅读](https://mianstack.com/question/q-6055)
 - [Q-6117 这个岗位的成长路径与前任同事的发展情况如何？](../questions/Q-6117.md) · [在线阅读](https://mianstack.com/question/q-6117)
 - [Q-6118 岗位的薪资结构和绩效规则是怎样的？](../questions/Q-6118.md) · [在线阅读](https://mianstack.com/question/q-6118)

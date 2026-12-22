@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,049 道题，分为 9 个专题。
+共 2,056 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -1341,6 +1341,7 @@
 - [Q-53829 你的项目为什么选择知识蒸馏？](../questions/Q-53829.md) · [在线阅读](https://mianstack.com/question/q-53829)
 - [Q-5545 On-Policy Distillation 如何利用学生采样和教师反馈训练，有哪些条件？](../questions/Q-5545.md) · [在线阅读](https://mianstack.com/question/q-5545)
 - [Q-5558 中间特征蒸馏如何选层、对齐并设计损失？](../questions/Q-5558.md) · [在线阅读](https://mianstack.com/question/q-5558)
+- [Q-56645 大模型知识蒸馏、微调和量化解决的问题有何差异？](../questions/Q-56645.md) · [在线阅读](https://mianstack.com/question/q-56645)
 - [Q-5817 模型权重融合如何组合能力，分层插值有哪些兼容与验证条件？](../questions/Q-5817.md) · [在线阅读](https://mianstack.com/question/q-5817)
 - [Q-5829 一致性蒸馏与 LCM-LoRA 如何将多步扩散转换为少步生成？](../questions/Q-5829.md) · [在线阅读](https://mianstack.com/question/q-5829)
 - [Q-6073 实现结合软标签与真实标签的知识蒸馏损失。](../questions/Q-6073.md) · [在线阅读](https://mianstack.com/question/q-6073)
@@ -1682,6 +1683,12 @@
 - [Q-56159 上下文并行切分 token 时，怎样平衡各卡的注意力计算负载？](../questions/Q-56159.md) · [在线阅读](https://mianstack.com/question/q-56159)
 - [Q-56164 推理部署在什么情况下优先选流水线并行而非张量并行？](../questions/Q-56164.md) · [在线阅读](https://mianstack.com/question/q-56164)
 - [Q-56556 DDP 和 FSDP 的训练执行流程与显存开销有什么不同？](../questions/Q-56556.md) · [在线阅读](https://mianstack.com/question/q-56556)
+- [Q-56591 ZeRO-3 前向和反向的通信量相近时，为什么总耗时仍可能不同？](../questions/Q-56591.md) · [在线阅读](https://mianstack.com/question/q-56591)
+- [Q-56592 CUDA 的 thread、warp、block、grid 和 SM 分别是什么，怎样配合执行？](../questions/Q-56592.md) · [在线阅读](https://mianstack.com/question/q-56592)
+- [Q-56593 GPU utilization 很高时，如何用 SM active 等指标判断计算效率？](../questions/Q-56593.md) · [在线阅读](https://mianstack.com/question/q-56593)
+- [Q-56594 Hopper 的 TMA 和 Blackwell 的 TMEM 分别解决什么问题？](../questions/Q-56594.md) · [在线阅读](https://mianstack.com/question/q-56594)
+- [Q-56599 实现 RMSNorm 算子时，怎样做分块并合并平方和？](../questions/Q-56599.md) · [在线阅读](https://mianstack.com/question/q-56599)
+- [Q-56600 NCCL 如何把集合通信操作映射到多 GPU 的传输路径？](../questions/Q-56600.md) · [在线阅读](https://mianstack.com/question/q-56600)
 - [Q-5743 什么是 GPU 显存带宽？](../questions/Q-5743.md) · [在线阅读](https://mianstack.com/question/q-5743)
 - [Q-5746 什么是异构计算，如何组织不同处理器协同？](../questions/Q-5746.md) · [在线阅读](https://mianstack.com/question/q-5746)
 - [Q-5770 x86 与 ARM 在深度学习部署中有哪些差异？](../questions/Q-5770.md) · [在线阅读](https://mianstack.com/question/q-5770)

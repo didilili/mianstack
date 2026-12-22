@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 2,362 道题，分为 9 个专题。
+共 2,369 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -1076,6 +1076,10 @@
 - [Q-56403 用相邻元素比较生成字符串时，怎样处理空数组和单元素数组？](../questions/Q-56403.md) · [在线阅读](https://mianstack.com/question/q-56403)
 - [Q-56406 如何统计所有小写出现位置都在同字母大写之前的字母种类？](../questions/Q-56406.md) · [在线阅读](https://mianstack.com/question/q-56406)
 - [Q-56419 如何从多维数组字符串中识别维度及各维长度？](../questions/Q-56419.md) · [在线阅读](https://mianstack.com/question/q-56419)
+- [Q-56605 给定文本、分隔符和出现次数，怎样求指定两次匹配之间的子串？](../questions/Q-56605.md) · [在线阅读](https://mianstack.com/question/q-56605)
+- [Q-56611 最多可以替换 K 个字符时，怎样求最长同字符连续子串的长度？](../questions/Q-56611.md) · [在线阅读](https://mianstack.com/question/q-56611)
+- [Q-56613 怎样把字符串切成尽可能多的片段，使每个字母只出现在一个片段里？](../questions/Q-56613.md) · [在线阅读](https://mianstack.com/question/q-56613)
+- [Q-56614 如何判断两个列表长度相同，且对应位置的元素都相等？](../questions/Q-56614.md) · [在线阅读](https://mianstack.com/question/q-56614)
 - [Q-6040 读取文本中的 3×3 井字棋棋盘，判断当前玩家是否获胜。](../questions/Q-6040.md) · [在线阅读](https://mianstack.com/question/q-6040)
 - [Q-6046 求两个有序列表的相同元素，并分析时间与空间复杂度。](../questions/Q-6046.md) · [在线阅读](https://mianstack.com/question/q-6046)
 - [Q-6197 求包含目标字符串全部字符的最小覆盖子串。](../questions/Q-6197.md) · [在线阅读](https://mianstack.com/question/q-6197) · **已有答案**
@@ -1473,6 +1477,7 @@
 - [Q-54372 怎样遍历一棵二叉树并输出所有节点的值？](../questions/Q-54372.md) · [在线阅读](https://mianstack.com/question/q-54372)
 - [Q-55191 怎样求出图中的最短路并输出具体路径？](../questions/Q-55191.md) · [在线阅读](https://mianstack.com/question/q-55191)
 - [Q-56568 给定课程的先修关系，怎样输出一个可行的修课顺序？](../questions/Q-56568.md) · [在线阅读](https://mianstack.com/question/q-56568)
+- [Q-56602 如何根据中序遍历和后序遍历重建二叉树？](../questions/Q-56602.md) · [在线阅读](https://mianstack.com/question/q-56602)
 - [Q-6045 判断二叉树 B 是否为二叉树 A 的子结构。](../questions/Q-6045.md) · [在线阅读](https://mianstack.com/question/q-6045)
 - [Q-6172 实现二叉树的锯齿形层序遍历。](../questions/Q-6172.md) · [在线阅读](https://mianstack.com/question/q-6172) · **已有答案**
 - [Q-6176 在有向边输入次序和边权都严格递增的约束下，求最长可连接边序列。](../questions/Q-6176.md) · [在线阅读](https://mianstack.com/question/q-6176)
@@ -1892,6 +1897,7 @@
 - [Q-55243 怎样分发饼干以满足最多的孩子？](../questions/Q-55243.md) · [在线阅读](https://mianstack.com/question/q-55243)
 - [Q-55959 实现 x 的 n/m 次方运算。](../questions/Q-55959.md) · [在线阅读](https://mianstack.com/question/q-55959)
 - [Q-56469 用 2×1 瓷砖铺满 2×10 地板，共有多少种铺法？](../questions/Q-56469.md) · [在线阅读](https://mianstack.com/question/q-56469)
+- [Q-56612 给定整数数组，怎样求最长的严格递增等差子序列？](../questions/Q-56612.md) · [在线阅读](https://mianstack.com/question/q-56612)
 - [Q-6173 统计满足非递减顺序、上界及异或为零的三角形三元组数量。](../questions/Q-6173.md) · [在线阅读](https://mianstack.com/question/q-6173)
 - [Q-6175 从带开始结束时间和收益的任务中，选择不重叠任务使总收益最大。](../questions/Q-6175.md) · [在线阅读](https://mianstack.com/question/q-6175)
 - [Q-6187 求最大连续子数组乘积，并将额外空间压缩到 O(1)。](../questions/Q-6187.md) · [在线阅读](https://mianstack.com/question/q-6187)
@@ -2390,6 +2396,7 @@
 - [Q-53086 怎样枚举四则运算判断一组数能否组成目标点数？](../questions/Q-53086.md) · [在线阅读](https://mianstack.com/question/q-53086)
 - [Q-55574 怎样在圆上均匀生成随机点？](../questions/Q-55574.md) · [在线阅读](https://mianstack.com/question/q-55574)
 - [Q-55956 8 个球中有一个已知更重，用无刻度天平最少称几次能找出它？](../questions/Q-55956.md) · [在线阅读](https://mianstack.com/question/q-55956)
+- [Q-56589 n 个男生与 m 个女生排成一排，女生两两不相邻，有多少种排列方式？](../questions/Q-56589.md) · [在线阅读](https://mianstack.com/question/q-56589)
 - [Q-6137 在单位圆盘内均匀随机取点，到圆心距离的期望如何计算？](../questions/Q-6137.md) · [在线阅读](https://mianstack.com/question/q-6137)
 - [Q-6138 独立重复抽取如何计算集齐所有种类的等待次数期望？](../questions/Q-6138.md) · [在线阅读](https://mianstack.com/question/q-6138)
 - [Q-6139 不同物体放入不同容器且每个非空，如何计算分配方案数？](../questions/Q-6139.md) · [在线阅读](https://mianstack.com/question/q-6139)
