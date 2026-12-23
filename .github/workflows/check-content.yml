@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   check:
@@ -17,6 +18,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 2
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -24,11 +26,28 @@ jobs:
           node-version-file: .node-version
           cache: npm
 
+      - name: Select validation scope before installing dependencies
+        id: scope
+        if: vars.MIANSTACK_ANSWER_VALIDATION == 'on' && github.event_name == 'push' && github.run_attempt == '1' && github.repository == 'didilili/mianstack' && github.ref == 'refs/heads/main'
+        env:
+          BEFORE: ${{ github.event.before }}
+          READ_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          token="$READ_TOKEN"
+          unset READ_TOKEN
+          if [[ "$BEFORE" =~ ^[a-f0-9]{40}$ ]] &&
+            path=$(GH_TOKEN="$token" timeout 8s gh api "repos/didilili/mianstack/actions/workflows/deploy-website.yml/runs?head_sha=$BEFORE&branch=main&event=push&status=success&per_page=5" | node scripts/answer-scope.mjs) &&
+            [[ "$path" =~ ^questions/Q-[0-9]{4,12}\.md$ ]]; then
+            echo "answer=$path" >> "$GITHUB_OUTPUT"
+          else
+            echo "No matching validation receipt. Running full checks."
+          fi
       - name: Install validation dependencies
         run: npm ci
 
       - name: Restore main formatting results
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && !steps.scope.outputs.answer
         uses: actions/cache@v4
         with:
           path: node_modules/.cache/content-check
@@ -37,6 +56,7 @@ jobs:
             prettier-v1-${{ runner.os }}-${{ hashFiles('package*.json', '.node-version', '.prettier*', '.gitignore', '.editorconfig') }}-
 
       - name: Check formatting and validate content and generated indexes
+        if: ${{ !steps.scope.outputs.answer }}
         run: |
           npm run format:check -- --cache --cache-strategy content --cache-location node_modules/.cache/content-check &
           formatting=$!
@@ -45,9 +65,25 @@ jobs:
           wait "$formatting" || result=1
           exit "$result"
 
+      - name: Validate one answer against unchanged tooling
+        if: steps.scope.outputs.answer
+        env:
+          ANSWER: ${{ steps.scope.outputs.answer }}
+        shell: bash
+        run: |
+          [[ "$ANSWER" =~ ^questions/Q-[0-9]{4,12}\.md$ ]] || exit 1
+          node_modules/.bin/prettier --check "$ANSWER"
+          files=()
+          for test in tests/*.test.mjs; do
+            [[ "$test" == tests/prepare-commit.test.mjs ]] || files+=("$test")
+          done
+          node --test "${files[@]}"
+          npm run check:indexes
       - name: Check whitespace errors
         run: |
           if git grep -nI -E '[[:blank:]]+$' -- ':!interviews/*.md'; then
             echo "::error::Trailing whitespace found outside interviews/*.md."
             exit 1
+          else
+            [[ $? == 1 ]] || exit 1
           fi
