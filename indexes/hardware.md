@@ -6,7 +6,7 @@
 
 电路、信号、射频与天线的基础概念、分析方法和工程设计。
 
-共 804 道题，分为 2 个专题。
+共 806 道题，分为 2 个专题。
 
 ## 页内导航
 
@@ -806,6 +806,8 @@
 - [Q-55384 ARM 的 DMB、DSB 和 ISB 分别有什么作用，怎样选择？](../questions/Q-55384.md) · [在线阅读](https://mianstack.com/question/q-55384)
 - [Q-55793 电动汽车的三电系统分别是什么，各自承担什么职责？](../questions/Q-55793.md) · [在线阅读](https://mianstack.com/question/q-55793)
 - [Q-56598 给定固定的片上面积，如何为 CPU 核心划分各模块的面积预算？](../questions/Q-56598.md) · [在线阅读](https://mianstack.com/question/q-56598)
+- [Q-56891 部件测试中怎样区分 CAN、SPI、I²C、RS-485 和以太网的适用场景？](../questions/Q-56891.md) · [在线阅读](https://mianstack.com/question/q-56891)
+- [Q-56893 你做过哪些仿真，怎样验证仿真结果的准确性？](../questions/Q-56893.md) · [在线阅读](https://mianstack.com/question/q-56893)
 
 <a id="topic-2"></a>
 ## 射频与天线

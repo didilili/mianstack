@@ -6,7 +6,7 @@
 
 项目表达、个人贡献、协作、成长、职业选择、行为面与候选人反问。
 
-共 9,623 道题，分为 9 个专题。
+共 9,632 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -3583,6 +3583,9 @@
 - [Q-56512 项目中使用过哪些 MySQL 能力？](../questions/Q-56512.md) · [在线阅读](https://mianstack.com/question/q-56512)
 - [Q-56523 你给哪些开源项目贡献过代码，具体解决了什么问题？](../questions/Q-56523.md) · [在线阅读](https://mianstack.com/question/q-56523)
 - [Q-56632 你的项目怎样从端到端方案设计推进到完整落地？](../questions/Q-56632.md) · [在线阅读](https://mianstack.com/question/q-56632)
+- [Q-56933 你实际用 FastAPI 或 Dify 做过哪些项目，各实现了哪些功能？](../questions/Q-56933.md) · [在线阅读](https://mianstack.com/question/q-56933)
+- [Q-56939 你简历上的项目来自实习还是个人开发，你负责哪一部分？](../questions/Q-56939.md) · [在线阅读](https://mianstack.com/question/q-56939)
+- [Q-56944 你做过前端开发吗，项目的前端用了什么框架？](../questions/Q-56944.md) · [在线阅读](https://mianstack.com/question/q-56944)
 - [Q-7007 是否参与过数据清洗或模型训练工作？](../questions/Q-7007.md) · [在线阅读](https://mianstack.com/question/q-7007)
 - [Q-7465 做项目时参考过哪些外部资料，如何使用和验证？](../questions/Q-7465.md) · [在线阅读](https://mianstack.com/question/q-7465)
 - [Q-7619 请介绍 SRC 漏洞挖掘或攻防演练的实际经历。](../questions/Q-7619.md) · [在线阅读](https://mianstack.com/question/q-7619)
@@ -4239,6 +4242,7 @@
 - [Q-56586 做个人产品时，怎样平衡平台开发与产品销售？](../questions/Q-56586.md) · [在线阅读](https://mianstack.com/question/q-56586)
 - [Q-56616 智能客服主动跟进用户之后，怎样度量用户的回访和留存？](../questions/Q-56616.md) · [在线阅读](https://mianstack.com/question/q-56616)
 - [Q-56617 你怎样统计 AI 客服促进的实际成交转化？](../questions/Q-56617.md) · [在线阅读](https://mianstack.com/question/q-56617)
+- [Q-56906 项目核心流程的成功率或完成率提升了多少，哪些改动带来了提升？](../questions/Q-56906.md) · [在线阅读](https://mianstack.com/question/q-56906)
 - [Q-6606 业务指标不达预期或突然下降时，如何定位原因并决定行动？](../questions/Q-6606.md) · [在线阅读](https://mianstack.com/question/q-6606)
 - [Q-6848 用户留存率如何定义和计算？](../questions/Q-6848.md) · [在线阅读](https://mianstack.com/question/q-6848)
 - [Q-6903 团队的 GPU 资源如何分配，配额、独占与排队情况怎样？](../questions/Q-6903.md) · [在线阅读](https://mianstack.com/question/q-6903)
@@ -4975,6 +4979,7 @@
 - [Q-56583 团队怎样用飞书和 GitHub 协作开发？](../questions/Q-56583.md) · [在线阅读](https://mianstack.com/question/q-56583)
 - [Q-56627 导师只提供了部分信息就布置任务时，你会怎样开始推进？](../questions/Q-56627.md) · [在线阅读](https://mianstack.com/question/q-56627)
 - [Q-56628 任务资料与实际操作流程不一致时，你会怎样核实和处理？](../questions/Q-56628.md) · [在线阅读](https://mianstack.com/question/q-56628)
+- [Q-56930 你怎样理解研发和产品经理的关系，如何处理产品提出的需求？](../questions/Q-56930.md) · [在线阅读](https://mianstack.com/question/q-56930)
 - [Q-5812 如何识别跨团队协作中的目标、利益与责任差异？](../questions/Q-5812.md) · [在线阅读](https://mianstack.com/question/q-5812)
 - [Q-6595 作为技术负责人，如何判断团队需要的人才与能力组合？](../questions/Q-6595.md) · [在线阅读](https://mianstack.com/question/q-6595)
 - [Q-6596 如何指导缺少经验的同事掌握新技术与研发流程？](../questions/Q-6596.md) · [在线阅读](https://mianstack.com/question/q-6596)
@@ -8605,6 +8610,10 @@
 - [Q-56631 你目前如何在开发、产品与项目管理方向之间选择？](../questions/Q-56631.md) · [在线阅读](https://mianstack.com/question/q-56631)
 - [Q-56882 你只考虑寒暑假实习，还是也能参加日常实习？](../questions/Q-56882.md) · [在线阅读](https://mianstack.com/question/q-56882)
 - [Q-56883 之前没有做过具身智能，为什么想进入这个方向？](../questions/Q-56883.md) · [在线阅读](https://mianstack.com/question/q-56883)
+- [Q-56900 之前参加过该公司的面试并结束流程，这次为什么重新投递？](../questions/Q-56900.md) · [在线阅读](https://mianstack.com/question/q-56900)
+- [Q-56901 之前的实习有转正机会吗，拿到转正邀约后怎样决定？](../questions/Q-56901.md) · [在线阅读](https://mianstack.com/question/q-56901)
+- [Q-56921 为什么有两段同公司的跨部门实习，分别是怎样获得的？](../questions/Q-56921.md) · [在线阅读](https://mianstack.com/question/q-56921)
+- [Q-56940 为什么在研二阶段找实习，如何安排课业和论文？](../questions/Q-56940.md) · [在线阅读](https://mianstack.com/question/q-56940)
 - [Q-6030 你过往实习或工作的日常工作时间与出勤安排是怎样的？](../questions/Q-6030.md) · [在线阅读](https://mianstack.com/question/q-6030)
 - [Q-6594 你了解目标公司的新人培养方式吗，有哪些期待？](../questions/Q-6594.md) · [在线阅读](https://mianstack.com/question/q-6594)
 - [Q-6635 求职前是否向同学或从业者了解过岗位和市场情况？](../questions/Q-6635.md) · [在线阅读](https://mianstack.com/question/q-6635)

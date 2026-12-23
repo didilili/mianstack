@@ -6,7 +6,7 @@
 
 大模型与机器学习的结构、表示、推理、解码、多模态、推荐及能力边界。
 
-共 2,995 道题，分为 8 个专题。
+共 3,004 道题，分为 8 个专题。
 
 ## 页内导航
 
@@ -651,6 +651,7 @@
 - [Q-55964 大模型的工作原理与人脑相同吗，有哪些相似与不同？](../questions/Q-55964.md) · [在线阅读](https://mianstack.com/question/q-55964)
 - [Q-56422 大模型训练结束后，权重参数表达了什么信息？](../questions/Q-56422.md) · [在线阅读](https://mianstack.com/question/q-56422)
 - [Q-56551 怎样判断项目是否在做表征学习？](../questions/Q-56551.md) · [在线阅读](https://mianstack.com/question/q-56551)
+- [Q-56934 常见大语言模型采用的架构是什么？](../questions/Q-56934.md) · [在线阅读](https://mianstack.com/question/q-56934)
 - [Q-5744 常见轻量化 CNN 如何设计，部署时有哪些取舍？](../questions/Q-5744.md) · [在线阅读](https://mianstack.com/question/q-5744)
 - [Q-5884 全连接层有哪些结构变体，各自改变什么计算与表示能力？](../questions/Q-5884.md) · [在线阅读](https://mianstack.com/question/q-5884)
 - [Q-5953 T5 如何用文本到文本框架与去噪预训练统一不同任务？](../questions/Q-5953.md) · [在线阅读](https://mianstack.com/question/q-5953)
@@ -1169,6 +1170,7 @@
 - [Q-56745 LLMLingua 怎样缩短模型输入，与生成对话摘要相比有何取舍？](../questions/Q-56745.md) · [在线阅读](https://mianstack.com/question/q-56745)
 - [Q-5678 视觉 Token 剪枝与合并如何利用文本相关性和模型阶段选择保留信息？](../questions/Q-5678.md) · [在线阅读](https://mianstack.com/question/q-5678)
 - [Q-5687 通道级混合精度量化如何按显著性分配位宽？](../questions/Q-5687.md) · [在线阅读](https://mianstack.com/question/q-5687)
+- [Q-56935 半精度推理对大模型的速度、显存和输出结果有什么影响？](../questions/Q-56935.md) · [在线阅读](https://mianstack.com/question/q-56935)
 - [Q-5737 NF4 如何表示和量化权重，与普通整数或浮点低精度表示有什么区别？](../questions/Q-5737.md) · [在线阅读](https://mianstack.com/question/q-5737)
 - [Q-5752 模型压缩中的前端结构优化与后端执行优化有什么区别？](../questions/Q-5752.md) · [在线阅读](https://mianstack.com/question/q-5752)
 - [Q-5753 什么是稀疏模型，稀疏性何时能带来实际收益？](../questions/Q-5753.md) · [在线阅读](https://mianstack.com/question/q-5753)
@@ -1625,9 +1627,11 @@
 - [Q-5670 模态类型编码和边界标记如何帮助模型区分多模态序列？](../questions/Q-5670.md) · [在线阅读](https://mianstack.com/question/q-5670)
 - [Q-5671 DeepStack 如何把视觉编码器的多层特征注入语言模型？](../questions/Q-5671.md) · [在线阅读](https://mianstack.com/question/q-5671)
 - [Q-5686 潜扩散图像生成模型由哪些组件构成，如何使用文本条件？](../questions/Q-5686.md) · [在线阅读](https://mianstack.com/question/q-5686)
+- [Q-56917 视频理解项目怎样将语音转写和关键帧 OCR 对齐到同一时间轴并验证误差？](../questions/Q-56917.md) · [在线阅读](https://mianstack.com/question/q-56917)
 - [Q-5692 SAM 如何通过可提示的分割任务实现泛化？](../questions/Q-5692.md) · [在线阅读](https://mianstack.com/question/q-5692)
 - [Q-5693 PaLM-E 如何把连续传感器输入接入语言模型并用于具身任务？](../questions/Q-5693.md) · [在线阅读](https://mianstack.com/question/q-5693)
 - [Q-5694 视频扩散模型如何组织时空表示并生成连贯视频？](../questions/Q-5694.md) · [在线阅读](https://mianstack.com/question/q-5694)
+- [Q-56941 只支持图片输入的模型能否完成视频理解，项目怎样接入？](../questions/Q-56941.md) · [在线阅读](https://mianstack.com/question/q-56941)
 - [Q-5695 3D-LLM 如何把点云等三维场景表示接入语言模型？](../questions/Q-5695.md) · [在线阅读](https://mianstack.com/question/q-5695)
 - [Q-5696 多模态模型中的模态生成器是什么，如何把条件表示还原为输出信号？](../questions/Q-5696.md) · [在线阅读](https://mianstack.com/question/q-5696)
 - [Q-5697 扩散图像生成有哪些采样方法，如何比较其机制与取舍？](../questions/Q-5697.md) · [在线阅读](https://mianstack.com/question/q-5697)
@@ -2710,6 +2714,11 @@
 - [Q-5647 为什么预测模型不能直接作为控制策略，如何建立动作响应模型？](../questions/Q-5647.md) · [在线阅读](https://mianstack.com/question/q-5647)
 - [Q-5648 工业时序预测应如何设计指标和验证策略？](../questions/Q-5648.md) · [在线阅读](https://mianstack.com/question/q-5648)
 - [Q-5652 特征分解与奇异值分解的几何意义和适用条件有什么区别？](../questions/Q-5652.md) · [在线阅读](https://mianstack.com/question/q-5652)
+- [Q-56894 MMoE 的专家初始化完全相同时，它们后续还能学出不同表示吗？](../questions/Q-56894.md) · [在线阅读](https://mianstack.com/question/q-56894)
+- [Q-56895 CTR 模型正样本全保留、负样本保留 10% 时，怎样校准 0.5 的预测值？](../questions/Q-56895.md) · [在线阅读](https://mianstack.com/question/q-56895)
+- [Q-56897 精排项目中怎样验证哪些特征的收益最大？](../questions/Q-56897.md) · [在线阅读](https://mianstack.com/question/q-56897)
+- [Q-56898 推荐模型中负样本采样除了影响概率校准，还会改变哪些指标和训练目标？](../questions/Q-56898.md) · [在线阅读](https://mianstack.com/question/q-56898)
+- [Q-56951 负样本保留率固定时，CTR 预估值做不做概率校准会影响 AUC 吗？](../questions/Q-56951.md) · [在线阅读](https://mianstack.com/question/q-56951)
 - [Q-5720 标量、向量、矩阵与张量之间有什么联系和区别？](../questions/Q-5720.md) · [在线阅读](https://mianstack.com/question/q-5720)
 - [Q-5721 正定与半正定矩阵是什么，协方差和 Hessian 为什么与它们有关？](../questions/Q-5721.md) · [在线阅读](https://mianstack.com/question/q-5721)
 - [Q-5722 低秩近似如何用较少自由度保留主要矩阵结构？](../questions/Q-5722.md) · [在线阅读](https://mianstack.com/question/q-5722)

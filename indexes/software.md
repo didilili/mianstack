@@ -6,7 +6,7 @@
 
 语言、框架、前后端、操作系统、网络、存储、并发与分布式系统。
 
-共 19,250 道题，分为 20 个专题。
+共 19,268 道题，分为 20 个专题。
 
 ## 页内导航
 
@@ -2966,6 +2966,9 @@
 - [Q-56861 Go 交叉编译启用 CGO 时为什么还需要目标工具链？](../questions/Q-56861.md) · [在线阅读](https://mianstack.com/question/q-56861)
 - [Q-56862 Go 的 io.Reader 和 io.Writer 怎样约定短读、短写与错误？](../questions/Q-56862.md) · [在线阅读](https://mianstack.com/question/q-56862)
 - [Q-56863 Go JSON 接口如何区分字段省略、零值与显式传入？](../questions/Q-56863.md) · [在线阅读](https://mianstack.com/question/q-56863)
+- [Q-56945 Go 的 channel 消费者提前退出时，怎样防止生产者永久阻塞？](../questions/Q-56945.md) · [在线阅读](https://mianstack.com/question/q-56945)
+- [Q-56946 Go 中从大字节切片截取一小段长期保留并发修改，会有什么问题？](../questions/Q-56946.md) · [在线阅读](https://mianstack.com/question/q-56946)
+- [Q-56947 Go 服务的 CPU 和内存同时上涨，怎样区分 GC 压力、对象保留和 goroutine 堆积？](../questions/Q-56947.md) · [在线阅读](https://mianstack.com/question/q-56947)
 - [Q-6166 C++ vector 如何扩容，容量变化对复杂度与引用有效性有什么影响？](../questions/Q-6166.md) · [在线阅读](https://mianstack.com/question/q-6166) · **已有答案**
 - [Q-6189 Go Channel 如何传递数据并实现同步？](../questions/Q-6189.md) · [在线阅读](https://mianstack.com/question/q-6189) · **已有答案**
 - [Q-6440 C++ 的 new、delete 与 malloc、free 如何分配存储并管理对象生命周期？](../questions/Q-6440.md) · [在线阅读](https://mianstack.com/question/q-6440) · **已有答案**
@@ -7189,6 +7192,8 @@
 - [Q-56452 固定大小块的内存池怎样分配、回收和定位对象？](../questions/Q-56452.md) · [在线阅读](https://mianstack.com/question/q-56452)
 - [Q-56548 你在项目里怎样使用 Linux？](../questions/Q-56548.md) · [在线阅读](https://mianstack.com/question/q-56548)
 - [Q-56741 Linux 中文件和目录的 rwx 权限各表示什么，为什么只读文件仍可能被删除？](../questions/Q-56741.md) · [在线阅读](https://mianstack.com/question/q-56741)
+- [Q-56929 ps -ef 与 top 有什么区别，怎样找出 CPU 占用最高的进程？](../questions/Q-56929.md) · [在线阅读](https://mianstack.com/question/q-56929)
+- [Q-56936 项目的 Linux 服务器如何配置公网访问，怎样检查网络配置是否生效？](../questions/Q-56936.md) · [在线阅读](https://mianstack.com/question/q-56936)
 - [Q-6170 mmap 如何映射文件或共享内存，有哪些适用条件与生命周期边界？](../questions/Q-6170.md) · [在线阅读](https://mianstack.com/question/q-6170) · **已有答案**
 - [Q-6171 writev 如何聚合多个缓冲区，使用时怎样处理部分写入？](../questions/Q-6171.md) · [在线阅读](https://mianstack.com/question/q-6171)
 - [Q-6458 本地程序的代码、静态数据、堆与栈如何组织？](../questions/Q-6458.md) · [在线阅读](https://mianstack.com/question/q-6458) · **已有答案**
@@ -8180,6 +8185,8 @@
 - [Q-56790 协程中应如何选择 asyncio.Lock 和 threading.Lock？](../questions/Q-56790.md) · [在线阅读](https://mianstack.com/question/q-56790)
 - [Q-56791 Python 线程的 Event 与 Condition 如何配合状态等待？](../questions/Q-56791.md) · [在线阅读](https://mianstack.com/question/q-56791)
 - [Q-56792 Python 多进程如何在 Manager 与共享内存之间选型？](../questions/Q-56792.md) · [在线阅读](https://mianstack.com/question/q-56792)
+- [Q-56905 如果自己实现一个 ThreadLocal，需要怎样设计？](../questions/Q-56905.md) · [在线阅读](https://mianstack.com/question/q-56905)
+- [Q-56948 当两个协程以相反顺序请求两把锁时，怎样避免死锁？](../questions/Q-56948.md) · [在线阅读](https://mianstack.com/question/q-56948)
 - [Q-6186 如何设计降低锁竞争的 Java 任务调度器？](../questions/Q-6186.md) · [在线阅读](https://mianstack.com/question/q-6186)
 - [Q-6312 速率令牌、并发许可与协程分别控制什么，配额应如何绑定资源？](../questions/Q-6312.md) · [在线阅读](https://mianstack.com/question/q-6312)
 - [Q-6482 C++ 线程、互斥锁、条件变量与原子操作如何协作管理推理队列？](../questions/Q-6482.md) · [在线阅读](https://mianstack.com/question/q-6482)
@@ -9439,6 +9446,10 @@
 - [Q-56703 如何管理 HTTP API 版本，并让接口升级兼容旧客户端？](../questions/Q-56703.md) · [在线阅读](https://mianstack.com/question/q-56703)
 - [Q-56758 preload、prefetch 和 preconnect 分别在何时帮助浏览器加载资源？](../questions/Q-56758.md) · [在线阅读](https://mianstack.com/question/q-56758)
 - [Q-56840 HTTP 的 Content-Type 和 Accept 如何区分，JSON、表单和文件请求怎样编码？](../questions/Q-56840.md) · [在线阅读](https://mianstack.com/question/q-56840)
+- [Q-56922 localhost、127.0.0.1 和 127.0.0.2 在服务配置中有什么区别？](../questions/Q-56922.md) · [在线阅读](https://mianstack.com/question/q-56922)
+- [Q-56926 怎样设计 RPC 应用层协议，协议头应该包含哪些字段？](../questions/Q-56926.md) · [在线阅读](https://mianstack.com/question/q-56926)
+- [Q-56927 RPC 请求体要携带哪些信息，为什么协议头和请求体可能都存在版本字段？](../questions/Q-56927.md) · [在线阅读](https://mianstack.com/question/q-56927)
+- [Q-56928 RPC 服务端如何从请求体定位并调用目标方法？](../questions/Q-56928.md) · [在线阅读](https://mianstack.com/question/q-56928)
 - [Q-5768 图像的 Base64 编码如何工作，有哪些传输与存储取舍？](../questions/Q-5768.md) · [在线阅读](https://mianstack.com/question/q-5768)
 - [Q-6466 socket 如何提供网络通信端点，与本地进程通信如何比较？](../questions/Q-6466.md) · [在线阅读](https://mianstack.com/question/q-6466)
 - [Q-6528 Clash 类代理客户端中 GUI、规则内核与远端节点分别承担什么职责？](../questions/Q-6528.md) · [在线阅读](https://mianstack.com/question/q-6528)
@@ -11985,6 +11996,8 @@
 - [Q-56738 Redis 与 Memcached 有什么区别，纯缓存服务怎样选？](../questions/Q-56738.md) · [在线阅读](https://mianstack.com/question/q-56738)
 - [Q-56768 为什么 Redis 请求很慢但 SLOWLOG 没有记录，怎样排查？](../questions/Q-56768.md) · [在线阅读](https://mianstack.com/question/q-56768)
 - [Q-56839 Redis quicklist 怎样组织 List，分段存储有什么好处？](../questions/Q-56839.md) · [在线阅读](https://mianstack.com/question/q-56839)
+- [Q-56904 Java 本地缓存放在堆内还是堆外，应怎样选择？](../questions/Q-56904.md) · [在线阅读](https://mianstack.com/question/q-56904)
+- [Q-56949 用 Redis 分布式锁保护多个实例的文件缓存，能保证缓存和磁盘一致吗？](../questions/Q-56949.md) · [在线阅读](https://mianstack.com/question/q-56949)
 - [Q-6041 LRU 缓存如何利用哈希表与双向链表维护最近使用顺序？](../questions/Q-6041.md) · [在线阅读](https://mianstack.com/question/q-6041)
 - [Q-6497 Python 如何连接 Redis 并完成可靠的基础读写？](../questions/Q-6497.md) · [在线阅读](https://mianstack.com/question/q-6497)
 - [Q-6638 Redis 哨兵模式如何监控故障并完成主从切换？](../questions/Q-6638.md) · [在线阅读](https://mianstack.com/question/q-6638)
@@ -12551,6 +12564,7 @@
 - [Q-56580 Kafka 消费者处理后未提交 Offset 就重启，消息会从哪里继续消费？](../questions/Q-56580.md) · [在线阅读](https://mianstack.com/question/q-56580)
 - [Q-56655 实现延迟队列时，定时扫描、时间轮与中间件延迟消息怎样选择？](../questions/Q-56655.md) · [在线阅读](https://mianstack.com/question/q-56655)
 - [Q-56727 Kafka 的 Exactly-once 如何实现，保证范围是否包括外部数据库？](../questions/Q-56727.md) · [在线阅读](https://mianstack.com/question/q-56727)
+- [Q-56950 消息持续积压且同一类任务反复失败时，怎样安排排查、止损和恢复顺序？](../questions/Q-56950.md) · [在线阅读](https://mianstack.com/question/q-56950)
 - [Q-5764 常见流媒体协议有什么区别，如何按视频接入条件选择？](../questions/Q-5764.md) · [在线阅读](https://mianstack.com/question/q-5764)
 - [Q-6578 长连接模型服务如何处理消息边界、心跳、重连与背压？](../questions/Q-6578.md) · [在线阅读](https://mianstack.com/question/q-6578)
 - [Q-6652 Asynq 如何组织异步任务执行、重试与故障恢复，与通用消息队列有何区别？](../questions/Q-6652.md) · [在线阅读](https://mianstack.com/question/q-6652) · **已有答案**
@@ -17148,6 +17162,7 @@
 - [Q-56730 前端单元、组件、集成和端到端测试各适合验证什么？](../questions/Q-56730.md) · [在线阅读](https://mianstack.com/question/q-56730)
 - [Q-56803 Python 项目怎样在 pytest 与 unittest 之间选择测试框架？](../questions/Q-56803.md) · [在线阅读](https://mianstack.com/question/q-56803)
 - [Q-56804 Python 测试中怎样正确选择 Mock、patch 和 AsyncMock？](../questions/Q-56804.md) · [在线阅读](https://mianstack.com/question/q-56804)
+- [Q-56892 拿到一块芯片后，你会从哪些方面制定测试方案？](../questions/Q-56892.md) · [在线阅读](https://mianstack.com/question/q-56892)
 - [Q-6427 自动驾驶中的 V2X 通信应如何设计测试？](../questions/Q-6427.md) · [在线阅读](https://mianstack.com/question/q-6427)
 - [Q-6428 如何测试自动驾驶冗余系统的故障检测、切换与降级？](../questions/Q-6428.md) · [在线阅读](https://mianstack.com/question/q-6428)
 - [Q-6429 自动驾驶功能安全测试如何与适用标准和安全要求建立对应？](../questions/Q-6429.md) · [在线阅读](https://mianstack.com/question/q-6429)
@@ -17674,6 +17689,9 @@
 - [Q-56800 Python 项目怎样在 pip、uv 与 Poetry 之间选择？](../questions/Q-56800.md) · [在线阅读](https://mianstack.com/question/q-56800)
 - [Q-56801 Python 的 wheel 与 sdist 安装路径有什么区别？](../questions/Q-56801.md) · [在线阅读](https://mianstack.com/question/q-56801)
 - [Q-56802 Ruff、mypy、Pyright 在 Python 工程检查中各负责什么？](../questions/Q-56802.md) · [在线阅读](https://mianstack.com/question/q-56802)
+- [Q-56923 Maven 的传递依赖是什么，依赖如何进入下游项目？](../questions/Q-56923.md) · [在线阅读](https://mianstack.com/question/q-56923)
+- [Q-56924 Maven 的依赖 scope 有哪些取值，各影响哪些阶段？](../questions/Q-56924.md) · [在线阅读](https://mianstack.com/question/q-56924)
+- [Q-56925 Git 中怎样回到某个历史版本，git checkout 能实现哪类回退？](../questions/Q-56925.md) · [在线阅读](https://mianstack.com/question/q-56925)
 - [Q-5748 Jenkins 在持续集成与交付流水线中承担什么职责？](../questions/Q-5748.md) · [在线阅读](https://mianstack.com/question/q-5748)
 - [Q-5778 mpirun 如何启动和管理多进程分布式程序？](../questions/Q-5778.md) · [在线阅读](https://mianstack.com/question/q-5778)
 - [Q-6181 你如何调试代码，怎样用打印、断点和最小复现验证故障假设？](../questions/Q-6181.md) · [在线阅读](https://mianstack.com/question/q-6181)

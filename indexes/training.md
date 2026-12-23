@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,056 道题，分为 9 个专题。
+共 2,057 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -2055,6 +2055,7 @@
 - [Q-5619 总变分损失如何约束图像的空间变化，有哪些取舍？](../questions/Q-5619.md) · [在线阅读](https://mianstack.com/question/q-5619)
 - [Q-5621 Dice Loss 如何衡量分割重叠，软化形式有哪些注意事项？](../questions/Q-5621.md) · [在线阅读](https://mianstack.com/question/q-5621)
 - [Q-5622 Triplet Loss 如何用锚点、正例和负例学习表示？](../questions/Q-5622.md) · [在线阅读](https://mianstack.com/question/q-5622)
+- [Q-56899 训练中的梯度裁剪阈值怎么选，裁剪的是梯度还是参数更新量？](../questions/Q-56899.md) · [在线阅读](https://mianstack.com/question/q-56899)
 - [Q-5704 多模态多任务训练如何平衡不同优化目标？](../questions/Q-5704.md) · [在线阅读](https://mianstack.com/question/q-5704)
 - [Q-5756 PyTorch、torchvision、CUDA 与 cuDNN 分别承担什么职责？](../questions/Q-5756.md) · [在线阅读](https://mianstack.com/question/q-5756)
 - [Q-5815 扩散与流匹配训练中，如何设计时间步抽样分布和损失权重？](../questions/Q-5815.md) · [在线阅读](https://mianstack.com/question/q-5815)

@@ -6,7 +6,7 @@
 
 数据结构、算法、SQL、工程编码与逻辑推理。
 
-共 2,369 道题，分为 9 个专题。
+共 2,372 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -2146,6 +2146,7 @@
 - [Q-55735 实现一个五子棋游戏。](../questions/Q-55735.md) · [在线阅读](https://mianstack.com/question/q-55735)
 - [Q-55952 十分钟内手写一个高可用消息队列。](../questions/Q-55952.md) · [在线阅读](https://mianstack.com/question/q-55952)
 - [Q-55969 实现一个程序，每天整理 GitHub 上热门 AI 开源项目并输出列表或 Markdown 报告。](../questions/Q-55969.md) · [在线阅读](https://mianstack.com/question/q-55969)
+- [Q-56896 实现梯度下降与反向传播，并加入梯度裁剪。](../questions/Q-56896.md) · [在线阅读](https://mianstack.com/question/q-56896)
 - [Q-6047 两个无限序列如何持续求交集，分批处理需要保留哪些状态？](../questions/Q-6047.md) · [在线阅读](https://mianstack.com/question/q-6047)
 - [Q-6105 编写潜空间条件生成模型的高层训练循环。](../questions/Q-6105.md) · [在线阅读](https://mianstack.com/question/q-6105)
 - [Q-6193 用 AI 编码实现整理工作周报并发送邮件的系统。](../questions/Q-6193.md) · [在线阅读](https://mianstack.com/question/q-6193)
@@ -2313,6 +2314,8 @@
 - [Q-56111 短信日志包含用户 ID、手机号、发送状态和发送时间，如何用一条 SQL 按天、周、月统计各 B 端用户的发送成功率？](../questions/Q-56111.md) · [在线阅读](https://mianstack.com/question/q-56111)
 - [Q-56112 如何用一条 SQL 让每个用户占一行，分别列出昨天、上周和上月的短信发送成功率？](../questions/Q-56112.md) · [在线阅读](https://mianstack.com/question/q-56112)
 - [Q-56125 用 SQL 统计今天各有告警区域的告警总数、新告警数与关闭数，已知业务时区的起止时间，怎样写？](../questions/Q-56125.md) · [在线阅读](https://mianstack.com/question/q-56125)
+- [Q-56919 按任务类型统计任务数量和平均处理耗时，仅保留任务量大于 500 的类型。](../questions/Q-56919.md) · [在线阅读](https://mianstack.com/question/q-56919)
+- [Q-56920 如何查询每种业务类型中处理耗时最长的三条任务？](../questions/Q-56920.md) · [在线阅读](https://mianstack.com/question/q-56920)
 - [Q-6793 编写 SQL 查询 Employee 表中第 N 高的薪资。](../questions/Q-6793.md) · [在线阅读](https://mianstack.com/question/q-6793)
 - [Q-8159 给定 orders 和 refunds 表，统计每个城市的总收款、总退款和付款用户数。](../questions/Q-8159.md) · [在线阅读](https://mianstack.com/question/q-8159)
 - [Q-9512 关联班级和学生表，统计每班总人数及男女生人数。](../questions/Q-9512.md) · [在线阅读](https://mianstack.com/question/q-9512)

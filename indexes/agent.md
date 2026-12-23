@@ -6,7 +6,7 @@
 
 运行循环、规划、上下文、记忆、工具协议、工作流与多 Agent。
 
-共 3,016 道题，分为 12 个专题。
+共 3,025 道题，分为 12 个专题。
 
 ## 页内导航
 
@@ -2177,6 +2177,11 @@
 - [Q-56066 如何让客服 Agent 通过诊断、调整 Skill 和效果验证持续改进？](../questions/Q-56066.md) · [在线阅读](https://mianstack.com/question/q-56066)
 - [Q-56313 为什么要开发编写测试用例的 Skill，具体怎样实现？](../questions/Q-56313.md) · [在线阅读](https://mianstack.com/question/q-56313)
 - [Q-56314 你开发的 Skill 有哪些团队成员在使用，如何共享和维护？](../questions/Q-56314.md) · [在线阅读](https://mianstack.com/question/q-56314)
+- [Q-56912 高频取数场景的 Skill 应该封装哪些内容？](../questions/Q-56912.md) · [在线阅读](https://mianstack.com/question/q-56912)
+- [Q-56913 模型怎样选择 Skill，遇到传错参数时如何处理？](../questions/Q-56913.md) · [在线阅读](https://mianstack.com/question/q-56913)
+- [Q-56914 Skill 描述应该写进会话上下文，还是使用模型接口的专门字段传递？](../questions/Q-56914.md) · [在线阅读](https://mianstack.com/question/q-56914)
+- [Q-56915 在把候选 Skill 交给模型前，应该怎样在代码里筛选？](../questions/Q-56915.md) · [在线阅读](https://mianstack.com/question/q-56915)
+- [Q-56916 一个可复用的 Skill 和一段可运行脚本有什么区别？](../questions/Q-56916.md) · [在线阅读](https://mianstack.com/question/q-56916)
 - [Q-6121 没有历史轨迹时，如何通过生成与验证闭环构建 Agent Skill？](../questions/Q-6121.md) · [在线阅读](https://mianstack.com/question/q-6121)
 - [Q-7091 Skill 与 Few-shot 提示有什么区别？](../questions/Q-7091.md) · [在线阅读](https://mianstack.com/question/q-7091)
 - [Q-7296 项目中如何编排 Agent Skills，并防止任务偏离目标？](../questions/Q-7296.md) · [在线阅读](https://mianstack.com/question/q-7296)
@@ -2434,6 +2439,10 @@
 - [Q-56849 怎样为 LangGraph 节点设置 RetryPolicy，并避免重试重复执行外部操作？](../questions/Q-56849.md) · [在线阅读](https://mianstack.com/question/q-56849)
 - [Q-56850 LangGraph 状态字段使用 reducer 后，如何用 Overwrite 进行一次替换？](../questions/Q-56850.md) · [在线阅读](https://mianstack.com/question/q-56850)
 - [Q-56851 怎样划分 LangGraph 的输入、输出和私有状态，防止内部字段进入外部响应？](../questions/Q-56851.md) · [在线阅读](https://mianstack.com/question/q-56851)
+- [Q-56902 Agent 异步任务从发起到结果回流的全过程是什么？](../questions/Q-56902.md) · [在线阅读](https://mianstack.com/question/q-56902)
+- [Q-56903 Agent 任务中线程池隔离、状态缓存和分布式锁各自解决什么问题？](../questions/Q-56903.md) · [在线阅读](https://mianstack.com/question/q-56903)
+- [Q-56910 项目怎样利用 Redis 记录任务状态并跳过已经完成的步骤？](../questions/Q-56910.md) · [在线阅读](https://mianstack.com/question/q-56910)
+- [Q-56911 Agent 并发执行时，如何在任务拉取加信号量和直接使用线程池之间选择？](../questions/Q-56911.md) · [在线阅读](https://mianstack.com/question/q-56911)
 - [Q-6026 实现一个用显式状态与事件管理 Agent 执行的有限状态机。](../questions/Q-6026.md) · [在线阅读](https://mianstack.com/question/q-6026)
 - [Q-6313 Agent 任务进行中切换模型时，如何安全迁移状态并衔接执行？](../questions/Q-6313.md) · [在线阅读](https://mianstack.com/question/q-6313)
 - [Q-6646 Agent 沙箱何时创建快照，如何确定回滚边界？](../questions/Q-6646.md) · [在线阅读](https://mianstack.com/question/q-6646)

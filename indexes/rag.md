@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 1,471 道题，分为 13 个专题。
+共 1,472 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -1396,6 +1396,7 @@
 - [Q-54867 你的 OCR 项目原先为什么慢，后来做了哪些优化？](../questions/Q-54867.md) · [在线阅读](https://mianstack.com/question/q-54867)
 - [Q-54868 OCR 端云协作怎样分工，如何确定置信度阈值？](../questions/Q-54868.md) · [在线阅读](https://mianstack.com/question/q-54868)
 - [Q-5680 文档截图表示检索与 OCR 文本检索有何区别，如何验证布局信息的作用？](../questions/Q-5680.md) · [在线阅读](https://mianstack.com/question/q-5680)
+- [Q-56907 证件照片倾斜或旋转 90 度时，接入 OCR 前怎样预处理？](../questions/Q-56907.md) · [在线阅读](https://mianstack.com/question/q-56907)
 - [Q-6178 OCR 图表解析应如何保留表格关系、坐标轴与数据系列的结构？](../questions/Q-6178.md) · [在线阅读](https://mianstack.com/question/q-6178)
 - [Q-6180 OCR 识别的 LaTeX 公式为何在 Markdown 中显示异常，如何定位处理？](../questions/Q-6180.md) · [在线阅读](https://mianstack.com/question/q-6180)
 - [Q-7487 如何构建支持图像、视频和音频的多模态 RAG？](../questions/Q-7487.md) · [在线阅读](https://mianstack.com/question/q-7487) · **已有答案**
