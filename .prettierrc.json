@@ -5,8 +5,10 @@
   "endOfLine": "lf",
   "overrides": [
     {
-      "files": "questions/Q-29846.md",
-      "options": { "embeddedLanguageFormatting": "off" }
+      "files": ["questions/Q-29846.md", "questions/Q-64764.md", "questions/Q-64765.md"],
+      "options": {
+        "embeddedLanguageFormatting": "off"
+      }
     }
   ]
 }
