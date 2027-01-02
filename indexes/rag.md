@@ -6,7 +6,7 @@
 
 文档处理、检索、重排、知识更新、知识图谱与结构化知识。
 
-共 1,707 道题，分为 13 个专题。
+共 1,734 道题，分为 13 个专题。
 
 ## 页内导航
 
@@ -33,7 +33,7 @@
 - [Q-0470 知识库检索内容过多甚至查询全部内容时，如何避免撑爆上下文？](../questions/Q-0470.md) · [在线阅读](https://mianstack.com/question/q-0470)
 - [Q-0482 RAG 与直接让大模型回答有什么区别？](../questions/Q-0482.md) · [在线阅读](https://mianstack.com/question/q-0482) · **已有答案**
 - [Q-0491 完整问答链路中，文档经过几次大模型处理？](../questions/Q-0491.md) · [在线阅读](https://mianstack.com/question/q-0491)
-- [Q-0494 Agentic RAG 如何工作？](../questions/Q-0494.md) · [在线阅读](https://mianstack.com/question/q-0494)
+- [Q-0494 Agentic RAG 如何工作？](../questions/Q-0494.md) · [在线阅读](https://mianstack.com/question/q-0494) · **已有答案**
 - [Q-0594 RAG 可以分为哪些类型？](../questions/Q-0594.md) · [在线阅读](https://mianstack.com/question/q-0594)
 - [Q-0716 企业级 RAG 为什么使用多路召回，而不只依赖 Query Rewrite？](../questions/Q-0716.md) · [在线阅读](https://mianstack.com/question/q-0716)
 - [Q-0717 为什么不把 Rerank 当第三路召回，再与其他结果加权融合？](../questions/Q-0717.md) · [在线阅读](https://mianstack.com/question/q-0717)
@@ -434,6 +434,9 @@
 - [Q-66881 如何处理不同格式的文档，原生 PDF 和扫描版 PDF 的解析方式有何不同？](../questions/Q-66881.md) · [在线阅读](https://mianstack.com/question/q-66881)
 - [Q-6823 如何从句子或段落中提取任务相关的关键信息？](../questions/Q-6823.md) · [在线阅读](https://mianstack.com/question/q-6823)
 - [Q-68453 项目里的清洗结果怎样复用，并与向量库和 RAG 结合？](../questions/Q-68453.md) · [在线阅读](https://mianstack.com/question/q-68453)
+- [Q-69987 RAG 导入业务方文档时，是否需要先用 AI 对原始文档做总结？](../questions/Q-69987.md) · [在线阅读](https://mianstack.com/question/q-69987)
+- [Q-69988 RAG 只按 Token 上限切分文档，可能带来哪些问题？](../questions/Q-69988.md) · [在线阅读](https://mianstack.com/question/q-69988)
+- [Q-69989 RAG 分块在完整语义中间切断时，怎样修复分块或补齐检索证据？](../questions/Q-69989.md) · [在线阅读](https://mianstack.com/question/q-69989)
 - [Q-7060 长文档解析与入库时，如何控制峰值内存并避免 OOM？](../questions/Q-7060.md) · [在线阅读](https://mianstack.com/question/q-7060)
 - [Q-7084 什么是 RAG 文档 ETL，如何用 Spring AI 实现？](../questions/Q-7084.md) · [在线阅读](https://mianstack.com/question/q-7084)
 - [Q-7415 RAG 项目支持哪些类型的原始知识，各自如何接入？](../questions/Q-7415.md) · [在线阅读](https://mianstack.com/question/q-7415) · **已有答案**
@@ -568,6 +571,7 @@
 - [Q-68312 怎样从文档提取元数据以支持检索？](../questions/Q-68312.md) · [在线阅读](https://mianstack.com/question/q-68312)
 - [Q-7085 RAG 文档如何自动生成并校验元数据标注？](../questions/Q-7085.md) · [在线阅读](https://mianstack.com/question/q-7085)
 - [Q-7086 Spring AI 的 KeywordMetadataEnricher 如何提取并补充关键词元数据？](../questions/Q-7086.md) · [在线阅读](https://mianstack.com/question/q-7086)
+- [Q-71211 投研财报按固定长度切分时，哪些内容容易失去上下文？](../questions/Q-71211.md) · [在线阅读](https://mianstack.com/question/q-71211)
 - [Q-7906 RAG 文档切分时，如何避免破坏段落、表格等原有结构？](../questions/Q-7906.md) · [在线阅读](https://mianstack.com/question/q-7906) · **已有答案**
 - [Q-8925 中文文档切分时，应怎样处理长度、标点与中英文混排？](../questions/Q-8925.md) · [在线阅读](https://mianstack.com/question/q-8925)
 - [Q-9578 文档为什么按标题切分，怎样保留章节结构与上下文？](../questions/Q-9578.md) · [在线阅读](https://mianstack.com/question/q-9578)
@@ -595,7 +599,7 @@
 - [Q-18708 多子问题的向量计算怎样组织和同步，解决了什么问题？](../questions/Q-18708.md) · [在线阅读](https://mianstack.com/question/q-18708)
 - [Q-18709 预先计算并存储 Embedding 与查询时计算有何区别，对性能和检索质量有什么影响？](../questions/Q-18709.md) · [在线阅读](https://mianstack.com/question/q-18709)
 - [Q-18714 项目中怎样降低向量化耗时，如何验证优化收益？](../questions/Q-18714.md) · [在线阅读](https://mianstack.com/question/q-18714)
-- [Q-2498 RAG Embedding 模型不准确时如何优化？](../questions/Q-2498.md) · [在线阅读](https://mianstack.com/question/q-2498)
+- [Q-2498 RAG Embedding 模型不准确时如何优化？](../questions/Q-2498.md) · [在线阅读](https://mianstack.com/question/q-2498) · **已有答案**
 - [Q-25061 Qwen3-Embedding-8B 采用什么架构，怎样生成文本向量？](../questions/Q-25061.md) · [在线阅读](https://mianstack.com/question/q-25061)
 - [Q-25062 如何验证 Qwen3-Embedding-8B 的代码理解能力？](../questions/Q-25062.md) · [在线阅读](https://mianstack.com/question/q-25062)
 - [Q-26206 你在项目中怎样做数据向量化，使用了什么模型？](../questions/Q-26206.md) · [在线阅读](https://mianstack.com/question/q-26206)
@@ -813,6 +817,7 @@
 - [Q-66607 聚类在大规模向量检索里有什么作用？](../questions/Q-66607.md) · [在线阅读](https://mianstack.com/question/q-66607)
 - [Q-67075 设计一个向量数据库，需要哪些模块和核心能力？](../questions/Q-67075.md) · [在线阅读](https://mianstack.com/question/q-67075)
 - [Q-68454 RAG 的数据怎样入库，文档、JSON 与向量记录各存什么？](../questions/Q-68454.md) · [在线阅读](https://mianstack.com/question/q-68454)
+- [Q-69772 RAG 中向量化前后怎样统计规模，如何构建索引并提供在线检索？](../questions/Q-69772.md) · [在线阅读](https://mianstack.com/question/q-69772)
 - [Q-7065 向量索引如何构建、查询和维护？](../questions/Q-7065.md) · [在线阅读](https://mianstack.com/question/q-7065)
 - [Q-7904 项目中哪些数据需要向量化，如何分配向量库与其他存储的职责？](../questions/Q-7904.md) · [在线阅读](https://mianstack.com/question/q-7904)
 - [Q-8439 项目为什么使用 Redis 做向量检索，与 Elasticsearch 向量检索如何比较？](../questions/Q-8439.md) · [在线阅读](https://mianstack.com/question/q-8439)
@@ -885,6 +890,9 @@
 - [Q-66876 医疗检索做同义词扩展时，如何避免混淆不同适应症的药品？](../questions/Q-66876.md) · [在线阅读](https://mianstack.com/question/q-66876)
 - [Q-66967 改写检索查询时如何避免语义漂移？](../questions/Q-66967.md) · [在线阅读](https://mianstack.com/question/q-66967)
 - [Q-7061 什么是 RAG 自查询（Self-Query），它如何生成检索查询与元数据过滤条件？](../questions/Q-7061.md) · [在线阅读](https://mianstack.com/question/q-7061)
+- [Q-70734 模型拆分用户输入中的概念时，怎样防止改变原意？](../questions/Q-70734.md) · [在线阅读](https://mianstack.com/question/q-70734)
+- [Q-70769 RAG 项目在检索前会对用户的问题做哪些预处理？](../questions/Q-70769.md) · [在线阅读](https://mianstack.com/question/q-70769)
+- [Q-70831 用户明确查询旧知识时，怎样防止查询改写丢掉版本约束？](../questions/Q-70831.md) · [在线阅读](https://mianstack.com/question/q-70831)
 - [Q-7087 多查询扩展有什么作用，如何基于 Spring AI 实现？](../questions/Q-7087.md) · [在线阅读](https://mianstack.com/question/q-7087)
 - [Q-7088 Spring AI 如何通过 RewriteQueryTransformer 实现查询重写？](../questions/Q-7088.md) · [在线阅读](https://mianstack.com/question/q-7088)
 - [Q-8402 项目中的关键词如何提取，为什么采用规则或模型方案？](../questions/Q-8402.md) · [在线阅读](https://mianstack.com/question/q-8402)
@@ -941,7 +949,7 @@
 - [Q-2115 为什么认为全文检索效率低？](../questions/Q-2115.md) · [在线阅读](https://mianstack.com/question/q-2115)
 - [Q-21216 多路检索结果怎样融合，如何验证融合后的效果？](../questions/Q-21216.md) · [在线阅读](https://mianstack.com/question/q-21216)
 - [Q-2125 直接使用向量检索召回会带来什么问题？](../questions/Q-2125.md) · [在线阅读](https://mianstack.com/question/q-2125)
-- [Q-2166 模型上下文很大时，为何使用 RAG，而不直接把原始文档放入上下文？](../questions/Q-2166.md) · [在线阅读](https://mianstack.com/question/q-2166)
+- [Q-2166 模型上下文很大时，为何使用 RAG，而不直接把原始文档放入上下文？](../questions/Q-2166.md) · [在线阅读](https://mianstack.com/question/q-2166) · **已有答案**
 - [Q-2167 不考虑 Token 消耗时，RAG 与让 Agent 用 grep 自行搜索文档或大代码仓库各有什么优劣？](../questions/Q-2167.md) · [在线阅读](https://mianstack.com/question/q-2167) · **已有答案**
 - [Q-2300 知识库有几十万文档时如何优化检索？](../questions/Q-2300.md) · [在线阅读](https://mianstack.com/question/q-2300)
 - [Q-2316 Metadata Filter 如何用于知识检索？](../questions/Q-2316.md) · [在线阅读](https://mianstack.com/question/q-2316)
@@ -1102,8 +1110,14 @@
 - [Q-68156 如何为检索选择 Embedding 模型，并在云 API 和本地部署之间取舍？](../questions/Q-68156.md) · [在线阅读](https://mianstack.com/question/q-68156)
 - [Q-68157 余弦相似度、欧几里得距离和曼哈顿距离有什么区别？](../questions/Q-68157.md) · [在线阅读](https://mianstack.com/question/q-68157)
 - [Q-6821 如何为关键词检索选择技术和工具？](../questions/Q-6821.md) · [在线阅读](https://mianstack.com/question/q-6821)
+- [Q-69990 RAG 怎样为汇总类或综合类问题定位多个相关文档窗口？](../questions/Q-69990.md) · [在线阅读](https://mianstack.com/question/q-69990)
 - [Q-7015 预建索引的 RAG 与 Agent 自主文件检索如何选型？](../questions/Q-7015.md) · [在线阅读](https://mianstack.com/question/q-7015)
+- [Q-70338 ItemCF 中项目所说的正向和反向权重各表示什么？](../questions/Q-70338.md) · [在线阅读](https://mianstack.com/question/q-70338)
+- [Q-70340 如何解释 ItemCF、Binetwork 和 Word2Vec 三路召回的权重差异？](../questions/Q-70340.md) · [在线阅读](https://mianstack.com/question/q-70340)
 - [Q-7064 多个知识库的 RAG 如何兼顾查询效率、证据准确性与回答可信度？](../questions/Q-7064.md) · [在线阅读](https://mianstack.com/question/q-7064)
+- [Q-70849 怎样组织售前知识库中 Excel 表格的结构和检索？](../questions/Q-70849.md) · [在线阅读](https://mianstack.com/question/q-70849)
+- [Q-70850 售前问答检索不到可用的知识时，怎样处理？](../questions/Q-70850.md) · [在线阅读](https://mianstack.com/question/q-70850)
+- [Q-70941 事件归并时，怎样检索和当前事件相似的历史事件？](../questions/Q-70941.md) · [在线阅读](https://mianstack.com/question/q-70941)
 - [Q-7486 RAG 中如何并行执行双路检索并合并结果？](../questions/Q-7486.md) · [在线阅读](https://mianstack.com/question/q-7486)
 - [Q-7724 RAG 项目为什么只向量化标题，加入正文后怎样避免检索干扰？](../questions/Q-7724.md) · [在线阅读](https://mianstack.com/question/q-7724)
 - [Q-9591 语义搜索返回大量泛化类别和属性词时，如何改进排序？](../questions/Q-9591.md) · [在线阅读](https://mianstack.com/question/q-9591)
@@ -1245,6 +1259,9 @@
 - [Q-66968 如何对重排模型进行离线训练和线上蒸馏？](../questions/Q-66968.md) · [在线阅读](https://mianstack.com/question/q-66968)
 - [Q-67602 数据量大时怎样提高检索速度？](../questions/Q-67602.md) · [在线阅读](https://mianstack.com/question/q-67602)
 - [Q-68160 Rerank 解决什么问题，为什么排在召回和融合之后？](../questions/Q-68160.md) · [在线阅读](https://mianstack.com/question/q-68160)
+- [Q-69773 RAG 只用向量相似度检索够吗，关键词、混合检索和重排分别补足什么？](../questions/Q-69773.md) · [在线阅读](https://mianstack.com/question/q-69773)
+- [Q-71135 RAG 项目怎样设计多路召回，它解决了什么检索问题？](../questions/Q-71135.md) · [在线阅读](https://mianstack.com/question/q-71135)
+- [Q-72720 混合检索的 RAG 项目怎样验证和调整切块、重合度与检索权重？](../questions/Q-72720.md) · [在线阅读](https://mianstack.com/question/q-72720)
 - [Q-7601 如何使用 Spring AI 调用大模型完成语义重排序？](../questions/Q-7601.md) · [在线阅读](https://mianstack.com/question/q-7601)
 - [Q-7757 多个知识库的检索结果如何融合，分数能否直接比较？](../questions/Q-7757.md) · [在线阅读](https://mianstack.com/question/q-7757)
 - [Q-9560 项目如何实现关键词检索，与向量检索怎样配合？](../questions/Q-9560.md) · [在线阅读](https://mianstack.com/question/q-9560)
@@ -1456,6 +1473,11 @@
 - [Q-69311 怎样验证 RAG 的文档权限隔离和敏感信息保护？](../questions/Q-69311.md) · [在线阅读](https://mianstack.com/question/q-69311)
 - [Q-69312 如何区分评估 RAG 中检索证据、生成回答与用户问题之间的相关性？](../questions/Q-69312.md) · [在线阅读](https://mianstack.com/question/q-69312)
 - [Q-69313 RAG 搜索失败、模型超时和向量库不可用时，怎样设计兜底测试？](../questions/Q-69313.md) · [在线阅读](https://mianstack.com/question/q-69313)
+- [Q-69771 如何拆解 RAG 优化目标并判断检索或生成是瓶颈？](../questions/Q-69771.md) · [在线阅读](https://mianstack.com/question/q-69771)
+- [Q-70469 你提到的五个 RAG 评测指标是自己设计的吗？](../questions/Q-70469.md) · [在线阅读](https://mianstack.com/question/q-70469)
+- [Q-70470 你按什么标准挑选 RAG 评测集中的样本？](../questions/Q-70470.md) · [在线阅读](https://mianstack.com/question/q-70470)
+- [Q-70471 你们的 RAG 评测集会怎样迭代更新？](../questions/Q-70471.md) · [在线阅读](https://mianstack.com/question/q-70471)
+- [Q-70472 什么样的新样本值得加入 RAG 评测集？](../questions/Q-70472.md) · [在线阅读](https://mianstack.com/question/q-70472)
 - [Q-7606 如何测试知识库的质量？](../questions/Q-7606.md) · [在线阅读](https://mianstack.com/question/q-7606) · **已有答案**
 - [Q-7726 已知评测题的 RAG 系统，如何评估真实用户问题上的回答质量？](../questions/Q-7726.md) · [在线阅读](https://mianstack.com/question/q-7726)
 - [Q-9245 RAG 系统产生幻觉时，如何识别并设计测试用例？](../questions/Q-9245.md) · [在线阅读](https://mianstack.com/question/q-9245)
@@ -1467,7 +1489,7 @@
 - [Q-0540 RAG 如何动态且不停服地更新知识库？](../questions/Q-0540.md) · [在线阅读](https://mianstack.com/question/q-0540) · **已有答案**
 - [Q-0825 如何按用户、团队和组织控制知识库文档读取权限？](../questions/Q-0825.md) · [在线阅读](https://mianstack.com/question/q-0825) · **已有答案**
 - [Q-10713 NPC 的剧情检索如何避免召回玩家尚未解锁的内容？](../questions/Q-10713.md) · [在线阅读](https://mianstack.com/question/q-10713)
-- [Q-1115 知识库和知识图谱如何完善与更新，何时更新？](../questions/Q-1115.md) · [在线阅读](https://mianstack.com/question/q-1115)
+- [Q-1115 知识库和知识图谱如何完善与更新，何时更新？](../questions/Q-1115.md) · [在线阅读](https://mianstack.com/question/q-1115) · **已有答案**
 - [Q-11244 企业知识库中有过期和相似文档时，如何避免召回错误版本或重复内容？](../questions/Q-11244.md) · [在线阅读](https://mianstack.com/question/q-11244)
 - [Q-11332 知识库文档的多个版本如何管理并供查询使用？](../questions/Q-11332.md) · [在线阅读](https://mianstack.com/question/q-11332)
 - [Q-11575 向量检索如何实现用户或租户隔离？](../questions/Q-11575.md) · [在线阅读](https://mianstack.com/question/q-11575)
@@ -1539,6 +1561,7 @@
 - [Q-65717 企业文档一天改三次，如何比较微调和 RAG 更新的实际成本与时延？](../questions/Q-65717.md) · [在线阅读](https://mianstack.com/question/q-65717)
 - [Q-66602 动态更新知识库时，新旧版本发生冲突如何处理？](../questions/Q-66602.md) · [在线阅读](https://mianstack.com/question/q-66602)
 - [Q-68345 如何治理客服知识库中矛盾、错误或过时的内容？](../questions/Q-68345.md) · [在线阅读](https://mianstack.com/question/q-68345)
+- [Q-70830 知识库过时且有冲突，又无法修改源知识时，问答 Agent 应怎样选择证据？](../questions/Q-70830.md) · [在线阅读](https://mianstack.com/question/q-70830)
 - [Q-7696 团队共用知识库容易出现哪些问题，应如何治理？](../questions/Q-7696.md) · [在线阅读](https://mianstack.com/question/q-7696)
 - [Q-8372 文档在线自动更新时，如何保证并发更新幂等并避免互相覆盖？](../questions/Q-8372.md) · [在线阅读](https://mianstack.com/question/q-8372)
 - [Q-8706 知识库存在多个文档版本时，如何确定本次检索的召回范围？](../questions/Q-8706.md) · [在线阅读](https://mianstack.com/question/q-8706)
@@ -1624,6 +1647,9 @@
 - [Q-60005 用 MinerU 解析跨页表格时，如何保证表格的语义完整？](../questions/Q-60005.md) · [在线阅读](https://mianstack.com/question/q-60005)
 - [Q-6178 OCR 图表解析应如何保留表格关系、坐标轴与数据系列的结构？](../questions/Q-6178.md) · [在线阅读](https://mianstack.com/question/q-6178)
 - [Q-6180 OCR 识别的 LaTeX 公式为何在 Markdown 中显示异常，如何定位处理？](../questions/Q-6180.md) · [在线阅读](https://mianstack.com/question/q-6180)
+- [Q-71049 怎样设计一个试卷识别系统？](../questions/Q-71049.md) · [在线阅读](https://mianstack.com/question/q-71049)
+- [Q-71134 RAG 项目如何处理含表格与标题的 PDF、Word 文档？](../questions/Q-71134.md) · [在线阅读](https://mianstack.com/question/q-71134)
+- [Q-71648 自动建单流程怎样做 OCR，识别结果缺字段时如何兜底？](../questions/Q-71648.md) · [在线阅读](https://mianstack.com/question/q-71648)
 - [Q-7487 如何构建支持图像、视频和音频的多模态 RAG？](../questions/Q-7487.md) · [在线阅读](https://mianstack.com/question/q-7487) · **已有答案**
 - [Q-8442 文档中的手写体和印刷体分别如何识别与处理？](../questions/Q-8442.md) · [在线阅读](https://mianstack.com/question/q-8442)
 - [Q-9729 RAG 中文档图片和表格如何解析并保留结构？](../questions/Q-9729.md) · [在线阅读](https://mianstack.com/question/q-9729) · **已有答案**
@@ -1726,6 +1752,7 @@
 - [Q-63675 GraphRAG 项目怎样做意图增强、路由权重分配和参数调优？](../questions/Q-63675.md) · [在线阅读](https://mianstack.com/question/q-63675)
 - [Q-63676 你的 GraphRAG 数据来自哪里，怎样构造成图？](../questions/Q-63676.md) · [在线阅读](https://mianstack.com/question/q-63676)
 - [Q-65002 RAG 系统为什么需要图数据库？](../questions/Q-65002.md) · [在线阅读](https://mianstack.com/question/q-65002)
+- [Q-69774 哪些检索场景适合实体归一和知识图谱检索？](../questions/Q-69774.md) · [在线阅读](https://mianstack.com/question/q-69774)
 - [Q-7023 从 Naive RAG、Advanced RAG 到 GraphRAG，知识组织与检索方式如何演进？](../questions/Q-7023.md) · [在线阅读](https://mianstack.com/question/q-7023)
 - [Q-7024 GraphRAG 落地时常见的构建、更新与社区粒度问题是什么？](../questions/Q-7024.md) · [在线阅读](https://mianstack.com/question/q-7024)
 - [Q-7025 LightRAG 是什么，它主要针对哪些图增强检索需求？](../questions/Q-7025.md) · [在线阅读](https://mianstack.com/question/q-7025)

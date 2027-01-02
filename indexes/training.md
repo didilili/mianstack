@@ -6,7 +6,7 @@
 
 训练数据、预训练与微调、偏好对齐、强化学习、训练评测与分布式训练。
 
-共 2,287 道题，分为 9 个专题。
+共 2,306 道题，分为 9 个专题。
 
 ## 页内导航
 
@@ -318,7 +318,7 @@
 - [Q-5892 如何在 PyTorch 中按分布与形状进行随机采样？](../questions/Q-5892.md) · [在线阅读](https://mianstack.com/question/q-5892)
 - [Q-5893 PyTorch DataLoader 如何组织采样、批次与并行数据读取？](../questions/Q-5893.md) · [在线阅读](https://mianstack.com/question/q-5893)
 - [Q-5910 AutoAugment 与 RandAugment 如何确定数据增强策略，有何取舍？](../questions/Q-5910.md) · [在线阅读](https://mianstack.com/question/q-5910)
-- [Q-5917 训练数据标注有哪些形式，如何使标签与任务一致并检查质量？](../questions/Q-5917.md) · [在线阅读](https://mianstack.com/question/q-5917)
+- [Q-5917 训练数据标注有哪些形式，如何使标签与任务一致并检查质量？](../questions/Q-5917.md) · [在线阅读](https://mianstack.com/question/q-5917) · **已有答案**
 - [Q-5918 什么是噪声标签，训练时如何识别、利用或纠正？](../questions/Q-5918.md) · [在线阅读](https://mianstack.com/question/q-5918)
 - [Q-59470 如何为减少中文长文本问答幻觉、提升金融问答准确率设计训练数据交付方案？](../questions/Q-59470.md) · [在线阅读](https://mianstack.com/question/q-59470)
 - [Q-59471 怎样在北美、欧洲和东南亚筛选数据供应商，并从试点推进到量产？](../questions/Q-59471.md) · [在线阅读](https://mianstack.com/question/q-59471)
@@ -361,6 +361,8 @@
 - [Q-6843 数据采样如何选择均匀、分层和加权等策略？](../questions/Q-6843.md) · [在线阅读](https://mianstack.com/question/q-6843)
 - [Q-68714 如何发现训练数据清洗中的误删或错筛，并降低影响？](../questions/Q-68714.md) · [在线阅读](https://mianstack.com/question/q-68714)
 - [Q-69484 为什么项目训练时没有对机器人运动数据抽帧？](../questions/Q-69484.md) · [在线阅读](https://mianstack.com/question/q-69484)
+- [Q-69752 如何防止线上模型生成标签形成反馈回路并导致性能退化？](../questions/Q-69752.md) · [在线阅读](https://mianstack.com/question/q-69752)
+- [Q-70940 微调语料如何按语义切分？](../questions/Q-70940.md) · [在线阅读](https://mianstack.com/question/q-70940)
 - [Q-7699 MiniOneRec 项目使用多大规模的数据集，数据如何构建？](../questions/Q-7699.md) · [在线阅读](https://mianstack.com/question/q-7699)
 - [Q-7713 如何清洗大模型训练数据并构建训练数据集？](../questions/Q-7713.md) · [在线阅读](https://mianstack.com/question/q-7713) · **已有答案**
 - [Q-7947 CoT 推理训练数据集如何构建，怎样结合人工与自动生成？](../questions/Q-7947.md) · [在线阅读](https://mianstack.com/question/q-7947)
@@ -505,11 +507,11 @@
 - [Q-45132 你参与过哪些开源项目，具体做过哪些贡献？](../questions/Q-45132.md) · [在线阅读](https://mianstack.com/question/q-45132)
 - [Q-45234 这个项目为什么持续了一年？](../questions/Q-45234.md) · [在线阅读](https://mianstack.com/question/q-45234)
 - [Q-45580 怎样决定大模型后训练值得投入多少资源？](../questions/Q-45580.md) · [在线阅读](https://mianstack.com/question/q-45580)
-- [Q-4593 交叉熵损失是什么，如何用于 Transformer 语言模型训练？](../questions/Q-4593.md) · [在线阅读](https://mianstack.com/question/q-4593)
+- [Q-4593 交叉熵损失是什么，如何用于 Transformer 语言模型训练？](../questions/Q-4593.md) · [在线阅读](https://mianstack.com/question/q-4593) · **已有答案**
 - [Q-46006 训练大模型出现不稳定时，怎样沿数据、数值与优化过程查找根因？](../questions/Q-46006.md) · [在线阅读](https://mianstack.com/question/q-46006)
 - [Q-46142 为什么直接用 BERT 表征计算句子相似度可能效果不好？](../questions/Q-46142.md) · [在线阅读](https://mianstack.com/question/q-46142)
 - [Q-4626 按训练目标划分，大模型微调有哪些主要类型？](../questions/Q-4626.md) · [在线阅读](https://mianstack.com/question/q-4626)
-- [Q-4627 什么是灾难性遗忘，为什么大模型微调需要关注它？](../questions/Q-4627.md) · [在线阅读](https://mianstack.com/question/q-4627)
+- [Q-4627 什么是灾难性遗忘，为什么大模型微调需要关注它？](../questions/Q-4627.md) · [在线阅读](https://mianstack.com/question/q-4627) · **已有答案**
 - [Q-4630 提示词工程与任务专用微调应如何选择？](../questions/Q-4630.md) · [在线阅读](https://mianstack.com/question/q-4630)
 - [Q-4634 大语言模型预训练通常使用什么预测目标，它如何形成训练信号？](../questions/Q-4634.md) · [在线阅读](https://mianstack.com/question/q-4634)
 - [Q-4635 因果语言建模与掩码语言建模有什么区别？](../questions/Q-4635.md) · [在线阅读](https://mianstack.com/question/q-4635)
@@ -1361,6 +1363,7 @@
 - [Q-68404 长程任务只返回最终成功或失败时，如何做奖励分配？](../questions/Q-68404.md) · [在线阅读](https://mianstack.com/question/q-68404)
 - [Q-69478 给同组所有回答的奖励加同一个常数，会怎样影响 GRPO 的组内优势？](../questions/Q-69478.md) · [在线阅读](https://mianstack.com/question/q-69478)
 - [Q-69479 如何从 token 对数概率差的方差和协方差解释序列级重要性比率的噪声？](../questions/Q-69479.md) · [在线阅读](https://mianstack.com/question/q-69479)
+- [Q-70282 GRPO 和 DPO 有什么区别，客服项目中会怎样选择？](../questions/Q-70282.md) · [在线阅读](https://mianstack.com/question/q-70282)
 - [Q-7483 项目中的 PPO 奖励解耦如何设计，为什么这样做？](../questions/Q-7483.md) · [在线阅读](https://mianstack.com/question/q-7483)
 - [Q-7944 Agentic-GRPO 适合哪些业务场景，主要解决什么问题？](../questions/Q-7944.md) · [在线阅读](https://mianstack.com/question/q-7944)
 - [Q-7945 项目中的 GRPO 训练用了多少数据、运行多久，主要配置是什么？](../questions/Q-7945.md) · [在线阅读](https://mianstack.com/question/q-7945)
@@ -1475,7 +1478,7 @@
 - [Q-43787 YOLOv5 的损失由哪些部分组成，定位损失如何计算？](../questions/Q-43787.md) · [在线阅读](https://mianstack.com/question/q-43787)
 - [Q-45037 白盒蒸馏与黑盒蒸馏有什么区别？](../questions/Q-45037.md) · [在线阅读](https://mianstack.com/question/q-45037)
 - [Q-4729 以 DeepSeek-R1 为教师蒸馏小模型，与直接对小模型进行强化学习有何区别？](../questions/Q-4729.md) · [在线阅读](https://mianstack.com/question/q-4729)
-- [Q-4766 如何设计从大模型到小模型的蒸馏策略，并验证能力保留？](../questions/Q-4766.md) · [在线阅读](https://mianstack.com/question/q-4766)
+- [Q-4766 如何设计从大模型到小模型的蒸馏策略，并验证能力保留？](../questions/Q-4766.md) · [在线阅读](https://mianstack.com/question/q-4766) · **已有答案**
 - [Q-4778 如何设计实验比较不同模型蒸馏策略的效果？](../questions/Q-4778.md) · [在线阅读](https://mianstack.com/question/q-4778)
 - [Q-49400 开发 Web GIS 应用时，如何比较 OpenLayers 与 ArcGIS API？](../questions/Q-49400.md) · [在线阅读](https://mianstack.com/question/q-49400)
 - [Q-4945 如何合并多个 LoRA 适配器，并验证兼容性与效果？](../questions/Q-4945.md) · [在线阅读](https://mianstack.com/question/q-4945)
@@ -1494,6 +1497,11 @@
 - [Q-66483 TinyBERT 相比 BERT 做了哪些轻量化设计？](../questions/Q-66483.md) · [在线阅读](https://mianstack.com/question/q-66483)
 - [Q-6815 教师与学生使用不同分词器时，如何进行 On-Policy Distillation？](../questions/Q-6815.md) · [在线阅读](https://mianstack.com/question/q-6815)
 - [Q-6977 动量教师如何用于蒸馏，训练目标与参数更新应怎样区分？](../questions/Q-6977.md) · [在线阅读](https://mianstack.com/question/q-6977)
+- [Q-69810 为什么会用推理模型生成标签，再对较小模型做 SFT？](../questions/Q-69810.md) · [在线阅读](https://mianstack.com/question/q-69810)
+- [Q-69811 如何控制教师生成的画像标签在蒸馏训练中的噪声？](../questions/Q-69811.md) · [在线阅读](https://mianstack.com/question/q-69811)
+- [Q-69812 蒸馏标签时，怎样兼顾低置信度样本的覆盖和质量？](../questions/Q-69812.md) · [在线阅读](https://mianstack.com/question/q-69812)
+- [Q-69813 如何评估画像标签模型蒸馏后的效果？](../questions/Q-69813.md) · [在线阅读](https://mianstack.com/question/q-69813)
+- [Q-70445 在项目中，你如何通过知识蒸馏让模型轻量化？](../questions/Q-70445.md) · [在线阅读](https://mianstack.com/question/q-70445)
 - [Q-8919 OPD 训练如何筛选学生轨迹，为什么排除某些错误轨迹？](../questions/Q-8919.md) · [在线阅读](https://mianstack.com/question/q-8919)
 
 <a id="topic-8"></a>
@@ -1940,6 +1948,15 @@
 - [Q-6906 AI 模型和执行栈迁移到异构加速芯片时，如何适配并验证？](../questions/Q-6906.md) · [在线阅读](https://mianstack.com/question/q-6906)
 - [Q-6909 异构计算集群的设备 Profile 应描述哪些能力和测量信息？](../questions/Q-6909.md) · [在线阅读](https://mianstack.com/question/q-6909)
 - [Q-6910 如何围绕 AI 模型负载协同设计芯片、服务器与基础设施？](../questions/Q-6910.md) · [在线阅读](https://mianstack.com/question/q-6910)
+- [Q-71276 怎样在明确 Shape、数据类型、硬件和计时方式后验证算子优化？](../questions/Q-71276.md) · [在线阅读](https://mianstack.com/question/q-71276)
+- [Q-71399 CUDA 中实现归约常用哪些指令？](../questions/Q-71399.md) · [在线阅读](https://mianstack.com/question/q-71399)
+- [Q-71400 请介绍 NVIDIA H100 的基本架构。](../questions/Q-71400.md) · [在线阅读](https://mianstack.com/question/q-71400)
+- [Q-71401 H100 的内存层次如何组织，各层涉及怎样的同步？](../questions/Q-71401.md) · [在线阅读](https://mianstack.com/question/q-71401)
+- [Q-71402 Hopper 架构的共享内存有多大，容量口径怎样区分？](../questions/Q-71402.md) · [在线阅读](https://mianstack.com/question/q-71402)
+- [Q-71403 启动 CUDA kernel 时，怎样分别配置动态和静态共享内存？](../questions/Q-71403.md) · [在线阅读](https://mianstack.com/question/q-71403)
+- [Q-71404 CUDA 流同步一般通过什么机制完成？](../questions/Q-71404.md) · [在线阅读](https://mianstack.com/question/q-71404)
+- [Q-71405 CUDA 流同步在软件层怎样实现？](../questions/Q-71405.md) · [在线阅读](https://mianstack.com/question/q-71405)
+- [Q-71572 Megatron-LM 如何实现张量并行？](../questions/Q-71572.md) · [在线阅读](https://mianstack.com/question/q-71572)
 - [Q-7200 NVIDIA H100 与 B200 有哪些主要区别？](../questions/Q-7200.md) · [在线阅读](https://mianstack.com/question/q-7200)
 - [Q-7598 GPU 共享内存的 Bank Conflict 是什么，如何缓解？](../questions/Q-7598.md) · [在线阅读](https://mianstack.com/question/q-7598) · **已有答案**
 - [Q-8093 如何管理和池化 GPU 资源，兼顾隔离与利用率？](../questions/Q-8093.md) · [在线阅读](https://mianstack.com/question/q-8093)
@@ -2331,6 +2348,8 @@
 - [Q-6875 训练出现 NaN、OOM 或吞吐下降时，如何沿日志和资源指标定位？](../questions/Q-6875.md) · [在线阅读](https://mianstack.com/question/q-6875)
 - [Q-6902 端侧模型在垂类场景退化时，如何组织云端训练与端侧适配更新？](../questions/Q-6902.md) · [在线阅读](https://mianstack.com/question/q-6902)
 - [Q-7198 SGD 如何更新参数，Adam 相比 SGD 改进了什么？](../questions/Q-7198.md) · [在线阅读](https://mianstack.com/question/q-7198)
+- [Q-72321 训练神经网络时有哪些常用优化器？](../questions/Q-72321.md) · [在线阅读](https://mianstack.com/question/q-72321)
+- [Q-72322 Adam 与 AdaGrad 有何区别，各适用于什么训练场景？](../questions/Q-72322.md) · [在线阅读](https://mianstack.com/question/q-72322)
 - [Q-7435 Dropout 为什么在训练时按保留概率缩放，推理时怎样处理？](../questions/Q-7435.md) · [在线阅读](https://mianstack.com/question/q-7435)
 - [Q-7480 项目中的样本动态加权与梯度解耦缩放如何实现？](../questions/Q-7480.md) · [在线阅读](https://mianstack.com/question/q-7480)
 - [Q-7599 是否学习或使用过 Triton，能介绍相关实践吗？](../questions/Q-7599.md) · [在线阅读](https://mianstack.com/question/q-7599)

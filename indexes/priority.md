@@ -78,7 +78,7 @@
 - [Q-3953 如何避免 script 阻塞 HTML 解析，async 和 defer 有什么区别？](../questions/Q-3953.md) · [在线阅读](https://mianstack.com/question/q-3953)
 - [Q-3956 HTTP/2 和 HTTP/3 的主要特性与区别是什么？](../questions/Q-3956.md) · [在线阅读](https://mianstack.com/question/q-3956)
 - [Q-3959 TCP 拥塞控制如何工作，发生丢包或拥塞时窗口怎样变化？](../questions/Q-3959.md) · [在线阅读](https://mianstack.com/question/q-3959) · **已有答案**
-- [Q-3969 联合索引在 B+ 树中如何组织键值顺序，为什么支持最左匹配？](../questions/Q-3969.md) · [在线阅读](https://mianstack.com/question/q-3969)
+- [Q-3969 联合索引在 B+ 树中如何组织键值顺序，为什么支持最左匹配？](../questions/Q-3969.md) · [在线阅读](https://mianstack.com/question/q-3969) · **已有答案**
 - [Q-3982 Spring 如何处理循环依赖，哪些循环依赖无法解决？](../questions/Q-3982.md) · [在线阅读](https://mianstack.com/question/q-3982) · **已有答案**
 - [Q-3983 JWT 登录认证的完整流程是什么？](../questions/Q-3983.md) · [在线阅读](https://mianstack.com/question/q-3983) · **已有答案**
 
